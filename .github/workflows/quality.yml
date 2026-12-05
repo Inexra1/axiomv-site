@@ -1,18 +1,64 @@
 name: AxiomV quality checks
+
 on:
   push:
-    branches: ["build/**"]
+    branches: ["build/**", "arena/**"]
   pull_request:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   static-checks:
+    name: Content and link checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Check local links and chapter data
+      - name: Verify links, chapter data, marks totals and solutions
         run: node scripts/check-site.mjs
+
+  build-reproducible:
+    name: Generated data matches source
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Rebuild from build/curriculum and build/papers
+        run: node build/lesson-builder.mjs
+      - name: Fail if generated files are stale
+        run: |
+          if [ -n "$(git status --porcelain public/data)" ]; then
+            echo "::error::public/data is out of date with build/. Run 'node build/lesson-builder.mjs' and commit the result."
+            git --no-pager diff --stat public/data
+            exit 1
+          fi
+
+  browser-checks:
+    name: Rendering and interaction checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install jsdom
+        run: npm install --no-save jsdom@31
+      - name: Start the static server
+        run: node scripts/serve.mjs &
+      - name: Wait for the server
+        run: |
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8080/index.html > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          echo "server did not start"; exit 1
+      - name: Run interaction tests
+        run: node scripts/render-tests.cjs
+        env:
+          BASE: http://localhost:8080/

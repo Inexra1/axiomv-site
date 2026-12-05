@@ -5,12 +5,12 @@
     "1 mark for the correct electron count."
   ],
   [
-    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "How can formal charge be calculated from an atom's valence and its assigned Lewis-structure electrons?",
     "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
     "1 mark for the correct expression."
   ],
   [
-    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "Describe the orbital approach responsible for sigma bonding.",
     "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
     "1 mark for head-on overlap along the axis."
   ],
@@ -20,12 +20,12 @@
     "1 mark for the correct molecular shape."
   ],
   [
-    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "How many pi bonds are associated with a triple bond between two carbon atoms?",
     "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
     "1 mark for two pi bonds."
   ],
   [
-    "State the molecular-orbital expression for bond order.",
+    "Write the molecular-orbital bond-order equation in terms of electron populations.",
     "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
     "1 mark for the expression."
   ],
@@ -40,12 +40,12 @@
     "1 mark for the resonance-hybrid idea."
   ],
   [
-    "Which traditional hybridisation label is used for the central atom in ClF₃?",
+    "For a Lewis contributor of nitrite, NO₂⁻, describe the resonance hybrid and why the two N—O bonds are equivalent.",
     "The traditional Class XI hybridisation label is sp³d.",
     "1 mark for the appropriate hybridisation label."
   ],
   [
-    "Identify the two essential participants in a conventional hydrogen bond.",
+    "What features make a polar X—H bond and a lone-pair site suitable for hydrogen bonding?",
     "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
     "1 mark for donor and acceptor."
   ],
@@ -60,7 +60,7 @@
     "1 mark for electron-domain count; 1 mark for correct shape reasoning."
   ],
   [
-    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "Explain the difference between sigma overlap and pi overlap in terms of the internuclear axis.",
     "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
     "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
   ],
@@ -70,17 +70,17 @@
     "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
   ],
   [
-    "Differentiate intermolecular and intramolecular hydrogen bonding, using HF as an example of a hydrogen-bonding substance.",
+    "How does intermolecular hydrogen bonding occur between HF molecules?",
     "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. HF can form intermolecular hydrogen bonds between its molecules.",
     "1 mark for each distinction."
   ],
   [
-    "For the Lewis structure of NH₄⁺, calculate the formal charge on N using V = 5, L = 0 and B = 8.",
-    "Formal charge = V − L − ½B = 5 − 0 − ½(8) = +1.",
+    "For hydronium, H₃O⁺, calculate the formal charge on oxygen using V = 6, L = 2 and B = 6.",
+    "Formal charge = V − L − ½B = 6 − 2 − ½(6) = +1.",
     "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
   ],
   [
-    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "A molecular orbital arrangement has 8 bonding electrons and 3 antibonding electrons. Determine its bond order.",
     "BO = ½(10 − 4) = 3. The bond order is 3.",
     "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
   ],
@@ -95,18 +95,18 @@
     "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
   ],
   [
-    "Estimate ΔH for a reaction that breaks one C—H bond and one Cl—Cl bond, then forms two H—Cl bonds. Use 413, 243, 431 kJ mol⁻¹ respectively.",
+    "Estimate ΔH using H—H = 436, Br—Br = 193 and H—Br = 366 kJ mol⁻¹ when one H—H and one Br—Br bond break and two H—Br bonds form.",
     "ΔH ≈ bonds broken − bonds formed = (413 + 243) − 2(431) = -206 kJ mol⁻¹. This is an estimate based on average bond enthalpies.",
     "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
   ],
   [
-    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "State the relationship between carbon–carbon bond order and bond length for single, double and triple bonds.",
     "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
     "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
   ],
   [
-    "Draw or describe the resonance contributors for NO₃⁻ and explain why its equivalent bonds are equal.",
-    "The contributing Lewis structures keep the same atomic skeleton but place the multiple bond or formal charge at different equivalent positions. The actual structure is a resonance hybrid with electron density delocalised over the equivalent bonds, so those bonds have equal intermediate character.",
+    "Describe two resonance contributors for NO₂⁻ and explain why its two N—O bonds have the same length.",
+    "The two Lewis contributors keep the N–O–N atomic skeleton but place the N=O double bond on different oxygen atoms. The actual NO₂⁻ ion is a resonance hybrid with electron density delocalised over both N–O bonds, making them equivalent.",
     "2 marks for valid contributors; 2 marks for delocalisation/hybrid; 1 mark for equal bonds."
   ],
   [
@@ -140,8 +140,8 @@
     "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
   ],
   [
-    "CASE STUDY 1 — Bonding and shape. A laboratory model contains PCl₅ and ClF₃. (a) State the central-atom electron-domain count for each. (b) Give the electron-domain arrangement for each. (c) State the molecular shape of each. (d) Identify the traditional hybridisation label for each. (e) Explain how lone pairs alter the shape. (f) State whether symmetry alone is sufficient to decide molecular polarity.",
-    "(a) PCl₅: 5 domains; ClF₃: 5 domains. (b) PCl₅: trigonal bipyramidal; ClF₃: trigonal bipyramidal. (c) PCl₅: trigonal bipyramidal; ClF₃: T-shaped. (d) PCl₅: sp³d; ClF₃: sp³d. (e) Lone pairs repel more strongly than bonding pairs and change the atom positions, so the molecular shape can differ from electron-domain geometry. (f) No. Polarity depends on both bond dipoles and their vector sum in the actual geometry.",
+    "CASE STUDY 1 — Shape and bonding. Compare PCl₅ and ClF₃. (a) Count electron domains around each central atom. (b) Give the electron-domain arrangements. (c) State each molecular shape. (d) Give the traditional hybridisation labels. (e) Explain the role of lone pairs. (f) State one limitation of VSEPR theory.",
+    "(a) PCl₅ has five domains; ClF₃ has five. (b) Both have trigonal-bipyramidal electron-domain arrangements. (c) PCl₅ is trigonal bipyramidal; ClF₃ is T-shaped. (d) Both are described as sp³d in the traditional model. (e) ClF₃ has two lone pairs that occupy equatorial positions and leave a T-shaped arrangement of atoms. (f) VSEPR is a qualitative model and does not give exact bond lengths or energies.",
     "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
   ],
   [

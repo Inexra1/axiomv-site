@@ -1391,7 +1391,7 @@ window.AXIOMV_CHAPTERS=[
   ],
   "status": "notes",
   "syllabus": "CBSE 2026-27",
-  "words": 6883,
+  "words": 7200,
   "hasPapers": false
  },
  {

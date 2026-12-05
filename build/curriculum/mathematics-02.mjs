@@ -125,7 +125,8 @@ The domain of R⁻¹ is the range of R, and the range of R⁻¹ is the domain of
 
 When A = B, a relation is a subset of A × A and is called a **relation on A**, or a binary relation. "Is less than" and "is equal to" on R, "divides" on N and "is parallel to" on lines are all of this kind. The properties reflexive, symmetric and transitive are defined only for relations on a single set, because they compare an element with another element of the same set.
 
-## {{deriv:equiv-classes-partition}}
+{{deriv:equiv-classes-partition}}
+## A relation that is not a function
 ## A relation that is not a function
 
 Take A = {1, 2, 3} and B = {4, 5} with R = {(1, 4), (1, 5), (2, 4)}. This is a perfectly good relation: it is a subset of A × B. But the input 1 is sent to two different outputs, so it is not a function. The next section makes that distinction precise.

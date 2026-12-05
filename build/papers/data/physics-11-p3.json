@@ -1,0 +1,152 @@
+[
+[
+"What does the first law of thermodynamics state?",
+"Energy is conserved: heat absorbed changes internal energy and/or does work, ΔQ = ΔU + ΔW.",
+"1 mark."
+],
+[
+"What is meant by a quasi-static process?",
+"A process carried out slowly enough that the system passes through equilibrium states at every instant.",
+"1 mark."
+],
+[
+"For an adiabatic process, what is the value of heat exchange Q?",
+"In an adiabatic process there is no heat exchange between system and surroundings, so Q = 0.",
+"1 mark."
+],
+[
+"Write Boyle's law as an isothermal relation.",
+"PV = constant at constant temperature.",
+"1 mark."
+],
+[
+"What is the adiabatic index γ for a monatomic ideal gas?",
+"For a monatomic ideal gas, γ = C_p/C_v = 5/3 ≈ 1.67.",
+"1 mark."
+],
+[
+"What does the second law of thermodynamics introduce that the first law does not?",
+"The direction of spontaneous processes (heat flows hot to cold; not all heat converts to work).",
+"1 mark."
+],
+[
+"Write the efficiency formula of a Carnot engine.",
+"η = 1 − T_cold/T_hot.",
+"1 mark."
+],
+[
+"Is work done by a gas during expansion positive or negative (physics convention)?",
+"Work done by a gas during expansion is positive under the physics convention (work done on the gas is negative).",
+"1 mark."
+],
+[
+"What is the coefficient of performance (COP) of a refrigerator?",
+"COP = heat extracted from cold body / work input.",
+"1 mark."
+],
+[
+"In a cyclic process, what is the net change in internal energy?",
+"Over a complete cycle the net change in internal energy is zero because internal energy is a state function.",
+"1 mark."
+],
+[
+"Distinguish isothermal and adiabatic processes.",
+"Isothermal: temperature constant, heat exchanged. Adiabatic: no heat exchange (Q = 0), temperature changes.",
+"1 mark each."
+],
+[
+"Why is the slope of an adiabat steeper than an isotherm on a PV diagram?",
+"Because γ > 1 makes pressure drop faster with volume in an adiabatic expansion than in an isothermal one.",
+"1 mark for γ > 1; 1 mark for steeper slope."
+],
+[
+"State the first law for an isolated system.",
+"Q = 0, W = 0, so ΔU = 0 — internal energy remains constant.",
+"1 mark for Q = W = 0; 1 mark for ΔU = 0."
+],
+[
+"Give an example of a state variable and a path variable.",
+"State: pressure (or temperature/volume/internal energy). Path: heat or work.",
+"1 mark each."
+],
+[
+"Can a refrigerator transfer heat from cold to hot without work?",
+"No — the Clausius statement forbids it; external work is required.",
+"1 mark for no; 1 mark for Clausius/work."
+],
+[
+"1000 J of heat is supplied and the system does 300 J of work. Find ΔU.",
+"ΔU = Q − W = 1000 − 300 = 700 J.",
+"1 mark formula; 1 mark substitution; 1 mark 700 J."
+],
+[
+"3 mol ideal gas expand isothermally at 300 K from 5 L to 10 L. Find work done.",
+"W = 3 × 8.314 × 300 × ln 2 ≈ 5186 J ≈ 5.19 kJ.",
+"1 mark formula; 1 mark substitution; 1 mark 5.19 kJ."
+],
+[
+"A monatomic gas (γ = 5/3) is compressed adiabatically from 15 L, 300 K to 5 L. Find final temperature.",
+"T₂ = 300 × (15/5)^(2/3) = 300 × 3^(2/3) ≈ 300 × 2.08 ≈ 624 K.",
+"1 mark formula; 1 mark substitution; 1 mark 624 K."
+],
+[
+"An engine absorbs 5000 J and rejects 3500 J per cycle. Find efficiency.",
+"W = 1500 J; η = 1500/5000 = 30%.",
+"1 mark W; 1 mark η; 1 mark 30%."
+],
+[
+"Carnot engine between 600 K and 400 K. Find efficiency.",
+"η = 1 − 400/600 = 1/3 ≈ 33.3%.",
+"1 mark formula; 1 mark substitution; 1 mark 33.3%."
+],
+[
+"Refrigerator extracts 1800 J using 300 J work. Find COP and heat delivered.",
+"COP = 1800/300 = 6; Q_delivered = 1800 + 300 = 2100 J.",
+"1 mark COP; 1 mark Q_delivered; 1 mark both correct."
+],
+[
+"Derive the relation TV^(γ−1) = constant for an adiabatic process.",
+"Combine PV^γ = constant with PV = nRT (P = nRT/V): (nRT/V)V^γ = constant → T V^(γ−1) = constant.",
+"2 marks for PV^γ and ideal gas substitution; 2 marks for algebra; 1 mark final."
+],
+[
+"Explain why a Carnot engine is reversible.",
+"All four steps (two isothermal, two adiabatic) are quasi-static and there are no dissipative effects or finite-ΔT heat transfers.",
+"3 marks for the four quasi-static steps; 2 marks for no dissipation."
+],
+[
+"Distinguish a heat engine from a refrigerator.",
+"Heat engine: converts heat into work (hot → cold reservoir, produces work). Refrigerator: uses work to move heat from cold to hot.",
+"3 marks for engine; 2 marks for refrigerator."
+],
+[
+"Show that efficiency of any engine is less than 1.",
+"η = 1 − Q₂/Q₁ and Q₂ > 0 for any real engine (second law), so η < 1.",
+"3 marks for η formula and Q₂ > 0; 2 marks for η < 1 conclusion."
+],
+[
+"A gas is compressed adiabatically from 2 atm, 25 L to 8 L (γ = 1.4). Find final pressure.",
+"P₂ = 2 × (25/8)^1.4 ≈ 2 × 3.125^1.4 ≈ 2 × 5.92 ≈ 11.84 atm.",
+"2 marks formula; 2 marks substitution; 2 marks ≈ 11.8 atm."
+],
+[
+"A Carnot engine works between 450 K and 300 K and absorbs 4500 J per cycle. Find work and heat rejected.",
+"η = 1 − 300/450 = 1/3; W = 1500 J; Q₂ = 3000 J.",
+"2 marks η; 2 marks W; 2 marks Q₂."
+],
+[
+"4 mol ideal gas expand isothermally at 500 K from 20 L to 60 L. Find work done by gas.",
+"W = 4 × 8.314 × 500 × ln 3 ≈ 16628 × 1.099 ≈ 18270 J ≈ 18.3 kJ.",
+"2 marks formula; 2 marks substitution; 2 marks ≈ 18.3 kJ."
+],
+[
+"A thermal power plant works between steam at 500 K and cooling water at 300 K. (a) Maximum efficiency? (b) Heat input 7.5 × 10⁸ J/hour — find work output/hour and heat rejected/hour. (c) Name two reasons actual efficiency is lower.",
+"(a) η = 1 − 300/500 = 0.40 = 40%. (b) W = 0.4 × 7.5 × 10⁸ = 3 × 10⁸ J/hour; Q₂ = 4.5 × 10⁸ J/hour. (c) Friction in turbine/bearings; heat leakage across finite temperature difference; irreversible combustion; non-quasi-static expansion.",
+"4 marks (a); 4 marks (b); 4 marks (c) two reasons with brief explanation."
+],
+[
+"One mole of ideal gas is taken around a rectangular cycle on a PV diagram: states A(P₀,V₀), B(2P₀,V₀), C(2P₀,2V₀), D(P₀,2V₀), back to A. Sketch it, find net work, and state the heat absorbed in one full cycle.",
+"The cycle is a rectangle. Net work = area = (2P₀ − P₀)(2V₀ − V₀) = P₀V₀ (clockwise → positive). Over the cycle ΔU = 0, so Q_net = W_net = P₀V₀; heat is absorbed on the high-pressure expansion and rejected elsewhere, with net heat equal to net work P₀V₀.",
+"4 marks sketch; 4 marks net work = P₀V₀; 4 marks Q_net = W_net = P₀V₀ with ΔU = 0."
+]
+]

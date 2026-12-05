@@ -1,0 +1,152 @@
+[
+[
+"Write the first law of thermodynamics as an equation.",
+"ΔQ = ΔU + ΔW.",
+"1 mark."
+],
+[
+"What does the zeroth law establish?",
+"The concept of temperature via thermal equilibrium.",
+"1 mark."
+],
+[
+"For an isothermal process of an ideal gas, what is conserved in the sense ΔU = 0?",
+"Temperature (internal energy depends only on T).",
+"1 mark."
+],
+[
+"What is γ = C_p/C_v for a diatomic ideal gas?",
+"γ = 7/5 = 1.4.",
+"1 mark."
+],
+[
+"What is the work done in a free expansion of a gas into vacuum?",
+"Zero, because it expands against no external pressure.",
+"1 mark."
+],
+[
+"State the ideal gas equation.",
+"The ideal gas equation of state relates pressure, volume and temperature: PV = nRT.",
+"1 mark."
+],
+[
+"What is the maximum efficiency of a heat engine called?",
+"Carnot efficiency.",
+"1 mark."
+],
+[
+"Is heat a state function?",
+"No — heat is a path function (energy in transit).",
+"1 mark."
+],
+[
+"What is the net work over a cycle equal to on a PV diagram?",
+"The area enclosed by the cycle loop.",
+"1 mark."
+],
+[
+"What is the COP of a refrigerator equal to?",
+"Heat extracted from the cold reservoir divided by work input.",
+"1 mark."
+],
+[
+"Distinguish reversible and irreversible processes in one sentence each.",
+"Reversible: can be reversed without leaving any change (quasi-static, no dissipation). Irreversible: cannot be reversed exactly (e.g. free expansion, friction).",
+"1 mark each."
+],
+[
+"Why is an adiabat steeper than an isotherm on a PV diagram?",
+"γ > 1 means pressure falls faster with volume in adiabatic expansion.",
+"1 mark γ > 1; 1 mark steeper."
+],
+[
+"For an isolated system, what happens to internal energy?",
+"It remains constant (ΔU = 0).",
+"1 mark."
+],
+[
+"Give one example each of an extensive and an intensive variable.",
+"Extensive: volume/internal energy. Intensive: pressure/temperature.",
+"1 mark each."
+],
+[
+"Can COP of a refrigerator be greater than 1? Why or why not?",
+"Yes — COP is heat moved per work spent, not a fraction of heat converted, so it can exceed 1.",
+"1 mark yes; 1 mark reason."
+],
+[
+"A gas absorbs 700 J and does 250 J of work. Find ΔU.",
+"ΔU = Q − W = 700 − 250 = 450 J.",
+"1 mark formula; 1 mark substitution; 1 mark 450 J."
+],
+[
+"5 mol ideal gas expand isothermally at 350 K from 4 L to 8 L. Find work done.",
+"W = 5 × 8.314 × 350 × ln 2 ≈ 14550 × 0.693 ≈ 10080 J ≈ 10.1 kJ.",
+"1 mark formula; 1 mark substitution; 1 mark 10.1 kJ."
+],
+[
+"A diatomic gas (γ = 7/5) compressed adiabatically from 16 L, 300 K to 8 L. Find final temperature.",
+"T₂ = 300 × 2^(2/5) ≈ 300 × 1.32 ≈ 396 K.",
+"1 mark formula; 1 mark substitution; 1 mark 396 K."
+],
+[
+"Engine absorbs 7000 J, rejects 4200 J per cycle. Find efficiency and work.",
+"W = 2800 J; η = 2800/7000 = 40%.",
+"1 mark W; 1 mark η; 1 mark 40%."
+],
+[
+"Carnot engine between 900 K and 300 K. Find efficiency.",
+"η = 1 − 300/900 = 2/3 ≈ 66.7%.",
+"1 mark formula; 1 mark substitution; 1 mark 66.7%."
+],
+[
+"Heat pump delivers 3000 J using 750 J work. Find COP.",
+"COP = 3000/750 = 4.",
+"1 mark formula; 1 mark substitution; 1 mark 4."
+],
+[
+"Derive Q = W for an isothermal change of an ideal gas.",
+"ΔU = 0 at constant T; first law ΔQ = ΔU + ΔW → ΔQ = ΔW.",
+"3 marks ΔU = 0; 2 marks first-law substitution."
+],
+[
+"Why can no process have heat flow from cold to hot as its sole result?",
+"Clausius statement of the second law — such heat transfer needs external work (refrigerator).",
+"3 marks statement; 2 marks work needed."
+],
+[
+"What is a thermodynamic process on a PV diagram?",
+"A curve traced by equilibrium states (P, V) as the system changes; area under it is work done.",
+"3 marks curve of states; 2 marks area = work."
+],
+[
+"State Carnot's theorem.",
+"No engine operating between two reservoirs can be more efficient than a reversible (Carnot) engine between the same reservoirs.",
+"3 marks statement; 2 marks same-reservoir condition."
+],
+[
+"A gas expands adiabatically from 3 atm, 18 L to 6 L (γ = 5/3). Find final pressure.",
+"P₂ = 3 × 3^(5/3) ≈ 3 × 6.24 ≈ 18.7 atm.",
+"2 marks formula; 2 marks substitution; 2 marks ≈ 18.7 atm."
+],
+[
+"Carnot engine between 550 K and 350 K absorbs 5500 J per cycle. Find work done.",
+"η = 1 − 350/550 ≈ 0.364; W = 0.364 × 5500 ≈ 2000 J.",
+"2 marks η; 2 marks W; 2 marks ≈ 2000 J."
+],
+[
+"8 mol ideal gas expand isothermally at 400 K from 10 L to 30 L. Find work done by gas.",
+"W = 8 × 8.314 × 400 × ln 3 ≈ 26605 × 1.099 ≈ 29230 J ≈ 29.2 kJ.",
+"2 marks formula; 2 marks substitution; 2 marks ≈ 29.2 kJ."
+],
+[
+"A refrigerator operates between a freezer at 250 K and a kitchen at 300 K. It extracts 5000 J from the freezer per cycle and is ideal (Carnot). (a) COP? (b) Work input per cycle? (c) Heat delivered to kitchen? (d) Why is actual COP lower?",
+"(a) COP = T_cold/(T_hot − T_cold) = 250/50 = 5. (b) W = Q_cold/COP = 5000/5 = 1000 J. (c) Q_hot = 5000 + 1000 = 6000 J. (d) Irreversibilities — friction, finite-ΔT heat transfer — lower actual COP below Carnot.",
+"3 marks each part (a)–(d)."
+],
+[
+"Two moles of ideal gas follow a cycle: A→B isothermal expansion at 400 K from V to 4V; B→C adiabatic expansion cooling to 200 K; C→D isothermal compression; D→A adiabatic compression back to A. Sketch the PV diagram and find net work per cycle.",
+"PV diagram: Carnot loop between 400 K and 200 K, clockwise. Hot-isothermal work W₁ = nRT_hot ln 4 = 2 × 8.314 × 400 × 1.386 ≈ 9220 J. Adiabatic B→C gives volume ratio such that cold-isothermal compression ratio also = 4, so W₃ = −nRT_cold ln 4 = −2 × 8.314 × 200 × 1.386 ≈ −4610 J; adiabatic works cancel. Net work W = W₁ + W₃ ≈ 4610 J = nR(400 − 200) ln 4 = enclosed area.",
+"4 marks sketch; 4 marks W₁ ≈ 9220 J; 4 marks net work ≈ 4610 J and area."
+]
+]

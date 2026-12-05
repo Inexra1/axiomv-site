@@ -1,0 +1,152 @@
+[
+[
+"What does the zeroth law of thermodynamics allow us to define?",
+"Temperature, through thermal equilibrium with a third system used as a thermometer.",
+"1 mark."
+],
+[
+"Write the first law in the form ΔU = Q − W.",
+"Change in internal energy equals heat absorbed minus work done by the system.",
+"1 mark."
+],
+[
+"Is internal energy a state function or a path function?",
+"A state function — it depends only on the current equilibrium state (P, V, T), not on the path.",
+"1 mark."
+],
+[
+"For an ideal gas undergoing an isothermal change, what is ΔU?",
+"Zero, because internal energy of an ideal gas depends only on temperature and T is constant.",
+"1 mark."
+],
+[
+"In an adiabatic compression, does the gas warm up or cool down?",
+"It warms up — work done on the gas increases internal energy since Q = 0.",
+"1 mark."
+],
+[
+"What is the SI value of the universal gas constant R?",
+"R ≈ 8.314 J mol⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"Can a heat engine have 100% efficiency?",
+"No — some heat must always be rejected to a colder reservoir (second law).",
+"1 mark."
+],
+[
+"Temperatures in the Carnot efficiency must be expressed in which unit?",
+"Kelvin (absolute temperature).",
+"1 mark."
+],
+[
+"What does the area enclosed by a cycle on a PV diagram represent?",
+"The net work done by (or on) the system over one cycle.",
+"1 mark."
+],
+[
+"Which is larger, C_p or C_v, for an ideal gas?",
+"C_p is larger because at constant pressure some heat does expansion work.",
+"1 mark."
+],
+[
+"State the Clausius form of the second law.",
+"Heat cannot flow spontaneously from a colder body to a hotter body without external work being done.",
+"1 mark for statement; 1 mark for 'without external work'."
+],
+[
+"Why must a heat engine reject some heat to a cold reservoir?",
+"By the second law (Kelvin–Planck), heat from a single reservoir cannot be completely converted into work in a cyclic process.",
+"1 mark for second law; 1 mark for rejection necessity."
+],
+[
+"What happens to internal energy in an adiabatic expansion?",
+"It decreases: ΔU = −W, since Q = 0 and the gas does work on expansion.",
+"1 mark for Q = 0; 1 mark for ΔU decreases."
+],
+[
+"Give one example of an irreversible process.",
+"Free expansion of a gas into a vacuum, or heat flow across a finite temperature difference — either with reason.",
+"1 mark for example; 1 mark for why irreversible."
+],
+[
+"Over a complete cycle, how are net heat and net work related?",
+"Q_net = W_net, since ΔU = 0 over a cycle.",
+"1 mark for Q_net = W_net; 1 mark for ΔU = 0."
+],
+[
+"A system releases 400 J of heat while 100 J of work is done on it. Find ΔU.",
+"Q = −400 J (released), W = −100 J (done on system). ΔU = Q − W = −400 − (−100) = −300 J.",
+"1 mark for signs; 1 mark for substitution; 1 mark for −300 J."
+],
+[
+"4 mol of an ideal gas expand isothermally at 350 K from 8 L to 16 L. Find work done.",
+"W = nRT ln(V₂/V₁) = 4 × 8.314 × 350 × ln 2 ≈ 8076 J ≈ 8.08 kJ.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 8.08 kJ."
+],
+[
+"A diatomic gas (γ = 7/5) expands adiabatically from 12 L, 350 K to 24 L. Find final temperature.",
+"T₂ = 350 × (12/24)^(2/5) = 350 × (0.5)^0.4 ≈ 350 × 0.758 ≈ 265 K.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 265 K."
+],
+[
+"An engine absorbs 10000 J and rejects 7000 J per cycle. Find efficiency and work output.",
+"W = 3000 J; η = 3000/10000 = 30%.",
+"1 mark for W; 1 mark for η; 1 mark for 30%."
+],
+[
+"A Carnot engine operates between 700 K (hot) and 350 K (cold). Find efficiency.",
+"η = 1 − 350/700 = 0.50 = 50%.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 50%."
+],
+[
+"A heat pump uses 400 J of work to deliver 1600 J of heat to a room. Find heat extracted from outside and COP.",
+"Q_extracted = Q_delivered − W = 1600 − 400 = 1200 J; COP = Q_delivered/W = 1600/400 = 4.",
+"1 mark for Q_extracted; 1 mark for COP; 1 mark for COP = 4."
+],
+[
+"Explain why no real process is perfectly reversible.",
+"Real processes involve friction, viscosity, free expansion or heat transfer across finite temperature differences — all dissipative and irreversible.",
+"2 marks for identifying dissipative factors; 2 marks for explaining irreversibility; 1 mark for conclusion."
+],
+[
+"Show that in an isothermal change of an ideal gas, heat absorbed equals work done.",
+"ΔU = 0 at constant T for an ideal gas; first law ΔQ = ΔU + ΔW gives ΔQ = ΔW.",
+"2 marks for ΔU = 0; 2 marks for applying first law; 1 mark for ΔQ = ΔW."
+],
+[
+"State and explain the two conditions for a reversible process.",
+"Quasi-static (system near equilibrium throughout) and no dissipative forces (no friction, viscosity, finite-ΔT heat transfer).",
+"2 marks for quasi-static; 2 marks for no dissipation; 1 mark for both together."
+],
+[
+"Why is the Carnot engine the most efficient engine between two reservoirs?",
+"It is fully reversible; any irreversibility lowers efficiency, so no engine between the same T₁ and T₂ can exceed η = 1 − T₂/T₁.",
+"2 marks for reversibility; 2 marks for comparison argument; 1 mark for conclusion."
+],
+[
+"A gas expands adiabatically from 4 atm, 30 L to 10 L (γ = 5/3). Find the final pressure.",
+"P₂ = P₁(V₁/V₂)^γ = 4 × 3^(5/3) ≈ 4 × 6.24 ≈ 24.96 atm ≈ 25 atm.",
+"2 marks for formula; 2 marks for substitution; 2 marks for ≈ 25 atm."
+],
+[
+"A Carnot refrigerator works between a cold body at 260 K and a hot room at 300 K. It extracts 1300 J from the cold body per cycle. Find work input and heat delivered.",
+"COP_Carnot = T₂/(T₁ − T₂) = 260/40 = 6.5; W = Q_cold/COP = 1300/6.5 = 200 J; Q_hot = 1300 + 200 = 1500 J.",
+"2 marks for COP; 2 marks for W; 2 marks for Q_hot."
+],
+[
+"5 mol of an ideal gas are compressed isothermally at 320 K from 40 L to 10 L. Find work done on the gas and heat change.",
+"Work done by gas = nRT ln(V₂/V₁) = 5 × 8.314 × 320 × ln(0.25) ≈ 13302 × (−1.386) ≈ −18440 J. Work done on gas ≈ +18.4 kJ; Q = W ≈ −18.4 kJ (heat released).",
+"2 marks for formula with ln(0.25); 2 marks for ≈ −18.4 kJ by gas; 2 marks for heat released ≈ 18.4 kJ."
+],
+[
+"A Carnot engine absorbs 9 × 10⁸ J of heat per hour from a source at 550 K and rejects heat to a sink at 300 K. (a) Find maximum efficiency. (b) Find work done per hour and heat rejected per hour. (c) If the actual efficiency is 20%, explain the shortfall.",
+"(a) η = 1 − 300/550 ≈ 0.455 = 45.5%. (b) W = 0.455 × 9 × 10⁸ ≈ 4.09 × 10⁸ J/hour; Q₂ = 9 × 10⁸ − 4.09 × 10⁸ ≈ 4.91 × 10⁸ J/hour. (c) Real efficiency is lower due to friction, turbulence, irreversible heat transfer across finite temperature difference and non-quasi-static operation.",
+"4 marks for (a); 4 marks for (b) W and Q₂; 4 marks for (c) shortfall explanation."
+],
+[
+"Two moles of a monatomic ideal gas (γ = 5/3) undergo: (i) isothermal expansion at 500 K from V to 3V, (ii) adiabatic expansion until temperature falls to 300 K, (iii) isothermal compression, (iv) adiabatic compression back to the initial state. Draw the PV diagram and calculate the net work per cycle.",
+"(i) W₁ = nRT ln 3 = 2 × 8.314 × 500 × 1.099 ≈ 9155 J. From adiabatic (ii), T₁V₁^(γ−1) = T₂V₂^(γ−1) gives the volume ratio; the cycle is a Carnot loop between 500 K and 300 K. Net work W = nR(500 − 300) ln(V_ratio for isotherms). With V₂/V₁ = 3 on hot isotherm and matching cold ratio, W ≈ 2 × 8.314 × 200 × ln 3 ≈ 3662 J (the two isothermal works add, adiabatic works cancel). PV diagram: closed loop, clockwise = positive net work = enclosed area.",
+"4 marks for PV diagram; 4 marks for W₁ ≈ 9155 J; 4 marks for net work ≈ 3662 J and area interpretation."
+]
+]

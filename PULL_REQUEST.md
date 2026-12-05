@@ -2,29 +2,31 @@
 
 ## What this branch does
 
-It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, three fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
+It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, nine fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
 
 It also removes the false claims the audit found: the "ISC track" that had no ISC content, the "V-Series with answer keys" that had no papers, and a progress counter that could show 148%.
 
 ## The honest bottom line
 
-> **3 of 37 chapters are fully written. 34 remain roadmaps.**
+> **9 of 37 chapters are fully written. 28 remain roadmaps.**
 
 Everywhere in the site this is stated plainly, generated from `public/data/chapters.js` rather than typed by hand. A chapter is never labelled *Lesson published* until the lesson exists, and the *5 papers* chip never appears until all five papers and their answer keys have been written and machine-checked.
 
 | | Physics | Chemistry | Mathematics | Total |
 |---|---|---|---|---|
 | Chapters mapped | 14 | 9 | 14 | **37** |
-| Full lessons | 2 | 0 | 1 | **3** |
-| Five-paper sets | 2 | 0 | 1 | **3** |
-| Lessons still to write | 12 | 9 | 13 | **34** |
-| Papers still to write | 60 | 45 | 65 | **170** |
+| Full lessons | 5 | 2 | 2 | **9** |
+| Five-paper sets | 5 | 2 | 2 | **9** |
+| Lessons still to write | 9 | 7 | 12 | **28** |
+| Papers still to write | 45 | 35 | 60 | **140** |
 
 ---
 
 ## Published chapters
 
-Each of these has a complete lesson (4,700–5,200 words) and five distinct 100-mark papers.
+Each of these has a complete lesson (5,000–7,200 words) and five distinct 100-mark papers.
+
+Nine chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom. In Mathematics: Sets, Relations and Functions.
 
 ### Physics 1 — Units and Measurements
 8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, **4 original diagrams**, **2 derivations**, 5 self-assessment questions with worked explanations.
@@ -48,7 +50,7 @@ Power set is included but **labelled as an extension**, since the current syllab
 `papers.html` renders five complete papers per published chapter.
 
 * **Pattern:** A 10×1, B 5×2, C 6×3, D 4×5, E 3×6, F 2×12 = **100 marks, 30 questions**. Verified arithmetically on every build, not asserted.
-* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 450 questions.
+* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 1,350 questions.
 * **Answer key on a separate tab** — the question view contains zero solutions, so a paper can actually be attempted.
 * **Marking scheme** on every question: how the marks are allocated, not just the answer.
 * **Worked solutions** show given → formula → substitution → calculation → unit → answer, with a reasonableness check where one is meaningful.
@@ -82,8 +84,8 @@ Lessons are authored in a small markup (`##`, `-`, `=`, `>`, `|`, ```` ```ex ```
 ### Checks that now run (all passing)
 ```
 node scripts/check-site.mjs
-  pages 9 · chapters 37 (P 14 / C 9 / M 14) · published 3 lessons
-  papers 15 · 450 questions · 450 solutions · lesson words 14,877
+  pages 9 · chapters 37 (P 14 / C 9 / M 14) · published 9 lessons
+  papers 45 · 1350 questions · 1350 solutions · lesson words 51,000
 ```
 1. every local `href`/`src` resolves
 2. no duplicate `id` (which silently breaks anchors and labels)

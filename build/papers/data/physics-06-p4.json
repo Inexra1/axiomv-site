@@ -1,0 +1,152 @@
+[
+[
+"Define angular velocity and give its unit.",
+"The rate of change of angular displacement, ω = dθ/dt, measured in rad s⁻¹.",
+"1 mark."
+],
+[
+"Write the rotational analogue of momentum.",
+"Angular momentum, L = Iω, measured in kg m² s⁻¹.",
+"1 mark."
+],
+[
+"What is the moment of inertia of a hollow cylinder about its own axis?",
+"MR², the same as a ring, since all the mass lies at radius R.",
+"1 mark."
+],
+[
+"State the rotational analogue of the impulse–momentum theorem.",
+"The angular impulse equals the change in angular momentum: τΔt = ΔL.",
+"1 mark."
+],
+[
+"A torque of 6 N m acts at 90° to a lever of length 0.5 m. Find the force.",
+"τ = rF gives F = 6/0.5 = 12 N.",
+"1 mark."
+],
+[
+"Why does a spinning skater's kinetic energy increase when she pulls her arms in?",
+"Because work is done by her muscles in pulling the arms inward against the outward tendency; the angular momentum stays constant while I falls, so K = L²/2I rises.",
+"1 mark."
+],
+[
+"What is the moment of inertia of a solid sphere about a tangent?",
+"By the parallel-axis theorem, (2/5)MR² + MR² = (7/5)MR².",
+"1 mark."
+],
+[
+"Define the centre of gravity.",
+"The point through which the total weight of the body acts, which coincides with the centre of mass in a uniform gravitational field.",
+"1 mark."
+],
+[
+"A body rotates at constant angular speed. What is the net torque on it?",
+"Zero, since there is no angular acceleration and τ = Iα.",
+"1 mark."
+],
+[
+"Why does a flywheel smooth out the operation of an engine?",
+"Its large moment of inertia means it stores a lot of rotational energy, so it absorbs energy when the engine's output exceeds demand and releases it when demand exceeds output, reducing speed fluctuations.",
+"1 mark."
+],
+[
+"Explain why a figure skater extends her arms to slow down at the end of a spin.",
+"Extending the arms moves mass away from the axis, increasing the moment of inertia. With no external torque, L = Iω is constant, so a larger I means a smaller ω and the spin slows.",
+"1 mark for the inertia; 1 mark for the conservation."
+],
+[
+"A wheel of I = 2 kg m² spins at 15 rad s⁻¹. Find its angular momentum and the torque needed to stop it in 3 s.",
+"L = 30 kg m² s⁻¹, and the required angular impulse is 30 N m s, so the torque is 10 N m opposing the rotation.",
+"1 mark for L; 1 mark for the torque."
+],
+[
+"Distinguish between a body's mass and its moment of inertia, with one example.",
+"Mass measures resistance to linear acceleration and is a fixed property of the body. Moment of inertia measures resistance to angular acceleration, depends on the axis, and varies — the same rod has ML²/12 about its centre and ML²/3 about its end.",
+"1 mark for each, with the axis dependence."
+],
+[
+"Explain why the centre of mass of a uniform solid cone lies one-quarter of the way up from the base.",
+"The cone is wider at the base, so most of the mass sits low; the weighted average of position therefore lies closer to the base than the midpoint. The calculation gives h/4 from the base along the axis.",
+"1 mark for the mass distribution; 1 mark for the result."
+],
+[
+"A disc rotates at 20 rad s⁻¹ and is brought to rest in 40 revolutions. Find the angular deceleration.",
+"40 revolutions is 251 rad, and ω² = 2αθ gives 400 = 2α(251), so α = 0.797 rad s⁻² opposing the motion.",
+"1 mark for the conversion; 2 marks for α."
+],
+[
+"A uniform rod of length 2 m and mass 4 kg is pivoted at one end. Find its moment of inertia and the torque needed to give it an angular acceleration of 6 rad s⁻².",
+"I = ML²/3 = 4 × 4/3 = 5.33 kg m², so τ = 5.33 × 6 = 32 N m.",
+"1 mark for I; 2 marks for τ."
+],
+[
+"A particle of mass 0.5 kg moves in a circle of radius 2 m at 6 m s⁻¹. Find its angular momentum about the centre.",
+"L = mvr = 0.5 × 6 × 2 = 6.0 kg m² s⁻¹.",
+"1 mark for the formula; 2 marks for the value."
+],
+[
+"A 4 kg mass hangs from a string over a pulley of I = 0.2 kg m² and radius 0.1 m. Find the tension and the acceleration. Take g = 9.8 m s⁻².",
+"For the mass, 39.2 − T = 4a; for the pulley, T = 0.2a/0.01 = 20a. So 39.2 = 24a and a = 1.63 m s⁻², with T = 32.7 N.",
+"1 mark for each equation; 1 mark for the answers."
+],
+[
+"A flywheel of I = 20 kg m² rotates at 30 rad s⁻¹. Find its stored energy and the time it could deliver 5 kW.",
+"K = ½(20)(900) = 9000 J. At 5 kW the energy would last 9000/5000 = 1.8 s, though in practice the speed and hence the power would fall as it slows.",
+"1 mark for K; 2 marks for the time."
+],
+[
+"A solid sphere of radius 0.2 m and mass 5 kg rolls without slipping at 4 m s⁻¹. Find its total kinetic energy and angular speed.",
+"ω = 20 rad s⁻¹, and K = ½Mv²(1 + 2/5) = ½(5)(16)(1.4) = 56 J.",
+"1 mark for ω; 2 marks for K."
+],
+[
+"A metre rule balances at the 45 cm mark when a 50 g mass is hung at the 10 cm mark. Find the mass of the rule, assuming it is uniform.",
+"The rule's centre of mass is at 50 cm, 5 cm from the pivot, giving 0.05 × 9.8 × m. The 50 g mass at 10 cm is 35 cm away, giving 0.05 × 9.8 × 0.35. Equating gives m × 0.05 = 0.0175, so m = 0.35 kg.",
+"1 mark for the torque balance; 2 marks for the mass."
+],
+[
+"A 3 kg mass hangs from a string wound on a cylinder of mass 6 kg and radius 0.2 m. Find the acceleration, tension and the time to fall 1 m. Take g = 9.8 m s⁻².",
+"I = ½(6)(0.04) = 0.12 kg m² and T = Ia/R² = 3a. For the mass, 29.4 − T = 3a, so 29.4 = 6a and a = 4.9 m s⁻² with T = 14.7 N. Falling 1 m from rest takes t = √(2/4.9) = 0.64 s.",
+"2 marks for the equations; 2 marks for a and T; 1 mark for the time."
+],
+[
+"A hoop of mass 2 kg and radius 0.4 m rolls down a 30° incline from rest. Find its acceleration and the friction force required. Take g = 9.8 m s⁻².",
+"For a hoop k = 1, so a = g sin θ/2 = 2.45 m s⁻². From Mg sin θ − f = Ma, f = 2 × 9.8 × 0.5 − 2 × 2.45 = 9.8 − 4.9 = 4.9 N.",
+"2 marks for a; 2 marks for f; 1 mark for the check N = Mg cos θ."
+],
+[
+"A rotating platform of I = 200 kg m² carries a 50 kg person at 1.5 m from the axis and turns at 0.8 rad s⁻¹. The person moves to 0.5 m from the axis. Find the new angular speed.",
+"I₁ = 200 + 50(2.25) = 312.5 kg m² and L = 250 kg m² s⁻¹. I₂ = 200 + 50(0.25) = 212.5 kg m², so ω = 250/212.5 = 1.18 rad s⁻¹.",
+"2 marks for I₁ and L; 2 marks for I₂; 1 mark for ω."
+],
+[
+"A uniform rod of mass 2 kg and length 1 m is free to rotate about a horizontal axis through one end. It is released from the vertical position with a small push. Find its angular speed when it reaches the horizontal and the speed of its free end. Take g = 9.8 m s⁻².",
+"The centre of mass falls by 0.5 m, so ½Iω² = mgh with I = ML²/3 = 0.667 kg m²: ½(0.667)ω² = 2 × 9.8 × 0.5 = 9.8, so ω² = 29.4 and ω = 5.42 rad s⁻¹. The free end moves at 5.42 m s⁻¹.",
+"2 marks for the energy; 2 marks for ω; 1 mark for the end speed."
+],
+[
+"(a) State the parallel-axis theorem. (b) Use it to find the moment of inertia of a solid sphere about a tangent. (c) Explain why a hollow sphere and a solid sphere of the same mass and radius have different moments of inertia about a tangent.",
+"(a) I = I_cm + Md² for a parallel axis at distance d from the centre of mass. (b) (2/5)MR² + MR² = (7/5)MR², since a tangent is R from the centre. (c) The centre-of-mass values differ — (2/3)MR² against (2/5)MR² — because the hollow sphere has its mass further out; the parallel-axis shift is the same MR² for both.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Define torque and state its vector direction. (b) Explain why a force along the position vector exerts no torque. (c) A force of 40 N acts at 0.6 m from an axis at 45°. Find the torque.",
+"(a) τ = rF sin θ, with direction perpendicular to the plane of r and F by the right-hand rule. (b) If F is along r then θ = 0, so sin θ = 0 and the line of action passes through the axis, giving no moment arm. (c) τ = 0.6 × 40 × sin 45° = 17.0 N m.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) State the law of conservation of angular momentum. (b) Explain the origin of a pulsar's rapid rotation from this law. (c) A star of radius 10⁶ km rotates once in 30 days and collapses to 10 km. Estimate its new rotation period, treating it as a uniform sphere.",
+"(a) If the net external torque is zero, L = Iω is constant. (b) As the star collapses, its moment of inertia falls as R² while L stays constant, so ω rises sharply. (c) I ∝ R², so ω₂/ω₁ = (R₁/R₂)² = (10⁶/10)² = 10¹⁰. The period, the reciprocal of ω, falls by the same factor: 30 days becomes 30 × 86400/10¹⁰ ≈ 2.6 × 10⁻⁴ s.",
+"2 marks for (a); 1 mark for (b); 3 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A uniform beam of length 6 m and mass 40 kg is supported at its two ends. A 60 kg load is placed 2 m from the left end. Take g = 9.8 m s⁻². (a) Find the total load. (b) Take torques about the left end and find the right reaction. (c) Find the left reaction and check the sum. (d) Explain what would happen if the load were moved to the right end.",
+"(a) Beam 392 N plus load 588 N, a total of 980 N. (b) The beam's weight acts at 3 m; the load at 2 m. So R₂ × 6 = 392 × 3 + 588 × 2 = 1176 + 1176 = 2352, giving R₂ = 392 N. (c) R₁ = 980 − 392 = 588 N, and 588 + 392 = 980, which checks. (d) With the load at the right end, its line of action passes through the right support, so the right reaction would carry the whole load and the left reaction would carry only the beam's share: R₁ = 196 N and R₂ = 784 N.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 0.6 kg disc of radius 0.25 m spins at 30 rad s⁻¹ on a frictionless axis. A brake applies a constant torque and stops it in 12 s. (a) Find the moment of inertia. (b) Find the initial angular momentum. (c) Find the braking torque. (d) Find the angle turned before stopping and the work done by the brake.",
+"(a) I = ½MR² = ½(0.6)(0.0625) = 0.019 kg m². (b) L = 0.019 × 30 = 0.56 kg m² s⁻¹. (c) α = 30/12 = 2.5 rad s⁻², so τ = 0.019 × 2.5 = 0.047 N m. (d) θ = ½(30)(12) = 180 rad, and W = τθ = 0.047 × 180 = 8.5 J, matching the initial ½Iω² = 8.5 J dissipated as heat.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

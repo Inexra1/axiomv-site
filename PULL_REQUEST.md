@@ -2,23 +2,23 @@
 
 ## What this branch does
 
-It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, nine fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
+It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, ten fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
 
 It also removes the false claims the audit found: the "ISC track" that had no ISC content, the "V-Series with answer keys" that had no papers, and a progress counter that could show 148%.
 
 ## The honest bottom line
 
-> **9 of 37 chapters are fully written. 28 remain roadmaps.**
+> **10 of 37 chapters are fully written. 27 remain roadmaps.**
 
 Everywhere in the site this is stated plainly, generated from `public/data/chapters.js` rather than typed by hand. A chapter is never labelled *Lesson published* until the lesson exists, and the *5 papers* chip never appears until all five papers and their answer keys have been written and machine-checked.
 
 | | Physics | Chemistry | Mathematics | Total |
 |---|---|---|---|---|
 | Chapters mapped | 14 | 9 | 14 | **37** |
-| Full lessons | 5 | 2 | 2 | **9** |
-| Five-paper sets | 5 | 2 | 2 | **9** |
-| Lessons still to write | 9 | 7 | 12 | **28** |
-| Papers still to write | 45 | 35 | 60 | **140** |
+| Full lessons | 6 | 2 | 2 | **10** |
+| Five-paper sets | 6 | 2 | 2 | **10** |
+| Lessons still to write | 8 | 7 | 12 | **27** |
+| Papers still to write | 40 | 35 | 60 | **135** |
 
 ---
 
@@ -26,7 +26,7 @@ Everywhere in the site this is stated plainly, generated from `public/data/chapt
 
 Each of these has a complete lesson (5,000–7,200 words) and five distinct 100-mark papers.
 
-Nine chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom. In Mathematics: Sets, Relations and Functions.
+Ten chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power, System of Particles and Rotational Motion. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom. In Mathematics: Sets, Relations and Functions.
 
 ### Physics 1 — Units and Measurements
 8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, **4 original diagrams**, **2 derivations**, 5 self-assessment questions with worked explanations.
@@ -37,6 +37,11 @@ Covers: need for measurement and systems of units, SI base and derived units wit
 9 sections, 8 worked examples, 5 tables, 14 formulas, **3 original diagrams**, **3 derivations** (each of the three equations of motion derived step by step by calculus, with the reason for every line).
 Covers: frame of reference, distance vs displacement, average and instantaneous velocity, the sign of acceleration (the "negative acceleration ≠ slowing down" trap), uniform and non-uniform acceleration, reading x–t and v–t graphs, all three equations derived **both graphically and by calculus**, free fall with a full upward-throw analysis, and differentiation/integration for motion.
 Relative velocity is included but **labelled supplementary**, because CBSE 2026–27 does not list it as a separate item.
+
+### Physics 6 — System of Particles and Rotational Motion
+6 sections, 8 worked examples, 3 tables, 18 formula blocks, **3 original diagrams**, **2 derivations** (centre-of-mass motion; moment of inertia and the rolling-body energy result), 5 self-assessment questions.
+Covers: centre of mass of two particles and of rigid bodies, torque and angular momentum with the translation-to-rotation dictionary, conservation of angular momentum, equilibrium of rigid bodies, rotational kinematics and dynamics with constant angular acceleration, moment of inertia and radius of gyration, parallel-axis and perpendicular-axis theorems, rolling without slipping including the energy split and the shape-ordered race down an incline.
+**Syllabus judgement recorded in the lesson:** derivations of the standard moments of inertia are not examinable in CBSE 2026–27 Class XI, so they are quoted and the derivations given here are labelled supporting work; the perpendicular-axis theorem is used in textbook problems and is labelled accordingly.
 
 ### Mathematics 1 — Sets
 8 sections, 8 worked examples, 5 tables, 11 formulas, **4 original Venn diagrams**, **2 proofs** (De Morgan by double containment; why a set has 2ⁿ subsets).
@@ -50,7 +55,7 @@ Power set is included but **labelled as an extension**, since the current syllab
 `papers.html` renders five complete papers per published chapter.
 
 * **Pattern:** A 10×1, B 5×2, C 6×3, D 4×5, E 3×6, F 2×12 = **100 marks, 30 questions**. Verified arithmetically on every build, not asserted.
-* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 1,350 questions.
+* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 1,500 questions.
 * **Answer key on a separate tab** — the question view contains zero solutions, so a paper can actually be attempted.
 * **Marking scheme** on every question: how the marks are allocated, not just the answer.
 * **Worked solutions** show given → formula → substitution → calculation → unit → answer, with a reasonableness check where one is meaningful.
@@ -84,8 +89,8 @@ Lessons are authored in a small markup (`##`, `-`, `=`, `>`, `|`, ```` ```ex ```
 ### Checks that now run (all passing)
 ```
 node scripts/check-site.mjs
-  pages 9 · chapters 37 (P 14 / C 9 / M 14) · published 9 lessons
-  papers 45 · 1350 questions · 1350 solutions · lesson words 51,000
+  pages 10 · chapters 37 (P 14 / C 9 / M 14) · published 10 lessons
+  papers 50 · 1500 questions · 1500 solutions · lesson words 57,556
 ```
 1. every local `href`/`src` resolves
 2. no duplicate `id` (which silently breaks anchors and labels)

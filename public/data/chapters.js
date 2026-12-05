@@ -1,4 +1,4 @@
-/* AxiomV chapter metadata. Topic maps are a navigation aid; check the linked current-session syllabus before exam preparation. */
+/* Topic maps transcribed from CBSE 2026-27 Class XI subject syllabi. They are syllabus maps, not full lesson content. */
 window.AXIOMV_CHAPTERS=[
   {
     "id": "physics-01",
@@ -8,12 +8,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "physics/units-and-measurements.html",
     "focus": "SI units, significant figures, dimensions, dimensional analysis and measurement uncertainty; instrument skills are labelled separately where relevant.",
     "lessons": [
-      "Physical quantities and SI base units",
-      "International systems of units and SI conventions",
-      "Significant figures and scientific notation",
-      "Dimensions and dimensional formulae",
-      "Dimensional analysis and applications",
-      "Uncertainty in measurement (CBSE syllabus link)"
+      "Need for measurement and systems of units",
+      "SI units: fundamental and derived quantities",
+      "Significant figures",
+      "Determining uncertainty in a result",
+      "Dimensions of physical quantities",
+      "Dimensional analysis and its applications"
     ],
     "keywords": [
       "speed",
@@ -41,9 +41,17 @@ window.AXIOMV_CHAPTERS=[
       "measurement",
       "cbse",
       "syllabus",
-      "link"
+      "link",
+      "need",
+      "for",
+      "fundamental",
+      "derived",
+      "determining",
+      "result",
+      "its"
     ],
-    "status": "notes"
+    "status": "notes",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-02",
@@ -53,12 +61,13 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Position, displacement, speed, velocity, acceleration and one-dimensional motion graphs.",
     "lessons": [
-      "Position, path length and displacement",
-      "Average and instantaneous speed and velocity",
-      "Uniform and non-uniform acceleration",
-      "Position-time and velocity-time graphs",
-      "Equations of uniformly accelerated motion",
-      "Calculus as a language for describing motion (introductory differentiation and integration)"
+      "Frame of reference and motion in a straight line",
+      "Elementary differentiation and integration for describing motion",
+      "Uniform and non-uniform motion",
+      "Average speed, average velocity and instantaneous velocity",
+      "Uniformly accelerated motion",
+      "Position–time and velocity–time graphs",
+      "Equations of uniformly accelerated motion: graphical and calculus treatments"
     ],
     "keywords": [
       "velocity",
@@ -85,9 +94,17 @@ window.AXIOMV_CHAPTERS=[
       "describing",
       "introductory",
       "differentiation",
-      "integration"
+      "integration",
+      "frame",
+      "reference",
+      "straight",
+      "line",
+      "elementary",
+      "graphical",
+      "treatments"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-03",
@@ -97,12 +114,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Vectors, projectile motion and uniform circular motion.",
     "lessons": [
-      "Scalars and vectors",
-      "Vector addition and resolution",
-      "Motion in two dimensions",
+      "Scalar and vector quantities",
+      "Position and displacement vectors; vector notation and equality",
+      "Multiplication of vectors by a real number",
+      "Addition and subtraction of vectors; unit vectors",
+      "Resolution of vectors and rectangular components",
+      "Scalar (dot) and vector (cross) products",
+      "Motion in a plane with uniform velocity or acceleration",
       "Projectile motion",
-      "Uniform circular motion",
-      "Scalar (dot) product and vector (cross) product"
+      "Uniform circular motion"
     ],
     "keywords": [
       "vectors",
@@ -121,9 +141,27 @@ window.AXIOMV_CHAPTERS=[
       "scalar",
       "dot",
       "product",
-      "cross"
+      "cross",
+      "quantities",
+      "position",
+      "displacement",
+      "notation",
+      "equality",
+      "multiplication",
+      "real",
+      "number",
+      "subtraction",
+      "unit",
+      "rectangular",
+      "components",
+      "products",
+      "plane",
+      "with",
+      "velocity",
+      "acceleration"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-04",
@@ -133,12 +171,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Newton's laws, momentum, impulse, friction and connected bodies.",
     "lessons": [
-      "Force and inertia",
-      "Newton's three laws",
-      "Momentum and impulse",
-      "Free-body diagrams",
-      "Friction and its laws",
-      "Applications of Newton's laws"
+      "Force and inertia; Newton's first law",
+      "Momentum, Newton's second law and impulse",
+      "Newton's third law",
+      "Conservation of linear momentum and applications",
+      "Equilibrium of concurrent forces",
+      "Static and kinetic friction; laws of friction",
+      "Rolling friction and lubrication",
+      "Uniform circular motion and centripetal force",
+      "Vehicles on level and banked circular roads"
     ],
     "keywords": [
       "force",
@@ -154,9 +195,31 @@ window.AXIOMV_CHAPTERS=[
       "body",
       "diagrams",
       "its",
-      "applications"
+      "applications",
+      "first",
+      "law",
+      "second",
+      "third",
+      "conservation",
+      "linear",
+      "equilibrium",
+      "concurrent",
+      "forces",
+      "static",
+      "kinetic",
+      "rolling",
+      "lubrication",
+      "uniform",
+      "circular",
+      "motion",
+      "centripetal",
+      "vehicles",
+      "level",
+      "banked",
+      "roads"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-05",
@@ -166,14 +229,13 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Work by constant and variable forces, kinetic energy, potential energy and conservation.",
     "lessons": [
-      "Work by a constant force",
-      "Work-energy theorem",
-      "Kinetic and potential energy",
-      "Conservation of mechanical energy",
+      "Work done by constant and variable forces",
+      "Kinetic energy and work–energy theorem",
       "Power",
-      "Collisions",
-      "Potential energy of a spring",
-      "Motion in a vertical circle (where included in the prescribed syllabus)"
+      "Potential energy, including spring potential energy",
+      "Conservative and non-conservative forces",
+      "Motion in a vertical circle",
+      "Elastic and inelastic collisions in one and two dimensions"
     ],
     "keywords": [
       "work",
@@ -196,9 +258,21 @@ window.AXIOMV_CHAPTERS=[
       "included",
       "the",
       "prescribed",
-      "syllabus"
+      "syllabus",
+      "done",
+      "variable",
+      "forces",
+      "including",
+      "conservative",
+      "non",
+      "elastic",
+      "inelastic",
+      "one",
+      "two",
+      "dimensions"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-06",
@@ -208,14 +282,16 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Centre of mass, torque, angular momentum and rotational dynamics.",
     "lessons": [
-      "Centre of mass",
-      "Motion of a system of particles",
-      "Torque and angular momentum",
+      "Centre of mass of a two-particle system",
+      "Momentum conservation and centre-of-mass motion",
+      "Centre of mass of a rigid body and uniform rod",
+      "Moment of a force and torque",
+      "Angular momentum and its conservation",
       "Equilibrium of rigid bodies",
-      "Moment of inertia",
-      "Rotational kinetic energy and rolling",
-      "Radius of gyration",
-      "Vector product and comparison of translational and rotational motion"
+      "Rigid-body rotation and rotational equations of motion",
+      "Comparison of linear and rotational motion",
+      "Moment of inertia and radius of gyration",
+      "Standard moments of inertia for simple geometrical objects (no derivations)"
     ],
     "keywords": [
       "centre of mass",
@@ -243,9 +319,28 @@ window.AXIOMV_CHAPTERS=[
       "vector",
       "product",
       "comparison",
-      "translational"
+      "translational",
+      "two",
+      "particle",
+      "conservation",
+      "body",
+      "uniform",
+      "rod",
+      "force",
+      "its",
+      "rotation",
+      "equations",
+      "linear",
+      "standard",
+      "moments",
+      "for",
+      "simple",
+      "geometrical",
+      "objects",
+      "derivations"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-07",
@@ -255,13 +350,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Universal gravitation, fields, potential, satellites and escape speed.",
     "lessons": [
-      "Newton's law of gravitation",
-      "Gravitational field and acceleration due to gravity",
-      "Variation of g",
-      "Gravitational potential and potential energy",
-      "Satellites and orbital speed",
-      "Escape speed",
       "Kepler's laws of planetary motion",
+      "Universal law of gravitation",
+      "Acceleration due to gravity and variation with altitude and depth",
+      "Gravitational potential energy and gravitational potential",
+      "Escape speed",
+      "Orbital velocity of a satellite",
       "Energy of an orbiting satellite"
     ],
     "keywords": [
@@ -288,9 +382,15 @@ window.AXIOMV_CHAPTERS=[
       "planetary",
       "motion",
       "orbiting",
-      "satellite"
+      "satellite",
+      "universal",
+      "with",
+      "altitude",
+      "depth",
+      "velocity"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-08",
@@ -300,13 +400,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Elasticity, stress, strain and elastic moduli.",
     "lessons": [
-      "Elastic behaviour",
-      "Stress and strain",
+      "Elasticity and elastic behaviour",
+      "Stress–strain relationship",
       "Hooke's law",
-      "Young's, bulk and shear moduli",
-      "Elastic potential energy",
+      "Young's modulus",
+      "Bulk modulus",
+      "Shear modulus of rigidity (qualitative treatment)",
       "Poisson's ratio",
-      "Stress–strain curve"
+      "Elastic energy",
+      "Applications of elastic behaviour of materials (qualitative treatment)"
     ],
     "keywords": [
       "stress",
@@ -325,9 +427,18 @@ window.AXIOMV_CHAPTERS=[
       "energy",
       "poisson",
       "ratio",
-      "curve"
+      "curve",
+      "elasticity",
+      "relationship",
+      "modulus",
+      "rigidity",
+      "qualitative",
+      "treatment",
+      "applications",
+      "materials"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-09",
@@ -337,16 +448,17 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Pressure, buoyancy, fluid flow, viscosity and surface tension.",
     "lessons": [
-      "Pressure and Pascal's law",
-      "Buoyancy and Archimedes' principle",
-      "Streamline and turbulent flow",
-      "Continuity equation",
-      "Bernoulli's principle",
-      "Viscosity and surface tension",
-      "Stokes' law and terminal velocity",
-      "Critical velocity and Reynolds number",
+      "Pressure due to a fluid column and effect of gravity",
+      "Pascal's law and hydraulic lift/brakes",
+      "Viscosity and Stokes' law",
+      "Terminal velocity",
+      "Streamline and turbulent flow; critical velocity",
+      "Bernoulli's theorem",
       "Torricelli's law and dynamic lift",
-      "Surface tension, angle of contact and excess pressure",
+      "Surface energy and surface tension",
+      "Angle of contact",
+      "Excess pressure across a curved surface",
+      "Surface tension in drops and bubbles",
       "Capillary rise"
     ],
     "keywords": [
@@ -380,9 +492,23 @@ window.AXIOMV_CHAPTERS=[
       "contact",
       "excess",
       "capillary",
-      "rise"
+      "rise",
+      "due",
+      "fluid",
+      "column",
+      "effect",
+      "gravity",
+      "hydraulic",
+      "brakes",
+      "theorem",
+      "energy",
+      "across",
+      "curved",
+      "drops",
+      "bubbles"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-10",
@@ -392,15 +518,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Temperature, thermal expansion, calorimetry and heat transfer.",
     "lessons": [
-      "Temperature and heat",
-      "Thermal expansion",
-      "Specific heat and calorimetry",
+      "Heat and temperature",
+      "Thermal expansion of solids, liquids and gases",
+      "Anomalous expansion of water",
+      "Specific heat capacity; Cp and Cv; calorimetry",
       "Change of state and latent heat",
       "Conduction, convection and radiation",
-      "Anomalous expansion of water",
-      "Specific heat capacities Cp and Cv",
-      "Blackbody radiation and its laws (Wien and Stefan)",
-      "Newton's law of cooling"
+      "Thermal conductivity",
+      "Blackbody radiation (qualitative)",
+      "Wien's displacement law and Stefan's law"
     ],
     "keywords": [
       "temperature",
@@ -427,9 +553,17 @@ window.AXIOMV_CHAPTERS=[
       "stefan",
       "newton",
       "law",
-      "cooling"
+      "cooling",
+      "solids",
+      "liquids",
+      "gases",
+      "capacity",
+      "conductivity",
+      "qualitative",
+      "displacement"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-11",
@@ -439,14 +573,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Thermal equilibrium, first law, thermodynamic processes and heat engines.",
     "lessons": [
-      "Thermal equilibrium and zeroth law",
-      "Internal energy and first law",
-      "Thermodynamic processes",
-      "Work done by a gas",
-      "Specific heat capacities",
-      "Reversible and irreversible processes",
+      "Thermal equilibrium and definition of temperature",
+      "Zeroth law of thermodynamics",
+      "Heat, work and internal energy",
+      "First law of thermodynamics",
       "Second law of thermodynamics",
-      "Carnot engine and its ideal efficiency"
+      "Thermodynamic state variables and equation of state",
+      "Isothermal and adiabatic processes",
+      "Reversible and irreversible processes",
+      "Cyclic processes"
     ],
     "keywords": [
       "first law",
@@ -476,9 +611,18 @@ window.AXIOMV_CHAPTERS=[
       "engine",
       "its",
       "ideal",
-      "efficiency"
+      "efficiency",
+      "definition",
+      "temperature",
+      "state",
+      "variables",
+      "equation",
+      "isothermal",
+      "adiabatic",
+      "cyclic"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-12",
@@ -488,14 +632,17 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Molecular model of gases, pressure, temperature and degrees of freedom.",
     "lessons": [
-      "Molecular nature of matter",
-      "Assumptions of kinetic theory",
-      "Pressure exerted by an ideal gas",
+      "Equation of state of a perfect gas",
+      "Work done in compressing a gas",
+      "Assumptions of kinetic theory of gases",
+      "Pressure from the kinetic theory model",
       "Kinetic interpretation of temperature",
-      "Degrees of freedom and equipartition",
-      "Specific heat of gases",
+      "Root-mean-square speed of gas molecules",
+      "Degrees of freedom",
+      "Law of equipartition of energy (statement only)",
+      "Application to specific heat capacities of gases",
       "Mean free path",
-      "Avogadro constant and root-mean-square speed"
+      "Avogadro's number"
     ],
     "keywords": [
       "kinetic theory",
@@ -527,9 +674,27 @@ window.AXIOMV_CHAPTERS=[
       "constant",
       "root",
       "square",
-      "speed"
+      "speed",
+      "equation",
+      "state",
+      "perfect",
+      "work",
+      "done",
+      "compressing",
+      "from",
+      "the",
+      "model",
+      "molecules",
+      "law",
+      "energy",
+      "statement",
+      "only",
+      "application",
+      "capacities",
+      "number"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-13",
@@ -539,14 +704,14 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Periodic motion, SHM, energy and pendulum motion.",
     "lessons": [
-      "Periodic and oscillatory motion",
+      "Periodic motion: time period and frequency",
+      "Displacement as a function of time and periodic functions",
       "Simple harmonic motion",
-      "Displacement, velocity and acceleration in SHM",
-      "Energy in SHM",
-      "Simple pendulum",
-      "Phase in simple harmonic motion",
-      "SHM and uniform circular motion",
-      "Oscillations of a loaded spring"
+      "Uniform circular motion and its equations",
+      "Phase in oscillatory motion",
+      "Oscillations of a loaded spring: restoring force and force constant",
+      "Energy in SHM: kinetic and potential energies",
+      "Simple pendulum and derivation of its time period"
     ],
     "keywords": [
       "SHM",
@@ -569,9 +734,24 @@ window.AXIOMV_CHAPTERS=[
       "circular",
       "oscillations",
       "loaded",
-      "spring"
+      "spring",
+      "time",
+      "period",
+      "frequency",
+      "function",
+      "functions",
+      "its",
+      "equations",
+      "restoring",
+      "force",
+      "constant",
+      "kinetic",
+      "potential",
+      "energies",
+      "derivation"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "physics-14",
@@ -582,12 +762,13 @@ window.AXIOMV_CHAPTERS=[
     "focus": "Wave motion, superposition, sound, standing waves and beats.",
     "lessons": [
       "Transverse and longitudinal waves",
-      "Wave speed and wave equation",
-      "Superposition principle",
-      "Standing waves in strings and pipes",
-      "Beats",
+      "Speed of a travelling wave",
+      "Displacement relation for a progressive wave",
+      "Principle of superposition of waves",
       "Reflection of waves",
-      "Fundamental mode and harmonics"
+      "Standing waves in strings and organ pipes",
+      "Fundamental mode and harmonics",
+      "Beats"
     ],
     "keywords": [
       "wave speed",
@@ -608,9 +789,16 @@ window.AXIOMV_CHAPTERS=[
       "reflection",
       "fundamental",
       "mode",
-      "harmonics"
+      "harmonics",
+      "travelling",
+      "displacement",
+      "relation",
+      "for",
+      "progressive",
+      "organ"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-01",
@@ -620,14 +808,15 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Matter, laws of chemical combination, mole concept and stoichiometry.",
     "lessons": [
-      "Nature and classification of matter",
+      "Importance and scope of chemistry",
+      "Nature and properties of matter and their measurement",
+      "Uncertainty in measurement",
       "Laws of chemical combination",
-      "Atomic and molecular masses",
-      "Mole concept and Avogadro constant",
-      "Empirical and molecular formulae",
-      "Stoichiometric calculations and limiting reagent",
       "Dalton's atomic theory",
-      "Percentage composition and uncertainty in measurement"
+      "Atomic and molecular masses",
+      "Mole concept and molar masses",
+      "Percentage composition",
+      "Stoichiometry and stoichiometric calculations"
     ],
     "keywords": [
       "mole concept",
@@ -658,9 +847,16 @@ window.AXIOMV_CHAPTERS=[
       "percentage",
       "composition",
       "uncertainty",
-      "measurement"
+      "measurement",
+      "importance",
+      "scope",
+      "chemistry",
+      "properties",
+      "their",
+      "molar"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-02",
@@ -670,12 +866,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Atomic models, electromagnetic radiation, quantum numbers and electronic configuration.",
     "lessons": [
-      "Subatomic particles and atomic models",
-      "Electromagnetic radiation",
-      "Bohr model and hydrogen spectrum",
-      "de Broglie relation and uncertainty principle",
-      "Orbitals and quantum numbers",
-      "Aufbau, Pauli and Hund rules"
+      "Discovery of sub-atomic particles",
+      "Atomic models",
+      "Developments leading to Bohr's model",
+      "Bohr's model for the hydrogen atom",
+      "Developments towards the quantum-mechanical model",
+      "Quantum-mechanical model of the atom"
     ],
     "keywords": [
       "Bohr model",
@@ -702,9 +898,19 @@ window.AXIOMV_CHAPTERS=[
       "aufbau",
       "pauli",
       "hund",
-      "rules"
+      "rules",
+      "discovery",
+      "sub",
+      "developments",
+      "leading",
+      "for",
+      "the",
+      "atom",
+      "towards",
+      "mechanical"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-03",
@@ -714,14 +920,13 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Periodic table, electronic configuration and periodic trends.",
     "lessons": [
-      "Modern periodic law",
-      "Structure of the periodic table",
-      "Effective nuclear charge",
-      "Atomic and ionic radii",
-      "Ionisation enthalpy and electron gain enthalpy",
-      "Electronegativity and periodic trends",
+      "Why elements need to be classified",
       "Genesis of periodic classification",
-      "Nomenclature of elements with atomic number greater than 100"
+      "Modern periodic law and present periodic table",
+      "Nomenclature of elements with atomic number greater than 100",
+      "Electronic configuration and the periodic table",
+      "s-, p-, d- and f-block elements",
+      "Periodic trends in properties of elements"
     ],
     "keywords": [
       "periodic law",
@@ -754,9 +959,18 @@ window.AXIOMV_CHAPTERS=[
       "number",
       "greater",
       "than",
-      "100"
+      "100",
+      "why",
+      "need",
+      "classified",
+      "present",
+      "electronic",
+      "configuration",
+      "block",
+      "properties"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-04",
@@ -766,13 +980,14 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Ionic and covalent bonding, Lewis structures, VSEPR, hybridisation and molecular orbital theory.",
     "lessons": [
-      "Kossel-Lewis approach and octet rule",
-      "Ionic and covalent bonds",
-      "Lewis structures and formal charge",
-      "VSEPR theory and molecular shapes",
-      "Valence bond theory and hybridisation",
-      "Molecular orbital theory and bond order",
+      "Kossel–Lewis approach to chemical bonding",
+      "Ionic or electrovalent bond",
       "Bond parameters",
+      "VSEPR theory and molecular shapes",
+      "Valence bond theory",
+      "Hybridisation",
+      "Molecular orbital theory",
+      "Bonding in homonuclear diatomic molecules",
       "Hydrogen bonding"
     ],
     "keywords": [
@@ -801,9 +1016,15 @@ window.AXIOMV_CHAPTERS=[
       "order",
       "parameters",
       "hydrogen",
-      "bonding"
+      "bonding",
+      "chemical",
+      "electrovalent",
+      "homonuclear",
+      "diatomic",
+      "molecules"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-05",
@@ -813,13 +1034,13 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "System, heat, work, enthalpy, entropy and Gibbs energy.",
     "lessons": [
-      "System, surroundings and state functions",
-      "First law and internal energy",
-      "Enthalpy changes and Hess's law",
-      "Calorimetry",
-      "Entropy and spontaneity",
-      "Gibbs energy",
-      "Reaction enthalpies: formation, combustion, atomisation, bond dissociation, solution and dilution"
+      "Thermodynamic terms and system/surroundings",
+      "Applications of thermodynamics",
+      "Measurement of ΔU and ΔH by calorimetry",
+      "Enthalpy change and reaction enthalpy",
+      "Enthalpies for different types of reactions",
+      "Spontaneity",
+      "Gibbs energy change and equilibrium"
     ],
     "keywords": [
       "enthalpy",
@@ -848,9 +1069,21 @@ window.AXIOMV_CHAPTERS=[
       "bond",
       "dissociation",
       "solution",
-      "dilution"
+      "dilution",
+      "thermodynamic",
+      "terms",
+      "applications",
+      "thermodynamics",
+      "measurement",
+      "change",
+      "for",
+      "different",
+      "types",
+      "reactions",
+      "equilibrium"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-06",
@@ -860,15 +1093,18 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Dynamic equilibrium, equilibrium constants, acids, bases, pH and solubility.",
     "lessons": [
-      "Dynamic nature of equilibrium",
-      "Law of mass action and equilibrium constants",
-      "Le Chatelier's principle",
-      "Acid-base concepts and ionisation",
-      "pH and buffer basics",
-      "Solubility product",
-      "Hydrolysis of salts",
-      "Common-ion effect",
-      "Henderson equation and buffer solutions"
+      "Equilibrium in physical processes",
+      "Dynamic equilibrium in chemical processes",
+      "Law of chemical equilibrium and equilibrium constant",
+      "Homogeneous and heterogeneous equilibria",
+      "Applications of equilibrium constants",
+      "Relationship between K, reaction quotient Q and Gibbs energy G",
+      "Factors affecting equilibria",
+      "Ionic equilibrium in solution",
+      "Acids, bases and salts",
+      "Ionisation of acids and bases",
+      "Buffer solutions and Henderson equation",
+      "Solubility equilibria of sparingly soluble salts; common-ion effect and salt hydrolysis"
     ],
     "keywords": [
       "equilibrium constant",
@@ -899,9 +1135,33 @@ window.AXIOMV_CHAPTERS=[
       "effect",
       "henderson",
       "equation",
-      "solutions"
+      "solutions",
+      "physical",
+      "processes",
+      "chemical",
+      "constant",
+      "homogeneous",
+      "heterogeneous",
+      "equilibria",
+      "applications",
+      "relationship",
+      "between",
+      "reaction",
+      "quotient",
+      "gibbs",
+      "energy",
+      "factors",
+      "affecting",
+      "ionic",
+      "solution",
+      "acids",
+      "bases",
+      "sparingly",
+      "soluble",
+      "salt"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-07",
@@ -911,11 +1171,10 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Oxidation numbers, redox identification and balancing.",
     "lessons": [
-      "Oxidation and reduction",
-      "Oxidation number rules",
-      "Identifying oxidising and reducing agents",
-      "Balancing redox equations",
-      "Redox reactions in everyday life"
+      "Classical ideas of oxidation and reduction",
+      "Redox reactions as electron-transfer processes",
+      "Oxidation number and its rules",
+      "Redox reactions and electrode processes"
     ],
     "keywords": [
       "oxidation number",
@@ -935,9 +1194,17 @@ window.AXIOMV_CHAPTERS=[
       "equations",
       "reactions",
       "everyday",
-      "life"
+      "life",
+      "classical",
+      "ideas",
+      "electron",
+      "transfer",
+      "processes",
+      "its",
+      "electrode"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-08",
@@ -947,14 +1214,16 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Organic structures, nomenclature, isomerism, effects and purification/analysis.",
     "lessons": [
-      "Tetravalency and shapes of carbon compounds",
-      "Structural representation and nomenclature",
-      "Isomerism",
-      "Inductive, resonance and hyperconjugation effects",
-      "Reaction intermediates and types of reactions",
-      "Purification and qualitative analysis",
+      "General introduction to organic chemistry",
+      "Tetravalence of carbon and shapes of organic compounds",
+      "Structural representations of organic compounds",
       "Classification of organic compounds",
-      "Quantitative elemental analysis"
+      "Nomenclature of organic compounds",
+      "Isomerism",
+      "Fundamental concepts of organic reaction mechanisms",
+      "Methods of purification of organic compounds",
+      "Qualitative analysis of organic compounds",
+      "Quantitative analysis of organic compounds"
     ],
     "keywords": [
       "IUPAC nomenclature",
@@ -982,9 +1251,19 @@ window.AXIOMV_CHAPTERS=[
       "classification",
       "organic",
       "quantitative",
-      "elemental"
+      "elemental",
+      "general",
+      "introduction",
+      "chemistry",
+      "tetravalence",
+      "representations",
+      "fundamental",
+      "concepts",
+      "mechanisms",
+      "methods"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "chemistry-09",
@@ -994,11 +1273,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Alkanes, alkenes, alkynes and aromatic hydrocarbons.",
     "lessons": [
-      "Classification and nomenclature",
-      "Alkanes: preparation and reactions",
-      "Alkenes: addition reactions",
-      "Alkynes and acidity",
-      "Aromaticity and benzene reactions"
+      "Classification of hydrocarbons",
+      "Alkanes",
+      "Alkenes",
+      "Alkynes",
+      "Aromatic hydrocarbons",
+      "Carcinogenicity and toxicity of hydrocarbons"
     ],
     "keywords": [
       "alkanes",
@@ -1012,9 +1292,14 @@ window.AXIOMV_CHAPTERS=[
       "addition",
       "alkynes",
       "acidity",
-      "aromaticity"
+      "aromaticity",
+      "hydrocarbons",
+      "aromatic",
+      "carcinogenicity",
+      "toxicity"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-01",
@@ -1024,13 +1309,14 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Set notation, subsets, operations, intervals and Venn diagrams.",
     "lessons": [
-      "Representation and types of sets",
-      "Subsets and power sets",
-      "Intervals of real numbers",
-      "Union, intersection and complement",
-      "Venn diagrams and set identities",
+      "Sets and their representations",
+      "Empty, finite and infinite sets",
+      "Equal sets and subsets",
+      "Intervals of real numbers and interval notation",
+      "Universal set and Venn diagrams",
+      "Union and intersection of sets",
       "Difference of sets",
-      "Properties of the complement"
+      "Complement of a set and properties of complement"
     ],
     "keywords": [
       "union",
@@ -1051,9 +1337,19 @@ window.AXIOMV_CHAPTERS=[
       "identities",
       "difference",
       "properties",
-      "the"
+      "the",
+      "their",
+      "representations",
+      "empty",
+      "finite",
+      "infinite",
+      "equal",
+      "interval",
+      "notation",
+      "universal"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-02",
@@ -1064,9 +1360,14 @@ window.AXIOMV_CHAPTERS=[
     "focus": "Cartesian products, relations, domain, codomain, range and function types.",
     "lessons": [
       "Ordered pairs and Cartesian products",
-      "Relations and their representations",
-      "Domain, codomain and range",
-      "Types of functions"
+      "Number of elements in Cartesian products of finite sets",
+      "Cartesian products of real numbers (up to R × R × R)",
+      "Relations and pictorial representations",
+      "Domain, co-domain and range of a relation",
+      "Functions as special relations and pictorial representation",
+      "Real-valued functions and their domains/ranges",
+      "Constant, identity, polynomial, rational, modulus, signum, exponential, logarithmic and greatest-integer functions and graphs",
+      "Sum, difference, product and quotient of functions"
     ],
     "keywords": [
       "domain",
@@ -1082,9 +1383,38 @@ window.AXIOMV_CHAPTERS=[
       "representations",
       "codomain",
       "types",
-      "functions"
+      "functions",
+      "number",
+      "elements",
+      "finite",
+      "sets",
+      "real",
+      "numbers",
+      "pictorial",
+      "relation",
+      "special",
+      "representation",
+      "valued",
+      "domains",
+      "ranges",
+      "constant",
+      "identity",
+      "polynomial",
+      "rational",
+      "modulus",
+      "signum",
+      "exponential",
+      "logarithmic",
+      "greatest",
+      "integer",
+      "graphs",
+      "sum",
+      "difference",
+      "product",
+      "quotient"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-03",
@@ -1094,12 +1424,16 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Angles, radian measure, identities, graphs and trigonometric equations.",
     "lessons": [
-      "Degree and radian measure",
-      "Trigonometric functions and signs",
-      "Standard values and identities",
-      "Graphs of sine, cosine and tangent",
-      "Compound-angle identities",
-      "Multiple- and submultiple-angle identities (including double and triple angles)"
+      "Positive and negative angles",
+      "Degree and radian measure; conversion",
+      "Trigonometric functions using the unit circle",
+      "Identity sin²x + cos²x = 1",
+      "Signs, domains and ranges of trigonometric functions",
+      "Graphs of trigonometric functions",
+      "Compound-angle identities for sine and cosine",
+      "Tangent and cotangent sum/difference identities",
+      "Sum-to-product identities",
+      "Double- and triple-angle identities"
     ],
     "keywords": [
       "radian",
@@ -1124,9 +1458,27 @@ window.AXIOMV_CHAPTERS=[
       "including",
       "double",
       "triple",
-      "angles"
+      "angles",
+      "positive",
+      "negative",
+      "conversion",
+      "using",
+      "the",
+      "unit",
+      "circle",
+      "identity",
+      "sin",
+      "cos",
+      "domains",
+      "ranges",
+      "for",
+      "cotangent",
+      "sum",
+      "difference",
+      "product"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-04",
@@ -1136,12 +1488,10 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Complex numbers, algebra, conjugates, modulus and quadratic equations.",
     "lessons": [
-      "Imaginary unit and complex numbers",
-      "Algebra of complex numbers",
-      "Conjugate and modulus",
-      "Argand plane",
-      "Quadratic equations and nature of roots",
-      "Polar form and argument of a complex number"
+      "Need for complex numbers and the imaginary unit i",
+      "Algebraic properties of complex numbers",
+      "Representation in the Argand plane",
+      "Quadratic equations and their roots"
     ],
     "keywords": [
       "complex number",
@@ -1163,9 +1513,17 @@ window.AXIOMV_CHAPTERS=[
       "polar",
       "form",
       "argument",
-      "number"
+      "number",
+      "need",
+      "for",
+      "the",
+      "algebraic",
+      "properties",
+      "representation",
+      "their"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-05",
@@ -1175,9 +1533,9 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Linear inequalities in one and two variables and graphical solutions.",
     "lessons": [
-      "Number-line representation",
-      "Solving linear inequalities",
-      "Compound inequalities"
+      "Linear inequalities in one variable",
+      "Algebraic solution of linear inequalities",
+      "Representation of solution sets on the number line"
     ],
     "keywords": [
       "inequality",
@@ -1189,9 +1547,16 @@ window.AXIOMV_CHAPTERS=[
       "solving",
       "linear",
       "inequalities",
-      "compound"
+      "compound",
+      "one",
+      "variable",
+      "algebraic",
+      "solution",
+      "sets",
+      "the"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-06",
@@ -1202,10 +1567,11 @@ window.AXIOMV_CHAPTERS=[
     "focus": "Fundamental counting principle, factorials, permutations and combinations.",
     "lessons": [
       "Fundamental principle of counting",
-      "Factorial notation",
-      "Permutations",
-      "Combinations",
-      "Applications and selection problems"
+      "Factorial notation n!",
+      "Permutations and derivation of nPr",
+      "Combinations and derivation of nCr",
+      "Connection between permutations and combinations",
+      "Simple applications of counting"
     ],
     "keywords": [
       "factorial",
@@ -1220,9 +1586,16 @@ window.AXIOMV_CHAPTERS=[
       "applications",
       "and",
       "selection",
-      "problems"
+      "problems",
+      "derivation",
+      "npr",
+      "ncr",
+      "connection",
+      "between",
+      "simple"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-07",
@@ -1232,11 +1605,10 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Binomial expansion, general term, middle terms and applications.",
     "lessons": [
-      "Pascal's triangle and patterns",
-      "Binomial theorem for positive integer index",
-      "General term",
-      "Middle term(s)",
-      "Binomial coefficients and applications"
+      "Historical perspective and Pascal's triangle",
+      "Binomial theorem for positive integral indices",
+      "Proof of the binomial theorem",
+      "Simple applications of binomial expansion"
     ],
     "keywords": [
       "binomial expansion",
@@ -1256,9 +1628,18 @@ window.AXIOMV_CHAPTERS=[
       "term",
       "middle",
       "coefficients",
-      "applications"
+      "applications",
+      "historical",
+      "perspective",
+      "integral",
+      "indices",
+      "proof",
+      "the",
+      "simple",
+      "expansion"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-08",
@@ -1269,11 +1650,13 @@ window.AXIOMV_CHAPTERS=[
     "focus": "Sequences, arithmetic and geometric progressions and special sums.",
     "lessons": [
       "Sequences and series",
-      "Arithmetic progression and nth term",
-      "Sum of an AP",
-      "Geometric progression",
-      "Sum of a GP and infinite GP",
-      "Arithmetic-geometric applications"
+      "Arithmetic mean",
+      "Geometric progressions",
+      "General term of a GP",
+      "Sum of n terms of a GP",
+      "Infinite GP and its sum",
+      "Geometric mean",
+      "Relationship between AM and GM"
     ],
     "keywords": [
       "AP",
@@ -1289,9 +1672,17 @@ window.AXIOMV_CHAPTERS=[
       "sum",
       "geometric",
       "infinite",
-      "applications"
+      "applications",
+      "mean",
+      "progressions",
+      "general",
+      "terms",
+      "its",
+      "relationship",
+      "between"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-09",
@@ -1301,9 +1692,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Slope, line equations, angle between lines and distances.",
     "lessons": [
-      "Slope and inclination",
-      "Forms of equation of a line",
+      "Recall of two-dimensional coordinate geometry",
+      "Slope of a line",
       "Angle between two lines",
+      "Equation of a line parallel to an axis",
+      "Point–slope and slope–intercept forms",
+      "Two-point and intercept forms",
       "Distance of a point from a line"
     ],
     "keywords": [
@@ -1321,9 +1715,17 @@ window.AXIOMV_CHAPTERS=[
       "lines",
       "distance",
       "point",
-      "from"
+      "from",
+      "recall",
+      "dimensional",
+      "coordinate",
+      "geometry",
+      "parallel",
+      "axis",
+      "intercept"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-10",
@@ -1333,11 +1735,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Circle, parabola, ellipse and hyperbola in coordinate geometry.",
     "lessons": [
-      "Circle and standard equation",
-      "Parabola and focus-directrix property",
-      "Ellipse and its elements",
-      "Hyperbola and its elements",
-      "Latus rectum and standard forms"
+      "Conic sections and their generation",
+      "Circle",
+      "Parabola: standard equation and simple properties",
+      "Ellipse: standard equation and simple properties",
+      "Hyperbola: standard equation and simple properties",
+      "Degenerate conics: point, straight line and pair of intersecting lines"
     ],
     "keywords": [
       "circle",
@@ -1354,9 +1757,24 @@ window.AXIOMV_CHAPTERS=[
       "hyperbola",
       "latus",
       "rectum",
-      "forms"
+      "forms",
+      "conic",
+      "sections",
+      "their",
+      "generation",
+      "simple",
+      "properties",
+      "degenerate",
+      "conics",
+      "point",
+      "straight",
+      "line",
+      "pair",
+      "intersecting",
+      "lines"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-11",
@@ -1366,10 +1784,9 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Coordinates in space, distance and section formulae.",
     "lessons": [
-      "Coordinate axes and planes",
-      "Coordinates of a point in space",
-      "Distance formula in three dimensions",
-      "Applications"
+      "Coordinate axes and coordinate planes in three dimensions",
+      "Coordinates of a point in three-dimensional space",
+      "Distance between two points"
     ],
     "keywords": [
       "3D coordinates",
@@ -1386,9 +1803,14 @@ window.AXIOMV_CHAPTERS=[
       "formula",
       "three",
       "dimensions",
-      "applications"
+      "applications",
+      "dimensional",
+      "between",
+      "two",
+      "points"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-12",
@@ -1398,13 +1820,14 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Intuitive limits, algebraic evaluation and derivatives from first principles.",
     "lessons": [
+      "Derivative as a rate of change",
+      "Derivative as the slope of a tangent",
       "Intuitive idea of a limit",
-      "Limits of algebraic functions",
-      "Standard limit patterns",
-      "Derivative as rate of change",
-      "Derivative from first principles",
-      "Limits of trigonometric, exponential and logarithmic functions",
-      "Product and quotient rules for derivatives"
+      "Limits of polynomial and rational functions",
+      "Limits of trigonometric functions",
+      "Limits of exponential and logarithmic functions",
+      "Derivative of sums and differences",
+      "Product and quotient rules for polynomial and trigonometric functions"
     ],
     "keywords": [
       "limit",
@@ -1430,9 +1853,17 @@ window.AXIOMV_CHAPTERS=[
       "quotient",
       "rules",
       "for",
-      "derivatives"
+      "derivatives",
+      "the",
+      "slope",
+      "tangent",
+      "polynomial",
+      "rational",
+      "sums",
+      "differences"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-13",
@@ -1442,11 +1873,11 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Measures of dispersion, variance and standard deviation.",
     "lessons": [
-      "Range and mean deviation",
-      "Variance",
-      "Standard deviation",
-      "Grouped and ungrouped data",
-      "Comparing data sets"
+      "Measures of dispersion",
+      "Range",
+      "Mean deviation",
+      "Variance of ungrouped and grouped data",
+      "Standard deviation of ungrouped and grouped data"
     ],
     "keywords": [
       "variance",
@@ -1461,9 +1892,12 @@ window.AXIOMV_CHAPTERS=[
       "ungrouped",
       "data",
       "comparing",
-      "sets"
+      "sets",
+      "measures",
+      "dispersion"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   },
   {
     "id": "mathematics-14",
@@ -1473,11 +1907,12 @@ window.AXIOMV_CHAPTERS=[
     "path": "",
     "focus": "Random experiments, events, sample spaces and classical probability.",
     "lessons": [
-      "Random experiments and outcomes",
-      "Sample spaces and events",
-      "Types of events",
-      "Axiomatic and classical probability",
-      "Complementary events and basic results"
+      "Events and occurrence of events",
+      "Not, and, and or events",
+      "Exhaustive and mutually exclusive events",
+      "Axiomatic (set-theoretic) probability",
+      "Probability of an event",
+      "Probability of not, and, and or events"
     ],
     "keywords": [
       "sample space",
@@ -1495,8 +1930,17 @@ window.AXIOMV_CHAPTERS=[
       "classical",
       "complementary",
       "basic",
-      "results"
+      "results",
+      "occurrence",
+      "not",
+      "exhaustive",
+      "mutually",
+      "exclusive",
+      "set",
+      "theoretic"
     ],
-    "status": "roadmap"
+    "status": "roadmap",
+    "syllabus": "CBSE 2026-27"
   }
 ];
+window.AXIOMV_CURRICULUM_NOTES={chemistryFormativeOnly:["s- and p-block elements: selected trends and properties","Gaseous state: qualitative gas laws, ideal gas equation and deviations"],note:"Chemistry topics marked formative-only by CBSE are not counted as extra summative chapters. Always consult the official session document."};

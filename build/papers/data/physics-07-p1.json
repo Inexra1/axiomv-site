@@ -1,0 +1,152 @@
+[
+[
+"State Newton's universal law of gravitation.",
+"F = Gm₁m₂/r²: any two masses attract with a force proportional to the product of their masses and inversely proportional to the square of their separation.",
+"1 mark."
+],
+[
+"What is the SI unit of the gravitational constant G?",
+"N m² kg⁻² (equivalently m³ kg⁻¹ s⁻²).",
+"1 mark."
+],
+[
+"Write g = GM/R² and name each symbol.",
+"g is surface gravity, G the universal constant, M the planet's mass, R its radius.",
+"1 mark."
+],
+[
+"What is the value of g at the centre of the Earth, assuming uniform density?",
+"Zero, because the pull cancels equally in all directions.",
+"1 mark."
+],
+[
+"Write the escape speed formula in terms of g and R.",
+"v_esc = √(2gR).",
+"1 mark."
+],
+[
+"State Kepler's third law.",
+"The square of a planet's orbital period is proportional to the cube of its semi-major axis, T² ∝ a³.",
+"1 mark."
+],
+[
+"Write the orbital speed of a satellite in a circular orbit of radius r.",
+"v_orb = √(GM/r).",
+"1 mark."
+],
+[
+"Write the gravitational potential V at distance r from a mass M.",
+"V = −GM/r, with zero chosen at infinity.",
+"1 mark."
+],
+[
+"Is the gravitational force between two bodies attractive or repulsive?",
+"Attractive — it always pulls the two masses toward each other.",
+"1 mark."
+],
+[
+"What is the direction of the gravitational field around a mass?",
+"Toward the mass, since the field points in the direction of the force on a test mass.",
+"1 mark."
+],
+[
+"Find the gravitational force between two 1 kg masses placed 1 m apart. Take G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+"F = Gm₁m₂/r² = 6.67 × 10⁻¹¹ × 1 × 1/1 = 6.67 × 10⁻¹¹ N.",
+"1 mark for the formula; 1 mark for the value."
+],
+[
+"Find g at a height equal to Earth's radius (h = R) above the surface.",
+"g(R) = GM/(2R)² = g/4 = 9.8/4 = 2.45 m s⁻².",
+"1 mark for the substitution; 1 mark for the result."
+],
+[
+"State the relation between escape speed and orbital speed at the same radius.",
+"v_esc = √2 v_orb, so escape speed is about 41% larger than circular-orbit speed.",
+"1 mark for the relation; 1 mark for the factor."
+],
+[
+"Why do astronauts in the ISS feel weightless even though g is still about 8.7 m s⁻² there?",
+"The ISS and everything in it are in continuous free fall around Earth; there is no normal reaction, so apparent weight is zero.",
+"1 mark for free fall; 1 mark for no normal reaction."
+],
+[
+"State Kepler's second law in words.",
+"The line joining a planet to the Sun sweeps out equal areas in equal times, so a planet moves faster when nearer the Sun.",
+"1 mark for equal areas; 1 mark for the speed consequence."
+],
+[
+"Assuming uniform density, show how g varies with depth d below the surface.",
+"Only the mass within radius r = R − d contributes, and M(r) = M(r/R)³, so g(d) = GM(r)/r² = g(r/R) = g(1 − d/R): g falls linearly to zero at the centre.",
+"1 mark for the enclosed mass; 1 mark for the formula; 1 mark for the linear conclusion."
+],
+[
+"A 500 kg satellite orbits Earth at r = 7.0 × 10⁶ m. Find its potential energy and total energy. Take GM = 3.99 × 10¹⁴ m³ s⁻².",
+"U = −GMm/r = −(3.99 × 10¹⁴)(500)/(7.0 × 10⁶) = −2.85 × 10¹⁰ J. Total energy E = −GMm/2r = −1.43 × 10¹⁰ J.",
+"1 mark for U; 2 marks for E."
+],
+[
+"A satellite has period 90 minutes. Find the radius of its orbit. Take GM = 3.99 × 10¹⁴ m³ s⁻².",
+"T = 5400 s, so r = (GMT²/4π²)¹ᐟ³ = (3.99 × 10¹⁴ × 5400²/39.48)¹ᐟ³ ≈ 6.64 × 10⁶ m.",
+"1 mark for the formula; 1 mark for the substitution; 1 mark for r."
+],
+[
+"Approximately how far above the equator is a geostationary satellite?",
+"Its orbital radius from Earth's centre is 4.22 × 10⁷ m, so the height above the surface is 4.22 × 10⁷ − 6.37 × 10⁶ ≈ 3.58 × 10⁷ m, about 35 800 km.",
+"1 mark for the radius; 2 marks for the height."
+],
+[
+"A body is given kinetic energy equal to GMm/R at Earth's surface. Does it escape?",
+"Its total energy is K + U = GMm/R − GMm/R = 0, which is exactly the borderline case: it just escapes, reaching infinity with zero speed.",
+"1 mark for the energy sum; 2 marks for the conclusion."
+],
+[
+"Distinguish gravitational field from gravitational potential.",
+"Field E_g = −dV/dr is force per unit mass (a vector, toward the mass). Potential V = −GM/r is potential energy per unit mass (a scalar).",
+"1 mark for each distinction."
+],
+[
+"Derive how g varies with height h above the surface, giving both the exact and small-h forms.",
+"Exact: g(h) = GM/(R + h)² = g(R/(R + h))². For h ≪ R, binomial expansion gives g(h) ≈ g(1 − 2h/R), so g falls by about 0.3% per kilometre near the surface.",
+"2 marks for the exact form; 2 marks for the approximation; 1 mark for the interpretation."
+],
+[
+"Derive the escape speed from energy conservation.",
+"At launch, E = ½mv² − GMm/R. At infinity, just escaping, E = 0. Equating gives ½v² = GM/R, so v_esc = √(2GM/R) = √(2gR) ≈ 11.2 km s⁻¹ for Earth.",
+"2 marks for the energy equation; 2 marks for the result; 1 mark for the Earth value."
+],
+[
+"Derive the orbital speed and period of a satellite in a circular orbit.",
+"Gravity supplies centripetal force: GMm/r² = mv²/r, so v = √(GM/r). Then T = 2πr/v = 2π√(r³/GM).",
+"2 marks for v; 2 marks for T; 1 mark for the centripetal argument."
+],
+[
+"Derive how g varies with depth d below the surface.",
+"Inside a uniform Earth, only the mass within radius r = R − d pulls inward, and M(r) = M(r/R)³. So g(d) = GM(r)/r² = GM(R − d)/R³ × R/(R − d) — simplify: g(d) = g(r/R) = g(1 − d/R), falling linearly to zero at the centre.",
+"2 marks for the enclosed mass; 2 marks for g(d); 1 mark for the centre value."
+],
+[
+"Mars has semi-major axis 2.28 × 10¹¹ m; Earth's is 1.50 × 10¹¹ m and its period is 1 year. Find Mars's period.",
+"T_Mars = 1 year × (2.28/1.50)^{3/2} = (1.52)^{1.5} years ≈ 1.87 years.",
+"2 marks for the ratio formula; 2 marks for the exponent; 2 marks for the value."
+],
+[
+"A 600 kg satellite moves from r₁ = 7.0 × 10⁶ m to r₂ = 8.0 × 10⁶ m. Find the change in its total energy. Take GM = 3.99 × 10¹⁴ m³ s⁻².",
+"E = −GMm/2r. E₁ = −(3.99 × 10¹⁴)(600)/(2 × 7.0 × 10⁶) = −1.71 × 10¹⁰ J. E₂ = −(3.99 × 10¹⁴)(600)/(2 × 8.0 × 10⁶) = −1.50 × 10¹⁰ J. ΔE = +2.1 × 10⁹ J, so energy must be supplied to climb.",
+"2 marks for each energy; 2 marks for the change."
+],
+[
+"Find the gravitational force between Earth and the Moon. Take M_E = 5.97 × 10²⁴ kg, M_M = 7.35 × 10²² kg, r = 3.84 × 10⁸ m.",
+"F = Gm₁m₂/r² = (6.67 × 10⁻¹¹)(5.97 × 10²⁴)(7.35 × 10²²)/(3.84 × 10⁸)² ≈ 1.98 × 10²⁰ N.",
+"2 marks for the substitution; 2 marks for the value; 1 mark for the units."
+],
+[
+"Read the situation and answer all parts. A rocket of mass 1000 kg is launched from Earth's surface at 12 km s⁻¹. Take g = 9.8 m s⁻², R = 6.4 × 10⁶ m, GM = 4.0 × 10¹⁴ m³ s⁻². (a) Does it escape Earth? (b) If it does not, find the maximum height it reaches. (c) Find its speed when it is at half the maximum height. (d) Explain what happens to its kinetic and potential energy during the flight.",
+"(a) Escape speed is √(2gR) = √(2 × 9.8 × 6.4 × 10⁶) ≈ 11.2 km s⁻¹. Since 12 km s⁻¹ > 11.2 km s⁻¹, the rocket escapes. (b) Not applicable — it escapes, so there is no finite maximum height. (c) Not applicable. (d) As it rises, kinetic energy decreases and gravitational potential energy increases (becomes less negative); total energy stays constant because gravity is conservative. At infinity it still has ½m(12² − 11.2²) × 10⁶ ≈ 7.7 × 10⁹ J of kinetic energy left.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 400 kg satellite is in a circular orbit at r = 7.0 × 10⁶ m from Earth's centre. Take GM = 4.0 × 10¹⁴ m³ s⁻², g = 9.8 m s⁻², R = 6.4 × 10⁶ m. (a) Find its orbital speed. (b) Find its period. (c) Find its total energy. (d) How much extra energy is needed to move it to r = 8.0 × 10⁶ m?",
+"(a) v = √(GM/r) = √(4.0 × 10¹⁴/7.0 × 10⁶) = 7.56 × 10³ m s⁻¹. (b) T = 2πr/v = 2π × 7.0 × 10⁶/7.56 × 10³ ≈ 5.82 × 10³ s ≈ 97 minutes. (c) E = −GMm/2r = −(4.0 × 10¹⁴)(400)/(2 × 7.0 × 10⁶) = −1.14 × 10¹⁰ J. (d) E₂ = −(4.0 × 10¹⁴)(400)/(2 × 8.0 × 10⁶) = −1.00 × 10¹⁰ J, so ΔE = +1.43 × 10⁹ J must be supplied.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

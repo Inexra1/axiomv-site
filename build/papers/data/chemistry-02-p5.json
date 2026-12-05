@@ -1,0 +1,152 @@
+[
+[
+"What is the mass number of an atom with 13 protons and 14 neutrons?",
+"27, since the mass number is the sum of the protons and the neutrons, 13 + 14 = 27. The element is aluminium, because 13 protons fix the atomic number.",
+"1 mark."
+],
+[
+"Give the value of Planck's constant.",
+"6.626 × 10⁻³⁴ J s.",
+"1 mark."
+],
+[
+"Which quantum number is associated with electron spin?",
+"The spin quantum number m_s, which takes the values +½ or −½.",
+"1 mark."
+],
+[
+"Calculate the wave number of light of wavelength 500 nm.",
+"Wave number = 1/λ = 1/5.00 × 10⁻⁷ = 2.00 × 10⁶ m⁻¹.",
+"1 mark."
+],
+[
+"How many subshells are there in the n = 3 shell, and what are they?",
+"Three: 3s, 3p and 3d, corresponding to l = 0, 1 and 2.",
+"1 mark."
+],
+[
+"State the quantum numbers of a 4d orbital.",
+"n = 4 and l = 2; m_l may be any of −2, −1, 0, 1, 2.",
+"1 mark."
+],
+[
+"Write the configuration of the sulphide ion, S²⁻ (Z = 16).",
+"S²⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶.",
+"1 mark."
+],
+[
+"What is a degenerate set of orbitals?",
+"A set of orbitals that have the same energy, such as the three p orbitals of a given shell in a field-free atom.",
+"1 mark."
+],
+[
+"Define the work function of a metal.",
+"The minimum energy required to remove an electron from the metal surface.",
+"1 mark."
+],
+[
+"Why does a line spectrum act as a fingerprint of an element?",
+"Because the set of transition energies is unique to the arrangement of levels in that element, so the pattern of lines identifies it.",
+"1 mark."
+],
+[
+"Explain why the 1s orbital has no node while 2s has one.",
+"The number of radial nodes is n − l − 1. For 1s, n − l − 1 = 0, so there is no node; for 2s it is 1, so the radial probability falls to zero once.",
+"1 mark for the formula; 1 mark for applying it to both cases."
+],
+[
+"Calculate the energy of the photon emitted when hydrogen falls from n = 2 to n = 1.",
+"E = 13.6(1 − 1/4) = 10.2 eV, that is 1.63 × 10⁻¹⁸ J.",
+"1 mark for the energy calculation; 1 mark for the conversion."
+],
+[
+"Explain why the p orbitals are three in number while the s orbital is single.",
+"For l = 0 the only allowed value of m_l is 0, giving one orbital. For l = 1 the three values −1, 0 and 1 give three orbitals oriented along the three axes.",
+"1 mark for l = 0; 1 mark for l = 1 with the three values."
+],
+[
+"State what the principal quantum number tells you about energy and size.",
+"It fixes the main energy level and hence the shell; as n increases the average distance of the electron from the nucleus increases and, for hydrogen, the energy approaches zero from below.",
+"1 mark for the energy; 1 mark for the size."
+],
+[
+"Explain why the photoelectric current increases with intensity but the stopping potential does not.",
+"Intensity fixes the number of photons arriving per second, so a brighter beam ejects more electrons and the current rises. The stopping potential depends only on the maximum kinetic energy, which is set by the frequency through hν − φ, so it is unaffected by intensity.",
+"1 mark for the current; 1 mark for the stopping potential."
+],
+[
+"Calculate the wavelength of an electron with a speed of 5.0 × 10⁶ m s⁻¹ and compare it with the size of an atom (about 0.1 nm).",
+"λ = h/(mv) = 6.626 × 10⁻³⁴/(9.109 × 10⁻³¹ × 5.0 × 10⁶) = 1.45 × 10⁻¹⁰ m, that is 0.145 nm. That is comparable with atomic dimensions, which is why electron diffraction from crystals is observable.",
+"1 mark for the substitution; 1 mark for the wavelength; 1 mark for the comparison."
+],
+[
+"Write the electronic configuration of Mn (Z = 25) and state the number of unpaired electrons.",
+"Mn: [Ar] 3d⁵ 4s². The five 3d electrons occupy five orbitals singly, so there are five unpaired electrons.",
+"1 mark for the configuration; 1 mark for the count; 1 mark for the reason."
+],
+[
+"Calculate the frequency of the photon emitted in the n = 4 to n = 2 transition of hydrogen.",
+"The energy gap is 2.55 eV = 4.09 × 10⁻¹⁹ J, so ν = E/h = 6.17 × 10¹⁴ Hz.",
+"1 mark for the energy; 1 mark for the frequency."
+],
+[
+"Explain why the electronic configuration of the elements follows the (n + l) rule rather than simple shell order.",
+"Orbital energies depend on both n and l, and penetration makes some higher-n orbitals lower in energy than lower-n ones with high l. The (n + l) rule captures this ordering, which is why 4s precedes 3d rather than the shells filling strictly in order.",
+"1 mark for orbital energy depending on n and l; 1 mark for penetration; 1 mark for the consequence."
+],
+[
+"Calculate the de Broglie wavelength of a helium atom moving at 1000 m s⁻¹. (mass of He atom = 6.65 × 10⁻²⁷ kg)",
+"λ = 6.626 × 10⁻³⁴/(6.65 × 10⁻²⁷ × 1000) = 1.0 × 10⁻¹⁰ m, about 0.1 nm — the same order as atomic spacings.",
+"1 mark for the substitution; 1 mark for the value."
+],
+[
+"Explain why the 4s orbital is occupied before 3d but the 4s electrons are lost first when a transition metal forms a cation.",
+"Filling follows the order of orbital energies at the point of filling, where 4s lies lower. Once the 3d subshell is populated, the increased nuclear charge and the different shielding make the 4s electrons higher in energy, so they are the first to be removed, as seen in Fe forming Fe²⁺ as [Ar] 3d⁶.",
+"1 mark for the filling order; 1 mark for the change after occupancy; 1 mark for the example."
+],
+[
+"Explain the photoelectric effect in terms of photons, and derive the relation between stopping potential and frequency.",
+"Light arrives as photons of energy hν. An electron absorbs one photon whole, spends φ to escape, and keeps the rest as kinetic energy, so K_max = hν − φ. The stopping potential V₀ is defined by eV₀ = K_max, so eV₀ = hν − φ, a linear relation between V₀ and ν with slope h/e. Below the threshold ν₀ = φ/h no electrons are emitted at all.",
+"2 marks for the photon picture; 2 marks for the equation; 1 mark for the slope and threshold."
+],
+[
+"Calculate the wavelength of the photon emitted in the n = 3 to n = 1 transition of hydrogen and state the series and region.",
+"E = 13.6(1 − 1/9) = 12.09 eV = 1.94 × 10⁻¹⁸ J, so λ = hc/E = 1.03 × 10⁻⁷ m = 103 nm. This is the second line of the Lyman series, in the ultraviolet.",
+"2 marks for the energy; 2 marks for the wavelength; 1 mark for series and region."
+],
+[
+"Explain what is meant by a node, and count the nodes of a 3p orbital.",
+"A node is a surface where the wave function and hence the probability density are zero. For a 3p orbital, l = 1, so the number of nodes is n − 1 = 2; one is a radial node and the other is the angular node of the p symmetry.",
+"1 mark for the definition; 2 marks for the count; 2 marks for distinguishing radial from angular."
+],
+[
+"Compare the energy-level diagrams of hydrogen and a multi-electron atom in terms of degeneracy.",
+"In hydrogen the energy depends only on n, so all orbitals of a given shell are degenerate. In a multi-electron atom shielding and penetration split the subshells, giving the order 3s < 3p < 3d within the n = 3 shell.",
+"2 marks for hydrogen; 3 marks for the multi-electron splitting with reasons."
+],
+[
+"(a) Write the electronic configuration of Ni (Z = 28) and Ni²⁺. (b) State the number of unpaired electrons in each. (c) Explain whether either species is paramagnetic. (d) State the rule that governs the removal of electrons.",
+"(a) Ni: [Ar] 3d⁸ 4s²; Ni²⁺: [Ar] 3d⁸. (b) Ni has two unpaired 3d electrons and two paired 4s electrons, so two unpaired; Ni²⁺ also has two unpaired 3d electrons. (c) Both are paramagnetic, since each has unpaired electrons. (d) Electrons are removed from the highest-energy occupied subshell, which for transition metals means the 4s electrons go first.",
+"2 marks for (a); 1 mark for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"(a) Explain why the hydrogen spectrum is described as evidence for quantisation. (b) State the formula for the energy of an electron in the nth Bohr orbit. (c) Use it to find the energy change from n = 5 to n = 2.",
+"(a) A quantised model predicts fixed energy differences and therefore fixed photon frequencies, which is exactly the discrete line pattern observed; a continuous range of possible energies would produce a continuous band. (b) Eₙ = −13.6/n² eV. (c) E₅ = −0.544 eV and E₂ = −3.40 eV, so the change is 2.86 eV, which is 4.58 × 10⁻¹⁹ J and corresponds to 434 nm.",
+"2 marks for (a); 1 mark for (b); 3 marks for (c)."
+],
+[
+"(a) State the de Broglie relation. (b) Show that for an electron accelerated through V volts, λ ≈ 1.227/√V nm. (c) Evaluate it for V = 400 V. (d) Explain why this relation was historically important for confirming the quantum model.",
+"(a) λ = h/p. (b) The kinetic energy is eV = p²/2m, so p = √(2meV) and λ = h/√(2meV); inserting the constants gives λ = 1.227/√V nm. (c) For 400 V, λ = 1.227/20 = 0.061 nm. (d) The diffraction of electrons by crystals confirmed the predicted wavelength and showed that particles have wave properties, which the Bohr model had not anticipated.",
+"1 mark for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"Read the situation and answer all parts. In a hydrogen discharge tube, atoms are excited to n = 4 and then emit as they fall back. (a) List every possible downward transition from n = 4 to n = 1. (b) State which of these produce visible light. (c) Calculate the shortest photon wavelength among them. (d) Explain why the tube glows pink rather than white.",
+"(a) The transitions are 4 → 3, 4 → 2, 4 → 1, 3 → 2, 3 → 1 and 2 → 1. (b) Visible light comes from the Balmer transitions 4 → 2 (486 nm) and 3 → 2 (656 nm); the rest are ultraviolet. (c) The shortest wavelength comes from the largest gap, 4 → 1: E = 13.6(1 − 1/16) = 12.75 eV, so λ = 1240/12.75 = 97.3 nm. (d) Because only a few wavelengths are emitted and two of them dominate the visible region — red and blue-green — the mixture is perceived as pink rather than as a full spectrum.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. An electron is confined to a region of 0.10 nm, roughly the size of an atom. (a) Use the uncertainty principle to estimate the minimum uncertainty in its momentum. (b) Convert that to an uncertainty in speed. (c) Compare it with the speed of light. (d) State what the result implies about describing an atomic electron as following a definite path.",
+"(a) Δp ≥ h/(4πΔx) = 6.626 × 10⁻³⁴/(4π × 1.0 × 10⁻¹⁰) = 5.3 × 10⁻²⁵ kg m s⁻¹. (b) Δv = Δp/m = 5.3 × 10⁻²⁵/9.109 × 10⁻³¹ = 5.8 × 10⁵ m s⁻¹. (c) That is about 0.2% of c, small enough that relativity is not needed but large enough to matter. (d) An uncertainty in speed of hundreds of kilometres per second inside a single atom means a definite trajectory is meaningless, so only a probability description — an orbital — is physically meaningful.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

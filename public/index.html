@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AxiomV | Your Knowledge. Your Foundation. Your Future.</title>
-<meta name="description" content="AxiomV is an independent, free Class 11 learning resource for Physics, Chemistry and Mathematics, organised around NCERT and the current CBSE syllabus.">
+<meta name="description" content="Free Class 11 Physics, Chemistry and Mathematics lessons, worked examples, diagrams and printable 100-mark practice papers with solutions. No registration.">
 <meta name="theme-color" content="#071426">
 <meta name="axiomv-quote-api" content="">
 <meta property="og:title" content="AxiomV | Build the foundation everything else stands on.">
@@ -17,6 +17,7 @@
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--surface);line-height:1.65}
 a{color:inherit}
+.skip{position:absolute;left:-9999px;top:auto}.skip:focus{left:12px;top:12px;z-index:10;background:#fff;padding:10px;border:2px solid #176fc1;border-radius:8px}
 a:focus-visible,button:focus-visible{outline:3px solid #8fc8ff;outline-offset:4px}
 h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15;letter-spacing:-.03em}
 .container{width:min(1120px,calc(100% - 40px));margin:0 auto}
@@ -26,6 +27,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:Sora,Inter,sans-serif;font-size:24px;font-weight:800}
 .brand svg{width:40px;height:40px}
 .brand span{color:var(--blue-a)}
+.brand .wordmark{white-space:nowrap}
 nav{display:flex;align-items:center;gap:24px}
 nav a{color:#34465d;font-size:14px;font-weight:600;text-decoration:none}
 nav a:hover{color:var(--blue-a)}
@@ -81,11 +83,13 @@ footer{padding:34px 0;background:#fff;color:#52647a;border-top:1px solid var(--b
 footer p+p{margin-top:12px}
 footer a{color:var(--blue-a)}
 @media(max-width:850px){nav a:not(.btn){display:none}.hero-grid,.promise-grid,.grid{grid-template-columns:1fr;gap:28px}.hero{padding:60px 0}}
+@media print{header,footer,.announce,.qactions,#feedback,.btn,.actions{display:none!important}.hero{padding:0;background:#fff}body{background:#fff}.card,.quote{box-shadow:none;border:1px solid #ccc}@page{margin:16mm}}
 @media(max-width:520px){.container{width:calc(100% - 28px)}.brand{font-size:21px}.brand svg{width:34px;height:34px}nav .btn{min-height:38px;padding:8px 12px;font-size:12px}.actions{display:grid}.card-dark,.quote{padding:26px}}
 </style>
 </head>
 <body>
-<div class="announce">AxiomV is being built. Study resources will always be free and available without registration.</div>
+<a class="skip" href="#top">Skip to content</a>
+<div class="announce" id="announce">Free forever · No registration · <span id="announce-count">Class 11 Physics, Chemistry and Mathematics</span></div>
 
 <header>
   <div class="container nav">
@@ -96,15 +100,14 @@ footer a{color:var(--blue-a)}
         <path d="M14 47 L32 14 L50 47" fill="none" stroke="#168BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
         <path d="M21 34 L32 52 L43 34" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="32" cy="6.5" r="2.5" fill="#fff"/>
-      </svg>
-      Axiom<span>V</span>
+      </svg><span class="wordmark">Axiom<span>V</span></span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="learn.html">Start learning</a>
+      <a href="learn.html">All chapters</a>
+      <a href="papers.html">Practice papers</a>
       <a href="progress.html">My progress</a>
-      <a href="#vision">What we're building</a>
-      <a href="#about">About</a>
-      <a class="btn btn-primary" href="#vision">Our vision</a>
+      <a href="about.html">About</a>
+      <a class="btn btn-primary" href="learn.html">Start learning</a>
     </nav>
   </div>
 </header>
@@ -115,13 +118,13 @@ footer a{color:var(--blue-a)}
       <div class="hero-copy">
         <div class="eyebrow">Independent · Free · Foundation-first</div>
         <h1>Build the foundation <span class="hl">everything else stands on.</span></h1>
-        <p>AxiomV is a free Class 11 learning initiative for Physics, Chemistry and Mathematics, beginning with NCERT-aligned resources and CBSE 2026–27 syllabus mapping.</p>
+        <p>Free Class 11 lessons for Physics, Chemistry and Mathematics: topic-by-topic explanations, worked examples, diagrams and printable 100-mark practice papers with full solutions. Mapped to the CBSE 2026–27 syllabus. No account, ever.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="learn.html">Explore free learning</a>
-          <a class="btn btn-secondary" href="#about">Read our promise</a>
-          <a class="btn btn-secondary" href="papers.html">Practice paper planner</a>
+          <a class="btn btn-primary" href="learn.html">Browse the 37 chapters</a>
+          <a class="btn btn-secondary" href="papers.html">Open practice papers</a>
+          <a class="btn btn-secondary" href="about.html#status">What is published</a>
         </div>
-        <p class="note">Launch website. Chapter-wise learning resources are being written and reviewed in stages. Roadmaps are not full notes.</p>
+        <p class="note" id="hero-status"></p>
       </div>
       <aside class="card-dark" aria-label="The AxiomV approach">
         <div class="small">The AxiomV approach</div>
@@ -143,7 +146,7 @@ footer a{color:var(--blue-a)}
       <div class="grid">
         <article class="card track"><h3>NCERT Track</h3><p>Foundation-first explanations and original exercise guidance, chapter by chapter, for the Class 11 NCERT textbooks.</p><span class="status">Resources in development</span></article>
         <article class="card track"><h3>CBSE Track</h3><p>A topic-by-topic mapping to the current CBSE curriculum, kept distinct from NCERT textbook section coverage.</p><span class="status">Resources in development</span></article>
-        <article class="card track"><h3>Future syllabus coverage</h3><p>Additional board-specific coverage will be added only after its official curriculum is independently checked and mapped.</p><span class="status">Not yet available</span></article>
+        <article class="card track"><h3>Practice papers</h3><p>Five complete 100-mark papers per chapter at rising difficulty, each with a separate answer key, worked solutions and marking scheme.</p><span class="status wip">Available per chapter</span></article>
       </div>
     </div>
   </section>
@@ -172,8 +175,8 @@ footer a{color:var(--blue-a)}
       </div>
       <div class="grid">
         <article class="card"><div class="icon" aria-hidden="true">A</div><h3>AxiomV Learn</h3><p>Original topic-wise notes, definitions, derivations, solved examples, diagrams, formula sheets and revision notes.</p></article>
-        <article class="card"><div class="icon" aria-hidden="true">V</div><h3>The V-Series (planned)</h3><p>Five reviewed 100-mark papers per chapter are a future goal. No chapter paper set is marked complete until every question, answer key and solution has been checked.</p></article>
-        <article class="card"><div class="icon" aria-hidden="true">↗</div><h3>Free learning dashboard</h3><p>Browse Class 11 Physics, Chemistry and Mathematics chapter directories. Study resources will remain open without registration.</p><p style="margin-top:16px"><a class="btn btn-primary" href="learn.html">Open AxiomV Learn</a></p></article>
+        <article class="card"><div class="icon" aria-hidden="true">V</div><h3>The V-Series</h3><p>Five 100-mark papers per chapter — foundation through examination-level — with worked solutions and marking schemes. Answer keys are on a separate tab so you can attempt the paper first.</p><p style="margin-top:12px"><a class="btn btn-primary" href="papers.html">Practise a paper</a></p></article>
+        <article class="card"><div class="icon" aria-hidden="true">↗</div><h3>Progress that stays yours</h3><p>Tick topics as you master them. Progress is stored in your own browser, never uploaded, and needs no account.</p><p style="margin-top:12px"><a class="btn btn-primary" href="progress.html">See my progress</a></p></article>
       </div>
     </div>
   </section>
@@ -187,12 +190,12 @@ footer a{color:var(--blue-a)}
         <p class="tagline">Your Knowledge. Your Foundation. Your Future.</p>
       </div>
       <ul class="checks">
-        <li>No paywall for study resources</li>
-        <li>No registration required to read or download</li>
-        <li>No claims of official board affiliation</li>
-        <li>Original explanations, not copied textbooks</li>
-        <li>Open corrections and content review</li>
-        <li>No promises of guaranteed ranks or marks</li>
+        <li>No paywall, no premium tier, no locked lessons</li>
+        <li>No registration to read, practise or print anything</li>
+        <li>No AI tutor or chatbot — just written content</li>
+        <li>Original explanations, never copied textbook pages</li>
+        <li>No claims of board affiliation or invented syllabus</li>
+        <li>Published status stated per chapter, never assumed</li>
       </ul>
     </div>
   </section>
@@ -202,12 +205,30 @@ footer a{color:var(--blue-a)}
   <div class="container">
     <p><strong>AxiomV</strong> · Independent Class 11 education initiative</p>
     <p>AxiomV is an independent educational platform. It is not affiliated with, endorsed by or connected to NCERT, CBSE, CISCE or any government body. Board names are used only to identify the syllabus. All explanations, notes, questions and solutions are original AxiomV content. Official NCERT textbooks are available from the <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbook portal</a>.</p>
+    <p>AxiomV practice papers are original and use a 100-mark AxiomV pattern, not the CBSE examination pattern. Syllabus references follow the CBSE 2026&ndash;27 Class XI curriculum.</p>
     <p>&copy; <span id="year"></span> AxiomV. Free for every student, not for sale.</p>
   </div>
 </footer>
 
+<script src="data/chapters.js"></script>
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
+
+/* Published-status line, generated from the same data the directory uses. */
+(function () {
+  var chapters = window.AXIOMV_CHAPTERS || [];
+  if (!chapters.length) return;
+  var notes = chapters.filter(function (c) { return c.status === "notes"; });
+  var papers = chapters.filter(function (c) { return c.hasPapers; });
+  var topics = chapters.reduce(function (n, c) { return n + (c.lessons || []).length; }, 0);
+  document.getElementById("announce-count").textContent =
+    notes.length + " of " + chapters.length + " chapters " + (notes.length === 1 ? "has" : "have") +
+    " full lessons · " + topics + " topics mapped";
+  document.getElementById("hero-status").textContent =
+    "Currently published: " + notes.length + " full lesson" + (notes.length === 1 ? "" : "s") +
+    (papers.length ? " and " + papers.length + " complete five-paper set" + (papers.length === 1 ? "" : "s") : "") +
+    ". The other chapters show a topic roadmap while their lessons are written — roadmaps are not notes.";
+})();
 document.getElementById("ist-date").textContent = new Intl.DateTimeFormat("en-IN", {
   timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric"
 }).format(new Date());

@@ -1,0 +1,152 @@
+[
+[
+"Define the resultant of two vectors.",
+"The single vector that produces the same effect as the two acting together; geometrically, the diagonal of the parallelogram formed by them.",
+"1 mark."
+],
+[
+"Write the angle between two vectors in terms of their dot product.",
+"cos θ = A · B / (|A||B|).",
+"1 mark."
+],
+[
+"State the direction of the centripetal acceleration.",
+"Towards the centre of the circular path, perpendicular to the velocity.",
+"1 mark."
+],
+[
+"A projectile's time of flight is doubled at the same launch angle. By what factor does the maximum height change?",
+"Four, because H = gT²/8 at a fixed angle, so H ∝ T².",
+"1 mark."
+],
+[
+"Give an example of a scalar product whose result is negative.",
+"The work done by friction on a sliding block: F · d is negative because friction opposes the motion.",
+"1 mark."
+],
+[
+"What is meant by the rectangular components of a vector?",
+"The projections of the vector along two mutually perpendicular axes, whose vector sum reconstructs the original vector.",
+"1 mark."
+],
+[
+"State the relation between angular acceleration and tangential acceleration.",
+"a_t = αr, for a point at distance r from the axis of rotation.",
+"1 mark."
+],
+[
+"Why is the horizontal velocity of a projectile constant?",
+"Because no horizontal force acts after launch, so by Newton's first law the horizontal velocity does not change.",
+"1 mark."
+],
+[
+"Express the unit vector along 3î + 4ĵ.",
+"Divide by the magnitude 5 to get 0.6î + 0.8ĵ.",
+"1 mark."
+],
+[
+"State one situation in which the vector product of two vectors is zero.",
+"When the vectors are parallel or anti-parallel, since sin θ = 0.",
+"1 mark."
+],
+[
+"A vector A has magnitude 10 and makes 60° with the x-axis. Find A · î and A · ĵ.",
+"A · î = A cos 60° = 5.0, the x-component, and A · ĵ = A sin 60° = 8.66, the y-component. Dotting with a unit vector returns the component along that axis.",
+"1 mark for A · î = 5.0; 1 mark for A · ĵ = 8.66 with the interpretation."
+],
+[
+"A particle moves on a circle of radius 1.5 m with a centripetal acceleration of 6 m s⁻². Find its speed and period.",
+"a꜀ = v²/r gives v² = 9, so v = 3.0 m s⁻¹. Then T = 2πr/v = 2π(1.5)/3.0 = 3.14 s.",
+"1 mark for v = 3.0 m s⁻¹; 1 mark for T = 3.14 s."
+],
+[
+"A projectile is fired at 25 m s⁻¹. What is the greatest horizontal distance it can cover on level ground?",
+"The maximum range occurs at 45° and equals u²/g = 625/9.8 = 63.8 m.",
+"1 mark for using θ = 45°; 1 mark for 63.8 m."
+],
+[
+"Prove that î × ĵ = k̂.",
+"By the right-hand rule, rotating î towards ĵ through 90° gives a vector perpendicular to both, which is k̂ by convention. In determinant form the k̂ component is (1)(1) − (0)(0) = 1 and the others vanish. The choice k̂ = î × ĵ fixes the right-handedness of the coordinate system.",
+"1 mark for the right-hand rule argument; 1 mark for the determinant or handedness statement."
+],
+[
+"Explain why the range is the same for θ and 90° − θ but the maximum heights differ.",
+"R depends on sin 2θ, and sin 2θ = sin(180° − 2θ), so the two angles give equal ranges. H depends on sin²θ, and sin²(90° − θ) = cos²θ, which differs from sin²θ unless θ = 45°.",
+"1 mark for the sine identity behind the equal ranges; 1 mark for the cos² argument for the heights."
+],
+[
+"A ball is thrown at 12 m s⁻¹ at 30°. Does it reach a roof 3 m high?",
+"u_y = 6.0 m s⁻¹. Solving 3 = 6t − 4.9t² gives 4.9t² − 6t + 3 = 0, whose discriminant is 36 − 58.8 = −22.8. The discriminant is negative, so there is no real solution and the ball never reaches 3 m. Its maximum height is 36/19.6 = 1.84 m.",
+"1 mark for the components; 1 mark for the quadratic; 1 mark for the negative discriminant or the maximum-height comparison."
+],
+[
+"Three forces of 4 N, 6 N and 8 N act at a point. Find the possible range of the resultant magnitude.",
+"The maximum occurs when all three act in the same direction: 18 N. The two smaller forces can oppose the largest with a combined 10 N against 8 N, so the vectors can close to give zero. The resultant therefore ranges from 0 to 18 N.",
+"1 mark for the maximum 18 N; 2 marks for the zero-minimum argument; 2 marks for the complete range."
+],
+[
+"A projectile is launched at 45° with a range of 90 m. Find its maximum height.",
+"At 45°, R = u²/g = 90, so u² = 882. Then H = u² sin²45°/(2g) = 441/19.6 = 22.5 m. Equivalently R = 4H, so H = 90/4 = 22.5 m.",
+"1 mark for u² from the range; 1 mark for H = 22.5 m; 1 mark for the R = 4H check."
+],
+[
+"A particle moves on a circle of radius 0.4 m with an angular acceleration of 3 rad s⁻². Starting from rest, find its angular speed after 2 s and its centripetal acceleration then.",
+"ω = αt = 6.0 rad s⁻¹ and a꜀ = ω²r = 36 × 0.4 = 14.4 m s⁻².",
+"1 mark for ω = 6.0 rad s⁻¹; 1 mark for a꜀ = ω²r; 1 mark for 14.4 m s⁻²."
+],
+[
+"A ball is projected at 20 m s⁻¹ at 53° and lands on a platform 6 m high. Find the times at which it is at that height.",
+"u_y = 16.0 m s⁻¹. Solving 6 = 16t − 4.9t² gives 4.9t² − 16t + 6 = 0, with roots t = 0.433 s and t = 2.83 s. It first reaches 6 m at 0.433 s going up and passes that height again at 2.83 s coming down.",
+"2 marks for the quadratic; 2 marks for both roots; 1 mark for identifying the first crossing."
+],
+[
+"A particle's position is r = 3cos(ωt) î + 3sin(ωt) ĵ. Show that it moves on a circle, find its speed, and find the direction of its acceleration.",
+"The magnitude of r is √(9cos²ωt + 9sin²ωt) = 3, constant, so the path is a circle of radius 3. Differentiating, v = −3ω sin(ωt) î + 3ω cos(ωt) ĵ with magnitude 3ω, so the speed is constant. Then a = dv/dt = −3ω²cos(ωt) î − 3ω²sin(ωt) ĵ = −ω²r, which is opposite to r, so it points to the centre with magnitude ω²r = v²/r.",
+"1 mark for the constant |r|; 2 marks for the velocity and speed; 1 mark for a = −ω²r; 1 mark for the centripetal interpretation."
+],
+[
+"Read the situation and answer all parts. A ball is kicked at 16 m s⁻¹ at 40° from the top of a 20 m building. Take g = 9.8 m s⁻².\n(a) Find the components of the initial velocity.\n(b) Find the total time in the air.\n(c) Find the horizontal distance from the base at which it lands.\n(d) Find the speed with which it lands.",
+"(a) uₓ = 16 cos 40° = 12.26 m s⁻¹ and u_y = 16 sin 40° = 10.28 m s⁻¹ upward.\n(b) −20 = 10.28t − 4.9t², so 4.9t² − 10.28t − 20 = 0 and the positive root is t = 3.33 s.\n(c) x = 12.26 × 3.33 = 40.8 m.\n(d) v_y = 10.28 − 9.8(3.33) = −22.4 m s⁻¹, so the landing speed is √(12.26² + 22.4²) = 25.5 m s⁻¹.",
+"3 marks for (a); 3 marks for the quadratic and the time; 3 marks for the distance; 3 marks for the landing speed."
+],
+[
+"Read the situation and answer all parts. A satellite orbits 600 km above the surface, where the orbital radius is 6.98 × 10⁶ m and the centripetal acceleration is 8.2 m s⁻².\n(a) Find its orbital speed.\n(b) Find its period in seconds and in minutes.\n(c) Explain why this acceleration is smaller than g at the surface.\n(d) State what happens to the period for a larger orbit under the same law.",
+"(a) a꜀ = v²/r gives v² = 8.2 × 6.98 × 10⁶ = 5.72 × 10⁷, so v = 7.57 × 10³ m s⁻¹.\n(b) T = 2πr/v = 2π(6.98 × 10⁶)/(7.57 × 10³) = 5.79 × 10³ s, which is 96.6 minutes.\n(c) Gravity weakens with distance as 1/r², so at 6.98 × 10⁶ m it is less than the 9.8 m s⁻² at the surface radius of 6.4 × 10⁶ m.\n(d) A larger orbit has a larger r and a smaller v, and T = 2πr/v increases; Kepler's third law states this as T² ∝ r³.",
+"3 marks for (a); 3 marks for (b) in both units; 3 marks for (c); 3 marks for (d)."
+],
+[
+"A particle is projected at 20 m s⁻¹ at 30° above the horizontal from level ground. Find the horizontal range and the maximum height.",
+"uₓ = 17.32 m s⁻¹ and u_y = 10.0 m s⁻¹. R = u² sin 60°/g = 400(0.866)/9.8 = 35.4 m and H = 100/19.6 = 5.10 m.",
+"1 mark for the components; 1 mark for R; 1 mark for H."
+],
+[
+"Find the scalar product of 4î − 3ĵ and 2î + ĵ, and hence the angle between them.",
+"A · B = 8 − 3 = 5. |A| = 5 and |B| = √5 = 2.236, so cos θ = 5/11.18 = 0.447 and θ = 63.4°.",
+"1 mark for the dot product; 1 mark for the magnitudes; 1 mark for 63.4°."
+],
+[
+"A body moves on a circle of radius 3 m at 6 m s⁻¹. Find its period and the number of revolutions in one minute.",
+"T = 2πr/v = 2π(3)/6 = 3.14 s, so in 60 s it makes 60/3.14 = 19.1 revolutions.",
+"1 mark for T = 3.14 s; 1 mark for 19.1 revolutions; 1 mark for the conversion to a minute."
+],
+[
+"Explain why a projectile fired at 89° has almost the same range as one fired at 1°.",
+"Both angles are symmetric about 45°, since 89° + 1° = 90°, and R depends only on sin 2θ. Here sin 178° = sin 2° = 0.035, so both ranges are small and equal; the 89° throw rises far higher and stays up far longer.",
+"1 mark for the symmetry; 2 marks for the equal sine values and the differing heights."
+],
+[
+"A particle moves with position r = 5cos(2t) î + 5sin(2t) ĵ. Find its speed and the magnitude of its acceleration.",
+"|r| = 5, so the motion is a circle of radius 5 with ω = 2 rad s⁻¹. Then v = ωr = 10 m s⁻¹ and a꜀ = ω²r = 20 m s⁻².",
+"1 mark for identifying ω = 2; 1 mark for v; 1 mark for a꜀."
+],
+[
+"Read the situation and answer all parts. A ball is thrown at 18 m s⁻¹ at 25° from a point 1.2 m above level ground. Take g = 9.8 m s⁻².\n(a) Find the velocity components.\n(b) Find the time in the air.\n(c) Find the horizontal distance travelled.\n(d) State whether the flight is symmetric and why.",
+"(a) uₓ = 18 cos 25° = 16.31 m s⁻¹ and u_y = 18 sin 25° = 7.61 m s⁻¹.\n(b) −1.2 = 7.61t − 4.9t² gives 4.9t² − 7.61t − 1.2 = 0, so t = (7.61 + 9.02)/9.8 = 1.70 s.\n(c) x = 16.31 × 1.70 = 27.7 m.\n(d) The flight is not symmetric, because the ball lands 1.2 m below its launch height, so the rising and falling halves take different times.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"A projectile is fired with a speed of 30 m s⁻¹ at an angle of 25°. Taking the horizontal as the x-axis, find the horizontal component of the velocity after 1 s.",
+"uₓ = 30 cos 25° = 27.19 m s⁻¹, and the horizontal component never changes in flight, so it is still 27.19 m s⁻¹ after 1 s. Only the vertical component changes.",
+"1 mark for uₓ; 2 marks for stating that it is unchanged with the reason."
+]
+]

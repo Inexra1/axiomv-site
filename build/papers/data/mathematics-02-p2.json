@@ -1,0 +1,152 @@
+[
+[
+"If A × B = {(1, a), (1, b), (2, a), (2, b)}, find A and B.",
+"The first entries are 1 and 2, so A = {1, 2}; the second entries are a and b, so B = {a, b}.",
+"1 mark for each set."
+],
+[
+"What is the domain of the identity function on R?",
+"R, and its range is also R.",
+"1 mark."
+],
+[
+"Find the value of log₂ 8 and log₁₀ 1.",
+"log₂ 8 = 3 because 2³ = 8; log₁₀ 1 = 0 because 10⁰ = 1.",
+"1 mark for both."
+],
+[
+"State the vertical-line test.",
+"A curve in the plane is the graph of a function of x exactly when no vertical line meets it in more than one point.",
+"1 mark."
+],
+[
+"Write the domain of f(x) = √(x + 7).",
+"[−7, ∞), since x + 7 ≥ 0.",
+"1 mark."
+],
+[
+"Evaluate f(x) = x² − 3 at x = 0 and x = 2.",
+"f(0) = −3 and f(2) = 1.",
+"1 mark."
+],
+[
+"How many functions are there from a 2-element set to a 4-element set?",
+"4² = 16, since each of the two inputs independently chooses one of four outputs.",
+"1 mark."
+],
+[
+"Is the set {(1, 5), (2, 5), (3, 5)} a function? What is its range?",
+"Yes: every input has exactly one image, and all three use the same one. The range is {5}.",
+"1 mark for yes; 1 mark for the range."
+],
+[
+"Find sgn(4) − sgn(−4).",
+"sgn(4) = 1 and sgn(−4) = −1, so the difference is 2.",
+"1 mark."
+],
+[
+"What is the range of f(x) = 5?",
+"The single value {5}; the graph is a horizontal line.",
+"1 mark."
+],
+[
+"Explain why the relation x² + y² = 4 is not a function of x.",
+"For x between −2 and 2 the equation gives two y-values, y = ±√(4 − x²), so one input has two images. The circle fails the vertical-line test.",
+"1 mark for the two values; 1 mark for the failed test."
+],
+[
+"Distinguish between a relation and a function using a single example.",
+"The relation {(1, 2), (1, 3)} from {1, 2} to {2, 3, 4} is not a function because the input 1 has two images, while {(1, 2), (2, 3)} is a function because each input has exactly one. Every function is a relation, but not conversely.",
+"1 mark for the example; 1 mark for the containment direction."
+],
+[
+"Find the domain of f(x) = log(x − 5).",
+"The argument must be positive, so x − 5 > 0 and the domain is (5, ∞).",
+"1 mark for the strict inequality; 1 mark for the interval."
+],
+[
+"If f(x) = x + 1 and g(x) = x², find (f − g)(3).",
+"(f − g)(3) = f(3) − g(3) = 4 − 9 = −5.",
+"1 mark for the definition; 1 mark for −5."
+],
+[
+"Find the range of f(x) = |x| + 2.",
+"The modulus is at least 0, so the least value is 2 and the range is [2, ∞).",
+"1 mark for the shift; 1 mark for the range."
+],
+[
+"Find the domain of f(x) = 1/√(x − 1).",
+"Two conditions apply: the root needs x − 1 ≥ 0, and the denominator needs √(x − 1) ≠ 0, so x ≠ 1. Together they give x > 1, that is the domain (1, ∞).",
+"1 mark for the root condition; 1 mark for the denominator condition; 1 mark for (1, ∞)."
+],
+[
+"Let f(x) = 2x + 3 and g(x) = x − 1. Find f ∘ g and g ∘ f, and state whether they are equal.",
+"(f ∘ g)(x) = 2(x − 1) + 3 = 2x + 1 and (g ∘ f)(x) = (2x + 3) − 1 = 2x + 2. They are not equal since the constants differ.",
+"1 mark for each composite; 1 mark for the comparison."
+],
+[
+"Show that f : R → R, f(x) = 7 − 3x is one-one.",
+"If f(a) = f(b) then 7 − 3a = 7 − 3b, so −3a = −3b and a = b. Hence f is one-one.",
+"1 mark for the assumption; 1 mark for the algebra; 1 mark for the conclusion."
+],
+[
+"Find the range of f(x) = 3/(x − 1).",
+"Let y = 3/(x − 1). Then x − 1 = 3/y, so x = 1 + 3/y, which is real for every y ≠ 0. The range is R − {0}.",
+"1 mark for solving for x; 1 mark for excluding 0; 1 mark for the answer."
+],
+[
+"A relation R on {1, 2, 3} is {(2, 1), (1, 2), (2, 3)}. State, with reasons, whether R is symmetric and whether R is transitive.",
+"R is not symmetric, because (2, 3) ∈ R but (3, 2) ∉ R. R is not transitive either: (1, 2) and (2, 3) are in R but (1, 3) is not.",
+"1 mark for the symmetry verdict with reason; 2 marks for the transitivity verdict with reason."
+],
+[
+"Let f(x) = x² for x ≥ 0 and f(x) = 2x for x < 0. Find f(−3), f(0), f(2) and the range of f.",
+"f(−3) = −6 using the second rule, f(0) = 0 and f(2) = 4 using the first. For x ≥ 0 the values are [0, ∞); for x < 0 the values are (−∞, 0). The range is all of R.",
+"1 mark for each value; 1 mark for each piece's range; 1 mark for the union."
+],
+[
+"Find the domain of f(x) = √(x² − 4)/(x − 3).",
+"The root gives x² − 4 ≥ 0, so x ≤ −2 or x ≥ 2. The denominator excludes x = 3. The domain is (−∞, −2] ∪ [2, 3) ∪ (3, ∞).",
+"1 mark for the root's solution; 1 mark for excluding 3; 1 mark for the union with correct brackets."
+],
+[
+"Show that f : R → R, f(x) = 2x³ is a bijection and find a formula for its inverse.",
+"One-one: 2a³ = 2b³ gives a³ = b³ and hence a = b. Onto: for any b, take a = (b/2)^(1/3), which is real, and f(a) = b. So f is bijective. Its inverse is f⁻¹(y) = (y/2)^(1/3).",
+"1 mark for one-one; 1 mark for onto; 1 mark for bijective; 1 mark for the inverse formula."
+],
+[
+"Sketch the description of y = [x] for −1 ≤ x ≤ 2 by listing the value on each interval.",
+"On [−1, 0) the value is −1; on [0, 1) it is 0; on [1, 2) it is 1; and at x = 2 it is 2. The graph is a staircase rising one unit at each integer.",
+"1 mark for each interval; 1 mark for the endpoint at 2."
+],
+[
+"The functions f(x) = x − 1 and g(x) = (x² − 1)/(x + 1) look similar. Are they equal? Justify.",
+"g(x) simplifies to x − 1 wherever x ≠ −1, but g is undefined at x = −1 while f is defined there. Since the domains differ, the functions are not equal.",
+"1 mark for the simplification; 1 mark for the excluded point; 1 mark for the correct conclusion."
+],
+[
+"Read the situation and answer all parts. A courier charges ₹40 plus ₹15 per kilogram or part of a kilogram, so the charge is f(x) = 40 + 15([x] + 1) for x > 0. (a) Find the charge for 2.3 kg. (b) Find the charge for exactly 2 kg. (c) Explain the rule that makes f a function and check it. (d) State the range of f for 0 < x ≤ 3.",
+"(a) [2.3] + 1 = 3, so f = 40 + 45 = 85 rupees. (b) [2] + 1 = 3, so the charge is 85 rupees as well. (c) Every mass x > 0 gives one value of [x], and hence one charge, so the rule assigns exactly one output to each input — that is the definition of a function. (d) For 0 < x ≤ 3 the bracket takes the values 0, 1, 2, giving 55, 70 and 85, so the range is {55, 70, 85}.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A balloon's radius grows as r(t) = 2t + 1 cm after t seconds, and its volume is V(r) = (4/3)πr³. (a) Write V as a function of t. (b) Find the volume at t = 2 s. (c) State the domain of the composite for physical reasons. (d) Explain why V ∘ r and r ∘ V are not the same function.",
+"(a) V(t) = (4/3)π(2t + 1)³. (b) At t = 2 the radius is 5 cm, so V = (4/3)π(125) = 523.6 cm³. (c) Time cannot be negative, so the domain is [0, ∞). (d) V takes a radius and returns a volume, while r takes a time and returns a radius; the two have different domains and different meanings, so composing them in the other order is not even defined.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Let f(x) = x/(x − 2) for x ≠ 2. Find the value of f(f(x)) and state its domain.",
+"f(f(x)) = [x/(x − 2)] / ([x/(x − 2)] − 2) = [x/(x − 2)] / ([(x − 2x + 4)/(x − 2)]) = x/(4 − x). That expression needs x ≠ 4, and the original needs x ≠ 2, so the domain of f ∘ f is R − {2, 4}.",
+"1 mark for the substitution; 2 marks for the simplification; 2 marks for x ≠ 4; 1 mark for x ≠ 2."
+],
+[
+"Read the situation and answer all parts. A wire of length 40 cm is bent into a rectangle of length l cm and width w cm. (a) Write w as a function of l. (b) Write the area A as a function of l alone. (c) State the domain of A and explain the restrictions physically. (d) Find the range of A and the length that maximises it.",
+"(a) 2(l + w) = 40 gives w = 20 − l. (b) A(l) = l(20 − l) = 20l − l². (c) Both sides must be positive, so 0 < l < 20; lengths outside this give a negative or zero width. (d) Completing the square, A = 100 − (l − 10)², so the maximum area is 100 cm² at l = 10 (a square) and the range is (0, 100].",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A phone plan charges ₹200 per month for up to 100 minutes, then ₹1.50 for every additional minute or part of a minute. Let C(t) be the cost for t minutes used in a month. (a) Find C(80), C(100) and C(103.5). (b) Write C(t) as a piecewise function. (c) State the domain and range of C for 0 ≤ t ≤ 105. (d) Explain why C is not one-one, and where it could be made one-one by restricting the domain.",
+"(a) C(80) = 200, C(100) = 200, and C(103.5) = 200 + 1.50×4 = 206 since the half minute counts as a part. (b) C(t) = 200 for 0 ≤ t ≤ 100, and C(t) = 200 + 1.50⌈t − 100⌉ for t > 100. (c) The domain is [0, 105] and the range is {200, 201.50, 203, 204.50, 206, 207.50}. (d) Every t in [0, 100] gives the same output, so the function is not one-one there; restricting the domain to t > 100 makes each extra minute cost more and the function then becomes one-one.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

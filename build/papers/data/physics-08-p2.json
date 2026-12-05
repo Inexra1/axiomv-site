@@ -1,0 +1,152 @@
+[
+[
+"What kind of stress does a hanging wire experience?",
+"Tensile stress — the load pulls the wire apart along its length.",
+"1 mark."
+],
+[
+"What kind of strain is ΔV/V?",
+"Volumetric strain — fractional change in volume.",
+"1 mark."
+],
+[
+"Write the unit of Young's modulus.",
+"Pascal (Pa) = N m⁻², same as pressure.",
+"1 mark."
+],
+[
+"Is strain dimensionless?",
+"Yes — it is a ratio of like quantities.",
+"1 mark."
+],
+[
+"What does the bulk modulus measure?",
+"Resistance to uniform volume change under pressure.",
+"1 mark."
+],
+[
+"Write the relation among Y, B, G for an isotropic solid.",
+"Y = 9BG/(3B + G).",
+"1 mark."
+],
+[
+"What is Poisson's ratio for cork approximately?",
+"Nearly zero — cork hardly changes sideways when stretched.",
+"1 mark."
+],
+[
+"What is elastic energy density?",
+"Energy stored per unit volume = ½ × stress × strain.",
+"1 mark."
+],
+[
+"Name the point on the stress–strain curve beyond which deformation is permanent.",
+"The elastic limit (yield point marks the onset of noticeable plastic flow).",
+"1 mark."
+],
+[
+"Is rubber Hookean over a large strain range?",
+"No — rubber does not obey Hooke's law over a wide range.",
+"1 mark."
+],
+[
+"A brass wire of length 1.5 m and area 2.0 mm² carries a 4 kg load. Find the stress. Take g = 9.8.",
+"Stress = (4 × 9.8)/(2.0 × 10⁻⁶) = 1.96 × 10⁷ Pa.",
+"1 mark for F; 1 mark for stress."
+],
+[
+"Find its extension if Y_brass = 1.0 × 10¹¹ Pa.",
+"ΔL = FL/(AY) = (39.2 × 1.5)/(2.0 × 10⁻⁶ × 1.0 × 10¹¹) = 2.94 × 10⁻⁴ m = 0.29 mm.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A 1 m³ block of water is compressed by pressure 5 × 10⁶ Pa. Take B = 2.2 × 10⁹ Pa. Find ΔV.",
+"ΔV = −pV/B = −(5 × 10⁶ × 1)/(2.2 × 10⁹) = −2.3 × 10⁻³ m³ = −2.3 litres.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A material has B = 2 × 10¹¹ Pa and G = 0.8 × 10¹¹ Pa. Estimate Y.",
+"Y = 9BG/(3B + G) = 9 × 2 × 0.8 × 10²²/(6 × 10¹¹ + 0.8 × 10¹¹) = 14.4/6.8 × 10¹¹ ≈ 2.1 × 10¹¹ Pa.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"A steel rod is stretched with longitudinal strain 3 × 10⁻⁴. Take σ = 0.3. Find lateral strain.",
+"Lateral strain = −σ × 3 × 10⁻⁴ = −9 × 10⁻⁵; the rod thins by 0.009%.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive ΔL = FL/(AY) from the definitions of stress, strain and Y.",
+"Y = (F/A)/(ΔL/L) → ΔL = FL/(AY).",
+"1 mark for definitions; 2 marks for rearrangement."
+],
+[
+"A 5.0 m wire of area 3.0 mm² stretches 1.5 mm under a 20 kg load. Find Y.",
+"Y = FL/(AΔL) = (20 × 9.8 × 5.0)/(3.0 × 10⁻⁶ × 1.5 × 10⁻³) ≈ 2.18 × 10¹¹ Pa.",
+"1 mark for substitutions; 2 marks for Y."
+],
+[
+"Derive elastic energy density = ½ × stress × strain.",
+"Work = ½FΔL; divide by volume AL: ½(F/A)(ΔL/L) = ½ × stress × strain.",
+"1 mark for work; 1 mark for division; 1 mark for result."
+],
+[
+"A wire stores energy density 4.0 × 10³ J m⁻³ at stress 2.0 × 10⁷ Pa. Find its strain.",
+"strain = 2 × energy density / stress = 8.0 × 10³/2.0 × 10⁷ = 4.0 × 10⁻⁴.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"Find the work done in stretching a spring of k = 200 N m⁻¹ by 5 cm, and compare with elastic energy ½kx².",
+"W = ½kx² = ½ × 200 × (0.05)² = 0.25 J — identical to elastic energy with F = kx.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"A wire is stretched beyond its elastic limit and then unloaded. Does it return to its original length?",
+"No — beyond the elastic limit the deformation is plastic, so a permanent set remains after unloading.",
+"1 mark for answer; 1 mark for reason."
+],
+[
+"A wire of length L stretches ΔL under load F. A second wire of the same material has length L/2 and area 2A under load 2F. Compare extensions.",
+"ΔL ∝ FL/A. Second wire: (2F)(L/2)/(2A) = FL/(2A) = ΔL/2 — half the extension.",
+"2 marks for scaling; 2 marks for ratio."
+],
+[
+"Derive bulk modulus B = −p/(ΔV/V) and explain the minus sign.",
+"B = pressure/(volumetric strain magnitude) = −p/(ΔV/V); ΔV < 0 under pressure so the sign keeps B positive.",
+"2 marks for formula; 2 marks for sign."
+],
+[
+"A hydraulic press uses oil (B ≈ 10⁹ Pa). Explain qualitatively why oil is suitable.",
+"Oil's large bulk modulus means its volume barely changes under pressure, so pressure applied at one piston is transmitted nearly undiminished to the other — Pascal's principle works.",
+"2 marks for B argument; 2 marks for transmission."
+],
+[
+"Compare the fractional diameter change of a steel (σ = 0.3) and rubber (σ = 0.5) wire under the same longitudinal strain.",
+"Lateral strain magnitude = σ × longitudinal strain, so rubber's diameter changes 0.5/0.3 ≈ 1.7 times more.",
+"2 marks for proportionality; 2 marks for ratio."
+],
+[
+"A metal wire of length 2.0 m, area 1.0 mm² stretches 2.0 mm under a 15 kg load. Find Y and the stored energy. Take g = 9.8.",
+"Y = FL/(AΔL) = (15 × 9.8 × 2.0)/(1.0 × 10⁻⁶ × 2.0 × 10⁻³) = 1.47 × 10¹¹ Pa. U = ½FΔL = ½ × 147 × 2.0 × 10⁻³ = 0.147 J.",
+"2 marks for Y; 2 marks for U; 1 mark for units."
+],
+[
+"A spherical rubber ball (B ≈ 10⁶ Pa) of volume 5 litres is squeezed by pressure 2 × 10⁵ Pa. Find ΔV.",
+"ΔV = −pV/B = −(2 × 10⁵ × 5 × 10⁻³)/10⁶ = −1.0 × 10⁻³ m³ = −1 litre — a 20% volume change.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"A steel wire and a copper wire of equal dimensions carry equal loads. The steel stretches 0.4 mm. How much does copper stretch? Take Y values as standard.",
+"ΔL_cu/ΔL_st = Y_st/Y_cu = 2.0/1.1 ≈ 1.82, so copper stretches 0.4 × 1.82 ≈ 0.73 mm.",
+"2 marks for inverse ratio; 2 marks for value."
+],
+[
+"Read the situation and answer all parts. A steel wire of length 5.0 m, diameter 3.0 mm, carries a 50 kg load. Take Y = 2.0 × 10¹¹ Pa, g = 9.8 m s⁻². (a) Stress. (b) Strain. (c) Extension. (d) Stored energy.",
+"(a) A = π(1.5 × 10⁻³)² = 7.07 × 10⁻⁶ m²; stress = 490/7.07 × 10⁻⁶ = 6.93 × 10⁷ Pa. (b) strain = 6.93 × 10⁷/2.0 × 10¹¹ = 3.47 × 10⁻⁴. (c) ΔL = strain × 5.0 = 1.73 × 10⁻³ m = 1.7 mm. (d) U = ½FΔL = ½ × 490 × 1.73 × 10⁻³ = 0.42 J.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A copper cube of side 5.0 cm is subjected to uniform pressure 3 × 10⁷ Pa. Take B_copper = 1.4 × 10¹¹ Pa, density 8.9 × 10³ kg m⁻³. (a) Fractional volume change. (b) Actual volume change. (c) Change in density. (d) Explain why the density change is negligible.",
+"(a) ΔV/V = −3 × 10⁷/1.4 × 10¹¹ = −2.1 × 10⁻⁴. (b) V = 1.25 × 10⁻⁴ m³; ΔV = −2.7 × 10⁻⁸ m³. (c) mass fixed = 8.9 × 10³ × 1.25 × 10⁻⁴ = 1.11 kg; Δρ/ρ = −ΔV/V = +2.1 × 10⁻⁴, density rises 0.021%. (d) The fractional change is tiny, so for practical purposes copper (and most solids/liquids) is incompressible under such pressures.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

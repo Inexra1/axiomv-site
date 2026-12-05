@@ -1,0 +1,152 @@
+[
+[
+"Write the three kinds of strain.",
+"Longitudinal (ΔL/L), volumetric (ΔV/V), shear (Δx/L).",
+"1 mark."
+],
+[
+"What is Hooke's law valid within?",
+"The proportional limit.",
+"1 mark."
+],
+[
+"Write Y in terms of stress and strain.",
+"Y = stress/strain.",
+"1 mark."
+],
+[
+"Write B in terms of pressure and volume strain.",
+"B = −p/(ΔV/V).",
+"1 mark."
+],
+[
+"What is the unit of compressibility?",
+"Compressibility is measured in inverse pascals, Pa⁻¹, since it is the reciprocal of the bulk modulus.",
+"1 mark."
+],
+[
+"Write shear modulus G.",
+"G = shear stress/shear strain.",
+"1 mark."
+],
+[
+"Give the typical range of Poisson's ratio for ordinary solids.",
+"For most ordinary solids Poisson's ratio lies between 0 and 0.5 (cork near 0, rubber near 0.5, steel about 0.3).",
+"1 mark."
+],
+[
+"On what quantities does the elastic energy stored in a wire depend?",
+"It depends on the stretching force and the extension: U = ½FΔL — equivalently on the stress, strain and volume of the wire.",
+"1 mark."
+],
+[
+"State the symbol of Poisson's ratio and what a positive value means.",
+"Poisson's ratio is written σ; a positive value means the material contracts sideways (negative lateral strain) when stretched (positive longitudinal strain).",
+"1 mark."
+],
+[
+"What does Y = 9BG/(3B + G) relate?",
+"The three elastic moduli of an isotropic solid.",
+"1 mark."
+],
+[
+"A wire of area 1.0 mm² under 5 kg — stress?",
+"Stress = 49/1.0 × 10⁻⁶ = 4.9 × 10⁷ Pa.",
+"1 mark for F; 1 mark for value."
+],
+[
+"Same wire, Y = 2.0 × 10¹¹ Pa, length 1.5 m — extension?",
+"ΔL = (49 × 1.5)/(1.0 × 10⁻⁶ × 2.0 × 10¹¹) = 3.7 × 10⁻⁴ m = 0.37 mm.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A liquid volume 4 litres under 5 × 10⁶ Pa, B = 2 × 10⁹ Pa — ΔV?",
+"ΔV = −(5 × 10⁶ × 4 × 10⁻³)/(2 × 10⁹) = −1.0 × 10⁻⁵ m³ = −10 cm³.",
+"1 mark for conversion; 2 marks for value."
+],
+[
+"Steel Y ≈ 2 × 10¹¹ Pa vs rubber Y ≈ 10⁷ Pa — which stretches more under equal load and equal dimensions?",
+"Rubber — its Y is ~2 × 10⁴ times smaller, so it stretches that much more.",
+"1 mark for answer; 2 marks for factor."
+],
+[
+"Wire strain 2 × 10⁻⁴, Y = 2 × 10¹¹ Pa — energy density?",
+"½Y(strain)² = ½ × 2 × 10¹¹ × 4 × 10⁻⁸ = 4.0 × 10³ J m⁻³.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Derive ΔL = FL/(AY).",
+"Y = (F/A)/(ΔL/L) → ΔL = FL/(AY).",
+"1 mark for definitions; 2 marks for result."
+],
+[
+"Wire area 2.5 mm², length 3.0 m, stretches 0.9 mm under 15 kg. Find Y.",
+"Y = (15 × 9.8 × 3.0)/(2.5 × 10⁻⁶ × 0.9 × 10⁻³) = 1.96 × 10¹¹ Pa.",
+"1 mark for substitutions; 2 marks for Y."
+],
+[
+"Water volume 2 litres under 6 × 10⁶ Pa, B = 2.2 × 10⁹ Pa — ΔV in cm³?",
+"ΔV = −(6 × 10⁶ × 2 × 10⁻³)/(2.2 × 10⁹) = −5.5 × 10⁻⁶ m³ = −5.5 cm³.",
+"1 mark for conversion; 2 marks for value."
+],
+[
+"Derive energy density = ½ × stress × strain.",
+"Work = ½FΔL; per volume AL gives ½(F/A)(ΔL/L) = ½ × stress × strain.",
+"1 mark for work; 1 mark for volume division; 1 mark for result."
+],
+[
+"Wire under stress 3 × 10⁷ Pa, energy density 1.5 × 10³ J m⁻³ — find strain.",
+"strain = 2 × energy density/stress = 3 × 10³/3 × 10⁷ = 1.0 × 10⁻⁴.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"A wire is stretched within the elastic limit and then the load is removed suddenly. What happens?",
+"It returns to its original length — elastic deformation is fully recoverable within the elastic limit, and the stored energy is released.",
+"1 mark for answer; 1 mark for reason."
+],
+[
+"Wire L, A, Y stretches ΔL under F. Second wire: length L/2, area 4A, load F/2. Compare.",
+"ΔL′ = (F/2)(L/2)/(4A Y) = FL/(16AY) = ΔL/16 — one sixteenth.",
+"2 marks for substitutions; 2 marks for factor."
+],
+[
+"Derive B = −pV/ΔV and unit.",
+"B = −p/(ΔV/V) = −pV/ΔV, unit Pa.",
+"1 mark for form; 2 marks for unit."
+],
+[
+"Why does a crane's steel cable have large cross-section?",
+"To keep stress F/A below breaking stress and keep stretch ΔL = FL/(AY) small via large A.",
+"2 marks for stress; 2 marks for stretch."
+],
+[
+"Compare Poisson effect for steel σ = 0.30 and tungsten σ = 0.28 under equal strain.",
+"Tungsten's lateral strain is 0.28/0.30 ≈ 0.93 of steel's — about 7% less.",
+"2 marks for proportionality; 2 marks for ratio."
+],
+[
+"Wire 2.5 m, area 3.0 mm², stretches 1.5 mm under 18 kg. Find Y, stress, strain, energy. g = 9.8.",
+"Stress = 176.4/3.0 × 10⁻⁶ = 5.88 × 10⁷ Pa; strain = 6.0 × 10⁻⁴; Y = 9.8 × 10⁷ Pa; U = ½ × 176.4 × 1.5 × 10⁻³ = 0.13 J.",
+"2 marks for stress/strain; 2 marks for Y; 1 mark for U."
+],
+[
+"Steel sphere volume 4 × 10⁻⁴ m³ under 8 × 10⁷ Pa, B = 1.6 × 10¹¹ Pa — ΔV and new volume?",
+"ΔV = −(8 × 10⁷ × 4 × 10⁻⁴)/1.6 × 10¹¹ = −2.0 × 10⁻⁷ m³ = −0.20 cm³; new volume ≈ 399.8 cm³.",
+"1 mark for ΔV; 2 marks for new volume."
+],
+[
+"Wire radius r stretches ΔL under F. If F halved and radius doubled (same L, Y), new extension?",
+"ΔL ∝ F/r² → (F/2)/(4r²) = ΔL/8 — one eighth.",
+"1 mark for scaling; 2 marks for result."
+],
+[
+"Read the situation and answer all parts. A steel wire of length 6.0 m and diameter 2.5 mm carries a 12 kg load. Take Y = 2.0 × 10¹¹ Pa, g = 9.8 m s⁻². (a) Stress. (b) Strain. (c) Extension. (d) Energy stored. (e) If length is halved at same load and area, new extension?",
+"(a) A = π(1.25 × 10⁻³)² = 4.91 × 10⁻⁶ m²; stress = 117.6/4.91 × 10⁻⁶ = 2.4 × 10⁷ Pa. (b) strain = 2.4 × 10⁷/2.0 × 10¹¹ = 1.2 × 10⁻⁴. (c) ΔL = 1.2 × 10⁻⁴ × 6.0 = 7.2 × 10⁻⁴ m = 0.72 mm. (d) U = ½ × 117.6 × 7.2 × 10⁻⁴ = 0.042 J. (e) ΔL ∝ L, so halving length halves extension: 0.36 mm.",
+"3 marks each for (a)–(d); 3 marks for (e)."
+],
+[
+"Read the situation and answer all parts. An aluminium cube of side 4.0 cm under uniform pressure 4 × 10⁷ Pa. Take B_al = 7 × 10¹⁰ Pa, density 2.7 × 10³ kg m⁻³. (a) Fractional volume change. (b) Volume change in cm³. (c) Fractional density change. (d) Compare with steel (B = 1.6 × 10¹¹ Pa) under same pressure.",
+"(a) ΔV/V = −4 × 10⁷/7 × 10¹⁰ = −5.7 × 10⁻⁴. (b) V = 6.4 × 10⁻⁵ m³; ΔV = −3.7 × 10⁻⁸ m³ = −0.037 cm³. (c) Δρ/ρ = −ΔV/V = +5.7 × 10⁻⁴, density rises 0.057%. (d) Steel: ΔV/V = −4 × 10⁷/1.6 × 10¹¹ = −2.5 × 10⁻⁴, about 2.3 times smaller than aluminium — steel is less compressible.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

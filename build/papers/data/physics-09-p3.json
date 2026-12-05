@@ -1,0 +1,152 @@
+[
+[
+"What does viscosity measure in a fluid?",
+"Internal friction / resistance to flow between layers.",
+"1 mark."
+],
+[
+"Write the unit of coefficient of viscosity.",
+"Pa·s (= N s m⁻²).",
+"1 mark."
+],
+[
+"What is streamline flow?",
+"Orderly flow where streamlines never cross and velocity at a point is steady.",
+"1 mark."
+],
+[
+"What is critical velocity?",
+"The speed above which streamline flow becomes turbulent.",
+"1 mark."
+],
+[
+"Write excess pressure inside a liquid drop.",
+"Excess pressure inside a liquid drop with one surface: Δp = 2T/r, where T is surface tension and r the radius.",
+"1 mark."
+],
+[
+"What determines capillary rise direction?",
+"The angle of contact: wetting (θ < 90°) rises, non-wetting (θ > 90°) is depressed.",
+"1 mark."
+],
+[
+"Write surface tension as energy per unit area.",
+"T = work/area = energy per unit area of surface.",
+"1 mark."
+],
+[
+"What is dynamic lift?",
+"Lift on a wing/spinning ball from pressure difference due to speed difference (Bernoulli).",
+"1 mark."
+],
+[
+"Write Torricelli's law variables.",
+"v = √(2gh), h = depth of hole below free surface.",
+"1 mark."
+],
+[
+"What happens to surface tension as temperature rises?",
+"It decreases and vanishes at the critical temperature.",
+"1 mark."
+],
+[
+"Oil column of height 0.80 m, ρ = 800. Gauge pressure at bottom?",
+"ρgh = 800 × 9.8 × 0.80 = 6.27 × 10³ Pa.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A 60 kg person (volume 0.06 m³) floats in water. Volume submerged?",
+"Submerged fraction = 60/(1000 × 0.06) = 1.0 — fully immersed just floats; V_sub = 0.06 m³, neutral buoyancy.",
+"1 mark for condition; 1 mark for volume."
+],
+[
+"A sphere radius 2 mm, terminal speed 4 cm s⁻¹ in fluid η = 0.6 Pa·s — drag?",
+"F = 6π × 0.6 × 2 × 10⁻³ × 0.04 ≈ 9.0 × 10⁻⁴ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Pipe area 8 cm² at speed 1.5 m s⁻¹ narrows to 2 cm² — new speed?",
+"v₂ = 8 × 1.5/2 = 6.0 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Soap bubble radius 3 mm, T = 0.025 — excess pressure?",
+"Δp = 4 × 0.025/(3 × 10⁻³) = 33.3 Pa.",
+"1 mark for factor 4; 1 mark for value."
+],
+[
+"Derive Archimedes' buoyant force F_b = ρVg from pressure difference.",
+"Pressure difference bottom − top = ρgh; force difference = ρghA = ρVg = weight of displaced fluid.",
+"1 mark for pressure difference; 2 marks for result."
+],
+[
+"Derive viscous force F = ηA(dv/dx) meaning each term.",
+"η = coefficient of viscosity; A = layer area; dv/dx = velocity gradient; force proportional to all three.",
+"1 mark for proportionality; 2 marks for terms."
+],
+[
+"A spherical drop of radius 0.5 mm, T = 0.072 — excess pressure?",
+"Δp = 2 × 0.072/(0.5 × 10⁻³) = 288 Pa.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Water rises 5.0 cm in a capillary of radius r. Find r. Take T = 0.072, θ = 0.",
+"r = 2T/(hρg) = 2 × 0.072/(0.05 × 1000 × 9.8) ≈ 2.9 × 10⁻⁴ m = 0.29 mm.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"A pump ejects water through a hole 2.0 m below surface. Efflux speed?",
+"v = √(2 × 9.8 × 2.0) = 6.26 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive Archimedes buoyant force from pressure difference between top and bottom of an immersed block.",
+"Pressure at bottom exceeds top by ρgh; force difference = ρghA = ρVg = weight of displaced fluid.",
+"1 mark for pressure difference; 2 marks for result."
+],
+[
+"A submarine at 300 m depth (seawater ρ = 1030). Find gauge pressure and force on a 0.5 m² hatch.",
+"p = 1030 × 9.8 × 300 = 3.03 × 10⁶ Pa; F = pA = 1.51 × 10⁶ N.",
+"2 marks for pressure; 2 marks for force."
+],
+[
+"A rain drop radius 1.5 mm falls in air (η = 1.8 × 10⁻⁵, ρ_water = 1000). Terminal velocity ignoring air buoyancy.",
+"v_t = 2 × (1.5 × 10⁻³)² × 1000 × 9.8/(9 × 1.8 × 10⁻⁵) ≈ 27 m s⁻¹ (idealized; real drops deform and fall slower).",
+"2 marks for substitutions; 1 mark for value."
+],
+[
+"A glycerine column (ρ = 1260) 0.50 m high — gauge pressure?",
+"ρgh = 1260 × 9.8 × 0.50 = 6.17 × 10³ Pa.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Bernoulli: p₁ = 1.5 × 10⁵ Pa, v₁ = 3.0 m s⁻¹, v₂ = 7.0 m s⁻¹, same height, ρ = 1000 — find p₂.",
+"p₂ = p₁ + ½ρ(v₁² − v₂²) = 1.5 × 10⁵ + 500(9 − 49) = 1.5 × 10⁵ − 2 × 10⁴ = 1.3 × 10⁵ Pa.",
+"2 marks for setup; 2 marks for value."
+],
+[
+"A hydraulic brake: master area 1.5 cm², wheel area 12 cm², pedal force 250 N. Force per wheel and total (4 wheels)?",
+"F_wheel = 250 × 12/1.5 = 2000 N; total = 8000 N.",
+"1 mark per wheel; 2 marks for total."
+],
+[
+"Oil (ρ = 900) in a U-tube: water column of height 10 cm balances oil column. Find oil height.",
+"ρ_w g h_w = ρ_o g h_o → h_o = 1000 × 0.10/900 = 0.111 m = 11.1 cm.",
+"1 mark for balance; 2 marks for height."
+],
+[
+"A ball of density 500 kg m⁻³ radius 1 cm floats in water. Fraction above surface?",
+"Fraction submerged = 500/1000 = 0.5, so 0.5 (half) above surface.",
+"1 mark for fraction; 1 mark for value."
+],
+[
+"Read the situation and answer all parts. Water flows through a horizontal pipe of area 10 cm² at speed 2.0 m s⁻¹ and pressure 1.8 × 10⁵ Pa. It narrows to 2.5 cm² at the same height. Take ρ = 1000. (a) Speed in narrow part. (b) Pressure there. (c) Volume flow rate. (d) If the flow became turbulent, would Bernoulli's equation still apply?",
+"(a) v₂ = 10 × 2.0/2.5 = 8.0 m s⁻¹. (b) p₂ = 1.8 × 10⁵ + 500(4 − 64) = 1.8 × 10⁵ − 3.0 × 10⁴ = 1.5 × 10⁵ Pa. (c) Q = A₁v₁ = 10 × 10⁻⁴ × 2.0 = 2.0 × 10⁻³ m³ s⁻¹. (d) No — Bernoulli assumes streamline (non-turbulent) flow; turbulence dissipates energy and mixes streamlines.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A capillary tube of radius 0.4 mm is dipped in water (T = 0.072 N m⁻¹, ρ = 1000, g = 9.8). (a) Rise height assuming θ = 0°. (b) The tube is now dipped in mercury (T = 0.46 N m⁻¹, θ = 140°, ρ = 13600) — find the change in level. (c) Explain why water rises but mercury is depressed in the same tube. (d) If the water tube radius is halved, what happens to the rise?",
+"(a) h = 2 × 0.072/(0.4 × 10⁻³ × 1000 × 9.8) ≈ 0.0367 m = 3.7 cm. (b) h = 2 × 0.46 × cos140°/(0.4 × 10⁻³ × 13600 × 9.8) ≈ −2.5 cm (depressed). (c) Water wets glass (θ < 90°, cosθ > 0, rise); mercury does not wet glass (θ > 90°, cosθ < 0, depression) — sign of cosθ sets direction. (d) h ∝ 1/r, so halving radius doubles the rise to about 7.3 cm.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

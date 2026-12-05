@@ -1,0 +1,20 @@
+{
+  "name": "axiomv-site",
+  "private": true,
+  "description": "AxiomV \u2014 free Class 11 Physics, Chemistry and Mathematics learning site",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-site.mjs",
+    "build:content": "node build/lesson-builder.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test:browser": "node scripts/render-tests.cjs",
+    "test:visual": "node scripts/screenshot.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "puppeteer-core": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=22.22.2"
+  }
+}

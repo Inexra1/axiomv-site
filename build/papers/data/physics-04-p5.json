@@ -1,0 +1,152 @@
+[
+[
+"Define force.",
+"That which changes or tends to change a body's state of rest or uniform motion; measured as the rate of change of momentum.",
+"1 mark."
+],
+[
+"A 2 kg body moves at 3 m s⁻¹. Find its kinetic energy and momentum.",
+"p = 6 kg m s⁻¹ and K = p²/2m = 36/4 = 9 J.",
+"1 mark for each."
+],
+[
+"Write the relation between impulse and momentum.",
+"J = F Δt = Δp: the impulse equals the change in momentum.",
+"1 mark."
+],
+[
+"State the law of conservation of linear momentum.",
+"The total momentum of an isolated system remains constant, that is, when the net external force is zero.",
+"1 mark."
+],
+[
+"What is the angle of banking for a road designed for zero friction?",
+"tan θ = v²/(rg), where v is the design speed and r the radius of curvature.",
+"1 mark."
+],
+[
+"Give one example of a force that acts as a centripetal force.",
+"Tension in a string whirling a stone in a circle, or gravity for a satellite, or friction for a turning car.",
+"1 mark."
+],
+[
+"Why does a heavy box need a bigger push than a light one to move at the same acceleration on the same floor?",
+"Friction is proportional to the normal reaction, which is proportional to mass, and so is the force needed for a given acceleration; both scale together, but the required force is larger for the heavier box.",
+"1 mark."
+],
+[
+"Define the term 'free-body diagram'.",
+"A diagram showing only the body under analysis and all the external forces acting on it, with no other bodies drawn.",
+"1 mark."
+],
+[
+"A 1 kg mass experiences 9.8 N. Find its acceleration.",
+"9.8 m s⁻², the acceleration due to gravity.",
+"1 mark."
+],
+[
+"Why is the third law not a statement that forces cancel?",
+"Because the equal and opposite forces act on two different bodies, so they never appear in the same equation of motion.",
+"1 mark."
+],
+[
+"Explain what is meant by the term 'impulsive force' and give an example.",
+"A force that acts for a very short time and produces a finite change in momentum. The bat on a ball and the floor on a bouncing ball are examples; the force is large but its duration is milliseconds.",
+"1 mark for the definition; 1 mark for the example."
+],
+[
+"A 4 kg body is pushed with 30 N on a rough floor with μk = 0.5. Find its acceleration. Take g = 9.8 m s⁻².",
+"Friction is 0.5 × 39.2 = 19.6 N, so the net force is 10.4 N and a = 2.6 m s⁻².",
+"1 mark for friction; 1 mark for the acceleration."
+],
+[
+"Explain how the third law explains the motion of a boat when a person jumps off it.",
+"As the person pushes backwards on the boat, the boat pushes forwards on the person, so the person moves forward and the boat recoils backwards. The momenta are equal and opposite, so a light boat recoils faster.",
+"1 mark for the force pair; 1 mark for the momentum consequence."
+],
+[
+"A 50 kg block is on an incline of 20°. Find the normal reaction and the component of weight along the plane. Take g = 9.8 m s⁻².",
+"N = mg cos 20° = 490 × 0.940 = 460 N, and the along-plane component is 490 × 0.342 = 168 N.",
+"1 mark for each component."
+],
+[
+"Explain why a coin placed on a turntable flies off when the rotation is fast enough.",
+"Friction supplies the centripetal force up to μmg. When the required mv²/r exceeds that limit, friction can no longer hold the coin and it slides outward — not because a centrifugal force pushes it, but because it tends to travel in a straight line.",
+"1 mark for the friction limit; 1 mark for the straight-line tendency."
+],
+[
+"A body of mass 5 kg is acted on by two perpendicular forces of 12 N and 16 N. Find the resultant force and the acceleration.",
+"The resultant is √(144 + 256) = 20 N, so a = 20/5 = 4 m s⁻² in the direction of the resultant, 53° from the 12 N force.",
+"1 mark for the resultant; 1 mark for the acceleration; 1 mark for the direction."
+],
+[
+"A 70 kg man jumps from a height and lands on a hard floor, stopping in 0.05 s. If his speed on landing is 5 m s⁻¹, find the average force on his legs and compare it with his weight. Take g = 9.8 m s⁻².",
+"Δp = 70 × 5 = 350 kg m s⁻¹, so F = 350/0.05 = 7000 N upward. His weight is 686 N, so the force is about 10 times larger.",
+"1 mark for the impulse; 1 mark for the force; 1 mark for the comparison."
+],
+[
+"A 2 kg block is on a 45° incline with μs = 0.8. Show that it will not slide. Take g = 9.8 m s⁻².",
+"The driving component is mg sin 45° = 13.9 N and the friction limit is 0.8 × mg cos 45° = 11.1 N. Since 13.9 > 11.1, the block does slide — so the claim is false and μs must exceed tan 45° = 1.0 to hold it.",
+"1 mark for the driving component; 2 marks for the correct verdict."
+],
+[
+"A 500 kg satellite orbits at 7000 m s⁻¹ in a circle of radius 7.0 × 10⁶ m. Find the centripetal force and the gravitational field strength there.",
+"F = mv²/r = 500 × 4.9 × 10⁷/7.0 × 10⁶ = 3500 N. The field strength is F/m = 7.0 m s⁻².",
+"1 mark for the force; 1 mark for the field strength; 1 mark for the units."
+],
+[
+"A 3 kg body hangs from a spring balance in a lift. Find the reading when the lift accelerates up at 2 m s⁻² and when it accelerates down at 4 m s⁻². Take g = 9.8 m s⁻².",
+"Upward: N = 3(11.8) = 35.4 N. Downward: N = 3(5.8) = 17.4 N.",
+"1 mark for the first value; 2 marks for the second with its reasoning."
+],
+[
+"A 0.15 kg ball hits a wall perpendicularly at 12 m s⁻¹ and rebounds at 12 m s⁻¹. Find the impulse and the average force if contact lasts 0.01 s.",
+"Δp = 0.15(12 + 12) = 3.6 N s away from the wall, so F = 3.6/0.01 = 360 N.",
+"1 mark for the impulse; 1 mark for the force; 1 mark for the direction."
+],
+[
+"Two blocks of masses m and 2m are pushed by a force F on a frictionless floor. Find the force between them and express it as a fraction of F.",
+"The acceleration is F/(3m). The rear block of mass m is accelerated by the contact force alone, so the contact force is mF/(3m) = F/3. The remaining 2F/3 accelerates the front block.",
+"2 marks for the acceleration; 2 marks for the contact force; 1 mark for the statement in terms of F."
+],
+[
+"Explain, with equations, why a car on a banked road can take a turn faster than on a flat road with the same friction.",
+"On a flat road the centripetal force is at most μmg, giving v_max = √(μrg). On a banked road, resolving the normal reaction gives N cos θ = mg and the inward horizontal force is N sin θ = mg tan θ, with friction adding up to μN along the slope. The maximum speed becomes √(rg(μ + tan θ)/(1 − μ tan θ)), which exceeds √(μrg) for any positive θ, so the same friction allows a higher speed.",
+"2 marks for the flat road; 3 marks for the banked road with the comparison."
+],
+[
+"A block of mass 2 kg on a horizontal table is connected to a 1 kg hanging mass. The coefficient of friction between the block and the table is 0.2. Find the acceleration and the tension. Take g = 9.8 m s⁻².",
+"Friction on the block is 0.2 × 19.6 = 3.92 N. For the hanging mass, 9.8 − T = a; for the block, T − 3.92 = 2a. Adding gives 5.88 = 3a, so a = 1.96 m s⁻² and T = 7.84 N.",
+"2 marks for the friction; 2 marks for the acceleration; 1 mark for the tension."
+],
+[
+"A jet of water strikes a wall at 20 m s⁻¹ with a mass flow of 5 kg s⁻¹ and stops dead. Find the force on the wall, and state what happens if the water rebounds elastically.",
+"F = (dm/dt)v = 5 × 20 = 100 N. If the water rebounds elastically, the momentum change doubles, so the force becomes 200 N — which is why a concave Pelton wheel bucket, which reverses the jet, extracts more force than a flat plate.",
+"2 marks for 100 N; 2 marks for the rebound case; 1 mark for the practical remark."
+],
+[
+"(a) State Newton's second law and explain what it means for the mass to be constant. (b) A 4 kg body has its velocity changed from 3 m s⁻¹ to 11 m s⁻¹ in 2 s by a constant force. Find the force. (c) Explain how the answer changes if the mass were also increasing during the interval.",
+"(a) The net force equals the rate of change of momentum. With constant mass, dp/dt = m dv/dt = ma. (b) Δp = 4(11 − 3) = 32 kg m s⁻¹, so F = 16 N. (c) With increasing mass, part of the force goes into accelerating the added mass, so F = ma alone would overstate the acceleration; the momentum form F = dp/dt must be used.",
+"2 marks for (a); 3 marks for (b); 1 mark for (c)."
+],
+[
+"(a) Draw the reasoning for the maximum speed on a flat road, v_max = √(μrg). (b) Explain what happens to the required friction as the speed doubles. (c) A curve has radius 40 m and μ = 0.6. Find the maximum speed, then the radius needed for twice that speed.",
+"(a) Setting mv²/r = μmg and solving gives v² = μrg. (b) The required centripetal force is proportional to v², so doubling the speed quadruples the friction needed; if that exceeds μmg the car skids. (c) v_max = √(0.6 × 40 × 9.8) = 15.3 m s⁻¹. Doubling gives 30.6 m s⁻¹, and since v² ∝ r, the radius must become 160 m.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain why the tension in a string is the same throughout when the string is light and the pulley frictionless. (b) Explain how the answer to an Atwood machine changes if the pulley has mass. (c) State the effect on the measured acceleration.",
+"(a) A massless string cannot support a net force without infinite acceleration, so the tension must be uniform; a frictionless pulley exerts no tangential force on the string. (b) A pulley with moment of inertia needs a net torque to accelerate, which requires the tensions on the two sides to differ. (c) Part of the driving force goes into angular acceleration of the pulley, so the linear acceleration of the masses is smaller than the ideal value.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A block of mass 4.0 kg is on a rough 30° incline and is connected by a string over a frictionless pulley at the top of the incline to a hanging mass of 6.0 kg. The coefficient of kinetic friction on the incline is 0.25. Take g = 9.8 m s⁻². (a) Find the direction of motion. (b) Find the acceleration. (c) Find the tension. (d) State what would change about your answers if the incline were frictionless.",
+"(a) The hanging weight is 58.8 N. Along the incline, the block's weight component is 4 × 9.8 × 0.5 = 19.6 N and friction can add at most 0.25 × 4 × 9.8 × 0.866 = 8.5 N. Since 58.8 > 19.6 + 8.5, the 6 kg mass descends and the block moves up the incline. (b) The net force is 58.8 − 19.6 − 8.5 = 30.7 N over 10 kg, so a = 3.07 m s⁻². (c) For the hanging mass, 58.8 − T = 6(3.07), so T = 40.4 N. (d) Without friction the net force would be 39.2 N, giving a = 3.92 m s⁻², and the tension would fall to 35.3 N.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 70 kg pilot dives and pulls out of the dive along a circular arc of radius 400 m at 90 m s⁻¹ at the lowest point. Take g = 9.8 m s⁻². (a) Find the centripetal acceleration. (b) Find the normal force from the seat. (c) Express the normal force as a multiple of the pilot's weight. (d) Explain why pilots wear G-suits and what physiological effect the force has.",
+"(a) a = v²/r = 8100/400 = 20.3 m s⁻² upward. (b) At the lowest point N − mg = mv²/r, so N = 70(9.8 + 20.3) = 2110 N. (c) N/mg = 2110/686 = 3.07, so about 3.1 g. (d) The high normal force drives blood away from the head, and a G-suit applies external pressure to the legs and abdomen to keep blood returning to the brain and prevent blackout. The body can sustain a few g for a short time, which is why the manoeuvre is brief.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

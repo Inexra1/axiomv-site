@@ -1,0 +1,152 @@
+[
+[
+"Write the value of G to two significant figures.",
+"6.7 × 10⁻¹¹ N m² kg⁻².",
+"1 mark."
+],
+[
+"What is Kepler's first law?",
+"Planets move in ellipses with the Sun at one focus.",
+"1 mark."
+],
+[
+"Write gravitational potential energy U for a mass m at radius r.",
+"Gravitational potential energy is U = −GMm/r at distance r from the mass M, negative at any finite distance and zero only at infinity.",
+"1 mark."
+],
+[
+"What is the speed needed to just escape Earth called?",
+"Escape speed.",
+"1 mark."
+],
+[
+"Write the period of a geostationary satellite.",
+"24 hours (one sidereal day, 86164 s).",
+"1 mark."
+],
+[
+"What is the gravitational field inside a uniform spherical shell?",
+"The zero of gravitational potential energy is chosen at infinity, so a mass infinitely far away and at rest has zero potential energy.",
+"1 mark."
+],
+[
+"Write the relation v_esc = ? v_orb at the same radius.",
+"v_esc = √2 v_orb.",
+"1 mark."
+],
+[
+"What happens to g as you go down a mine?",
+"It decreases linearly, g(d) = g(1 − d/R).",
+"1 mark."
+],
+[
+"Write the dimensions of G.",
+"[M⁻¹ L³ T⁻²].",
+"1 mark."
+],
+[
+"What is the shape of Earth's orbit very nearly?",
+"A circle (a special ellipse with both foci together).",
+"1 mark."
+],
+[
+"Find the force between two 5 kg masses 2 m apart.",
+"F = Gm₁m₂/r² = 6.67 × 10⁻¹¹ × 25/4 = 4.17 × 10⁻¹⁰ N.",
+"1 mark for the formula; 1 mark for the value."
+],
+[
+"Find g at the top of a 5 km mountain.",
+"g ≈ 9.8(1 − 2 × 5000/6.4 × 10⁶) = 9.785 m s⁻² — barely changed.",
+"1 mark for the formula; 1 mark for the value."
+],
+[
+"A satellite's orbit radius is doubled. What happens to its speed?",
+"v = √(GM/r) falls by √2, so it becomes 0.707 times the original.",
+"1 mark for the scaling; 1 mark for the factor."
+],
+[
+"State two differences between g and G.",
+"g is acceleration near a planet (varies, ≈ 9.8); G is the universal constant (same everywhere, 6.67 × 10⁻¹¹).",
+"1 mark for each."
+],
+[
+"A body weighs 600 N at Earth's surface. What does it weigh at height R above the surface?",
+"g falls to g/4, so weight = 600/4 = 150 N.",
+"1 mark for g/4; 1 mark for 150 N."
+],
+[
+"Derive v_esc = √(2gR) starting from v_esc = √(2GM/R).",
+"Since g = GM/R², GM = gR², so v_esc = √(2gR²/R) = √(2gR).",
+"1 mark for substitution; 2 marks for the result."
+],
+[
+"A satellite of mass 200 kg is at r = 8.0 × 10⁶ m. Find its potential energy per kilogram and total potential energy.",
+"V = −GM/r = −4.0 × 10¹⁴/8.0 × 10⁶ = −5.0 × 10⁷ J kg⁻¹; U = mV = −1.0 × 10¹⁰ J.",
+"1 mark for V; 2 marks for U."
+],
+[
+"Find the orbital speed at geostationary radius r = 4.22 × 10⁷ m. Take GM = 4.0 × 10¹⁴.",
+"v = √(4.0 × 10¹⁴/4.22 × 10⁷) = 3.08 × 10³ m s⁻¹ ≈ 3.1 km s⁻¹.",
+"1 mark for the formula; 2 marks for the value."
+],
+[
+"A planet has the same density as Earth but twice the radius. Compare its surface g with Earth's.",
+"g = GM/R² and M ∝ R³ at fixed density, so g ∝ R; doubling R doubles g.",
+"1 mark for M ∝ R³; 1 mark for g ∝ R."
+],
+[
+"What is the total mechanical energy of a body in a parabolic escape trajectory?",
+"Zero — E = 0 is the borderline between bound and unbound.",
+"1 mark."
+],
+[
+"Explain why gravitational potential energy is negative.",
+"Work must be done against gravity to separate masses to infinity, so the bound state has lower energy than the zero-at-infinity reference.",
+"1 mark for the reason."
+],
+[
+"Derive the variation of g with height h for h ≪ R and estimate g at 10 km.",
+"g(h) = g(1 + h/R)⁻² ≈ g(1 − 2h/R). At 10 km: g ≈ 9.8(1 − 2 × 10⁴/6.4 × 10⁶) = 9.77 m s⁻².",
+"2 marks for derivation; 2 marks for estimate; 1 mark for interpretation."
+],
+[
+"Derive the relation between escape speed and orbital speed at the same radius.",
+"v_orb = √(GM/r) and v_esc = √(2GM/r), so v_esc = √2 v_orb ≈ 1.41 v_orb.",
+"2 marks for the two speeds; 2 marks for the ratio."
+],
+[
+"A spacecraft is in a circular orbit at r = 1.5 × 10⁷ m around a planet of mass 4 × 10²⁴ kg. Find its speed and period.",
+"v = √(GM/r) = √(6.67 × 10⁻¹¹ × 4 × 10²⁴/1.5 × 10⁷) = 4.22 × 10³ m s⁻¹. T = 2πr/v ≈ 2.23 × 10⁴ s ≈ 6.2 h.",
+"2 marks for v; 2 marks for T."
+],
+[
+"Show that a body projected at escape speed reaches infinity with zero speed.",
+"Total energy E = ½mv_esc² − GMm/R = GMm/R − GMm/R = 0; at infinity U = 0, so K = 0 too.",
+"2 marks for E = 0; 2 marks for the conclusion."
+],
+[
+"A satellite orbit has period T. If the central mass doubles at the same radius, what happens to T?",
+"T = 2π√(r³/GM), so T falls by √2: T′ = T/√2.",
+"2 marks for the scaling; 2 marks for the factor."
+],
+[
+"Find the energy needed to move a 150 kg satellite from r = 7.0 × 10⁶ m to r = 1.4 × 10⁷ m (double radius).",
+"ΔE = −GMm/2r₂ − (−GMm/2r₁) = GMm/2(1/r₁ − 1/r₂) = GMm/4r₁ = (4.0 × 10¹⁴)(150)/(4 × 7.0 × 10⁶) ≈ 2.14 × 10⁹ J.",
+"2 marks for the formula; 2 marks for the value."
+],
+[
+"Estimate the Moon's orbital period given r = 3.84 × 10⁸ m and Earth's GM = 4.0 × 10¹⁴.",
+"T = 2π√(r³/GM) = 2π√((3.84 × 10⁸)³/4.0 × 10¹⁴) ≈ 2.36 × 10⁶ s ≈ 27.3 days.",
+"2 marks for substitution; 2 marks for the value."
+],
+[
+"Read the situation and answer all parts. Earth: g = 9.8 m s⁻², R = 6.4 × 10⁶ m, GM = 4.0 × 10¹⁴ m³ s⁻². A 300 kg satellite is in orbit at r = 1.0 × 10⁷ m. (a) Find its speed, kinetic energy and period. (b) Find its potential energy and total energy. (c) Find the extra speed it must be given at this orbit to escape. (d) If instead it is moved to r = 2.0 × 10⁷ m, find its new period and total energy.",
+"(a) v = √(4.0 × 10¹⁴/1.0 × 10⁷) = 6.32 × 10³ m s⁻¹; K = ½(300)(6.32 × 10³)² = 6.0 × 10⁹ J; T = 2π × 10⁷/6.32 × 10³ ≈ 9.94 × 10³ s ≈ 166 min. (b) U = −GMm/r = −1.20 × 10¹⁰ J; E = −GMm/2r = −6.0 × 10⁹ J. (c) Escape speed at this orbit = √2 v = 8.94 km s⁻¹, so extra speed = 8.94 − 6.32 = 2.62 km s⁻¹. (d) T doubles in the ratio √((2)³) = 2√2 ≈ 2.83, so T ≈ 4.7 h; E = −GMm/2r₂ = −3.0 × 10⁹ J.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. Two stars of mass 2 × 10³⁰ kg each orbit their common centre of mass in a circle of radius 1.0 × 10¹¹ m (each star's orbit radius). Take G = 6.67 × 10⁻¹¹. (a) Find the gravitational force between them. (b) Find the speed of each star. (c) Find their period. (d) Find the total energy of the two-star system.",
+"(a) The stars are 2 × 10¹¹ m apart, so F = Gm²/separation² = (6.67 × 10⁻¹¹)(4 × 10⁶⁰)/(4 × 10²²) = 6.67 × 10²⁷ N. (b) Each star moves in a circle of radius 10¹¹ m under this force: v = √(Fr/m) = √(6.67 × 10²⁷ × 10¹¹/2 × 10³⁰) ≈ 1.83 × 10⁴ m s⁻¹. (c) T = 2πr/v = 2π × 10¹¹/1.83 × 10⁴ ≈ 3.43 × 10⁷ s ≈ 397 days. (d) Each star has K = ½mv² = 3.35 × 10³⁵ J, so total K = 6.7 × 10³⁵ J. The mutual potential energy is U = −Gm²/separation = −(6.67 × 10⁻¹¹)(4 × 10⁶⁰)/(2 × 10¹¹) = −1.33 × 10³⁹ J, so the total energy E ≈ −1.33 × 10³⁹ J — negative, hence bound.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"State the first law of thermodynamics in words.",
+"The heat supplied to a system equals the increase in its internal energy plus the work done by the system.",
+"1 mark."
+],
+[
+"What is a thermodynamic state variable? Give an example.",
+"A property with a definite value in equilibrium, e.g. pressure, volume or temperature.",
+"1 mark."
+],
+[
+"For an ideal gas, on what does internal energy depend?",
+"Only on temperature.",
+"1 mark."
+],
+[
+"What is the condition for an adiabatic process?",
+"No heat enters or leaves: Q = 0.",
+"1 mark."
+],
+[
+"Write the equation PV^γ = constant and name the process.",
+"Adiabatic (quasi-static) process for an ideal gas.",
+"1 mark."
+],
+[
+"Can heat flow from cold to hot spontaneously?",
+"No — not without external work (Clausius statement).",
+"1 mark."
+],
+[
+"Write heat-engine efficiency in terms of Q₁ and Q₂.",
+"η = (Q₁ − Q₂)/Q₁ = 1 − Q₂/Q₁.",
+"1 mark."
+],
+[
+"What is the unit of the universal gas constant R?",
+"J mol⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"What does clockwise traversal of a PV cycle mean for work?",
+"Net work is done by the system (positive), as in a heat engine.",
+"1 mark."
+],
+[
+"What is COP of a refrigerator allowed to exceed?",
+"1 — COP can be greater than 1 because it is not an efficiency.",
+"1 mark."
+],
+[
+"Why does a gas cool during adiabatic expansion?",
+"Q = 0 so ΔU = −W; the gas spends internal energy doing work, so temperature falls.",
+"1 mark Q = 0; 1 mark ΔU = −W."
+],
+[
+"State one difference between reversible and irreversible processes.",
+"Reversible: retraceable, quasi-static, no dissipation. Irreversible: cannot be retrace without change (e.g. free expansion).",
+"1 mark each aspect."
+],
+[
+"Over one cycle, is net heat equal to net work?",
+"Yes — because ΔU = 0 over a cycle, Q_net = W_net.",
+"1 mark yes; 1 mark ΔU = 0."
+],
+[
+"Give an example of a path function in thermodynamics.",
+"Heat or work — they depend on the path taken between two states.",
+"1 mark."
+],
+[
+"What limits a real engine below Carnot efficiency?",
+"Irreversibilities: friction, finite-temperature heat transfer, turbulence, non-quasi-static steps.",
+"1 mark for naming irreversibilities; 1 mark for lowering efficiency."
+],
+[
+"A system absorbs 600 J and 150 J of work is done on it. Find ΔU.",
+"Q = +600 J, W = −150 J (work on system). ΔU = Q − W = 600 − (−150) = 750 J.",
+"1 mark signs; 1 mark substitution; 1 mark 750 J."
+],
+[
+"2 mol ideal gas expand isothermally at 400 K from 6 L to 12 L. Find work done.",
+"W = 2 × 8.314 × 400 × ln 2 ≈ 6651 × 0.693 ≈ 4610 J ≈ 4.61 kJ.",
+"1 mark formula; 1 mark substitution; 1 mark 4.61 kJ."
+],
+[
+"A diatomic gas (γ = 7/5) expands adiabatically from 10 L, 400 K to 20 L. Find final temperature.",
+"T₂ = 400 × (0.5)^(2/5) = 400 × 0.758 ≈ 303 K.",
+"1 mark formula; 1 mark substitution; 1 mark 303 K."
+],
+[
+"Engine absorbs 9000 J, rejects 5400 J per cycle. Find efficiency.",
+"W = 3600 J; η = 3600/9000 = 40%.",
+"1 mark W; 1 mark η; 1 mark 40%."
+],
+[
+"Carnot engine between 800 K and 400 K. Find efficiency.",
+"η = 1 − 400/800 = 50%.",
+"1 mark formula; 1 mark substitution; 1 mark 50%."
+],
+[
+"Refrigerator extracts 2400 J using 600 J work. Find COP.",
+"COP = 2400/600 = 4.",
+"1 mark formula; 1 mark substitution; 1 mark 4."
+],
+[
+"Derive W = nRT ln(V₂/V₁) for isothermal expansion.",
+"dW = P dV, P = nRT/V; integrate at constant T: W = nRT ln(V₂/V₁).",
+"2 marks dW = P dV; 2 marks substitution/integration; 1 mark final."
+],
+[
+"Why must a heat engine reject heat Q₂ to a cold reservoir?",
+"Second law (Kelvin–Planck): complete conversion of heat from one reservoir to work is impossible; W = Q₁ − Q₂ < Q₁.",
+"3 marks second law; 2 marks W = Q₁ − Q₂."
+],
+[
+"State the two forms of the second law.",
+"Kelvin–Planck and Clausius statements (one-sentence each).",
+"2 marks each."
+],
+[
+"What are extensive and intensive state variables? Give one example of each.",
+"Extensive scale with size (volume, internal energy). Intensive do not (pressure, temperature).",
+"3 marks definitions; 2 marks examples."
+],
+[
+"A monatomic gas (γ = 5/3) expands adiabatically from 6 atm, 14 L to 7 L. Find final pressure.",
+"P₂ = 6 × (14/7)^(5/3) = 6 × 2^(5/3) ≈ 6 × 3.17 ≈ 19.0 atm.",
+"2 marks formula; 2 marks substitution; 2 marks ≈ 19 atm."
+],
+[
+"A Carnot engine between 500 K and 300 K absorbs 7500 J per cycle. Find work done.",
+"η = 1 − 300/500 = 0.4; W = 0.4 × 7500 = 3000 J.",
+"2 marks η; 2 marks W formula; 2 marks 3000 J."
+],
+[
+"6 mol ideal gas compressed isothermally at 450 K from 50 L to 12.5 L. Find work done on gas.",
+"W_by = 6 × 8.314 × 450 × ln(0.25) ≈ 22448 × (−1.386) ≈ −31100 J; work on gas ≈ +31.1 kJ.",
+"2 marks formula; 2 marks ln(0.25); 2 marks ≈ +31.1 kJ on gas."
+],
+[
+"A Carnot engine operates between 620 K (source) and 310 K (sink), absorbing 1.24 × 10⁹ J of heat per hour. (a) Efficiency? (b) Work per hour? (c) Heat rejected per hour? (d) Why can't a real engine match this?",
+"(a) η = 1 − 310/620 = 0.50 = 50%. (b) W = 0.5 × 1.24 × 10⁹ = 6.2 × 10⁸ J/hour. (c) Q₂ = 1.24 × 10⁹ − 6.2 × 10⁸ = 6.2 × 10⁸ J/hour. (d) Real engines have friction, irreversible heat flow and non-quasi-static processes, so efficiency < Carnot.",
+"3 marks each part (a)–(d)."
+],
+[
+"One mole of ideal gas undergoes a cycle on a PV diagram consisting of two isotherms at T_hot and T_cold joined by two adiabats — a Carnot cycle. Sketch it, label the four steps, and show net work equals enclosed area and equals nR(T_hot − T_cold) ln(V₂/V₁).",
+"Sketch: closed loop, clockwise. Steps: (1) isothermal expansion at T_hot absorbing Q₁ = nRT_hot ln(V₂/V₁); (2) adiabatic expansion cooling to T_cold; (3) isothermal compression at T_cold rejecting Q₂ = nRT_cold ln(V₃/V₄); (4) adiabatic compression back. Adiabatic relations give V₂/V₁ = V₃/V₄, so W_net = Q₁ − Q₂ = nR(T_hot − T_cold) ln(V₂/V₁) = enclosed area.",
+"4 marks sketch+labels; 4 marks Q₁ and Q₂ expressions; 4 marks net work = area = nRΔT ln ratio."
+]
+]

@@ -1,0 +1,34 @@
+PASS lesson title renders — Units and Measurements
+PASS lesson has >=8 sections — 12 sections
+PASS TOC built — 14 links
+PASS worked examples rendered — 8
+PASS formula blocks rendered — 20
+PASS tables rendered — 8
+PASS checklist matches topic map — 8 checkboxes
+PASS no console errors on lesson
+PASS quiz gives feedback — "Not quite — the correct answer is B. Leading zeros are not s"
+PASS quiz marks correct option
+PASS tick writes storage — {"physics-01-0":true}
+PASS directory lists 37 chapters — 37
+PASS search 'projectile' narrows results — 2 cards; 1 chapter · 1 matching topic for “projectile”
+PASS search 'vectors' finds chapter — 1 chapter · 4 matching topics for “vectors”
+PASS empty state shows
+PASS chemistry filter shows 9 — 9
+PASS no console errors on learn
+PASS paper 1 renders 30 questions — 30
+PASS answer key hidden in paper view
+PASS marks verification hidden in paper view
+PASS five paper tabs — 5
+PASS no console errors on papers
+PASS answer key view shows 30 solutions — 30
+PASS marking scheme on every question — 30
+PASS marks verification present
+PASS unpublished lesson says so — Chapter not available
+PASS offers roadmap instead
+PASS unknown id handled
+PASS no console errors on progress
+PASS about status table has totals
+PASS no-JS lesson shows fallback text
+PASS no-JS lesson links back
+
+32/32 passed

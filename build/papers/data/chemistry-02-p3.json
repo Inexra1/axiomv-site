@@ -1,0 +1,152 @@
+[
+[
+"How many protons and neutrons are in ⁵⁶Fe?",
+"26 protons and 30 neutrons, since 56 − 26 = 30.",
+"1 mark."
+],
+[
+"What is the wavelength range of visible light?",
+"Roughly 400 nm to 700 nm.",
+"1 mark."
+],
+[
+"State the relation between the energy and frequency of a photon.",
+"A photon's energy is proportional to its frequency, E = hν, where h = 6.626 × 10⁻³⁴ J s. Doubling the frequency doubles the energy, and doubling the wavelength halves it, since ν = c/λ.",
+"1 mark."
+],
+[
+"Give the value of the Rydberg constant for hydrogen.",
+"1.097 × 10⁷ m⁻¹.",
+"1 mark."
+],
+[
+"How many orbitals are present in the n = 3 shell?",
+"Nine: one 3s, three 3p and five 3d.",
+"1 mark."
+],
+[
+"What is the shape of a p orbital?",
+"Dumb-bell shaped, with two lobes along one of the three axes.",
+"1 mark."
+],
+[
+"Define ionisation energy in the context of the Bohr model.",
+"The energy needed to remove an electron from its orbit to infinity, obtained by setting n = ∞ in the energy expression.",
+"1 mark."
+],
+[
+"Which orbital has n = 4 and l = 2?",
+"A 4d orbital.",
+"1 mark."
+],
+[
+"Write the configuration of the chloride ion (Z = 17).",
+"Cl⁻ has 18 electrons: 1s² 2s² 2p⁶ 3s² 3p⁶, the argon configuration.",
+"1 mark."
+],
+[
+"What is the photoelectric threshold frequency?",
+"The minimum frequency of light that can eject an electron from a given metal surface.",
+"1 mark."
+],
+[
+"Explain why the Balmer series has only four visible lines.",
+"Transitions ending at n = 2 from n = 3, 4, 5 and 6 give photons in the visible range. Higher starting levels give smaller energy gaps and wavelengths that fall below 400 nm into the ultraviolet, so the eye sees only the first four.",
+"1 mark for the four transitions; 1 mark for the ultraviolet explanation."
+],
+[
+"Calculate the mass defect in energy terms for a particle of mass 9.109 × 10⁻³¹ kg at rest, using E = mc². (c = 3.00 × 10⁸ m s⁻¹)",
+"E = 9.109 × 10⁻³¹ × 9.00 × 10¹⁶ = 8.20 × 10⁻¹⁴ J, which is 0.511 MeV.",
+"1 mark for the substitution; 1 mark for both units."
+],
+[
+"Explain the significance of the node in a 2s orbital.",
+"The 2s radial probability falls to zero at one radius, a node where the probability of finding the electron is exactly zero. It shows that the quantum model permits regions of zero probability, which a classical orbit never does.",
+"1 mark for identifying the node; 1 mark for its significance."
+],
+[
+"Two photons have wavelengths 400 nm and 800 nm. Which has the greater energy, and by what factor?",
+"Energy is inversely proportional to wavelength, so the 400 nm photon has twice the energy of the 800 nm one.",
+"1 mark for identifying 400 nm; 2 marks for the factor of two with reason."
+],
+[
+"Why does the ionisation energy of hydrogen from n = 1 equal 13.6 eV?",
+"The energy in level n is −13.6/n² eV. At n = 1 this is −13.6 eV, and reaching the free state at zero energy requires 13.6 eV.",
+"1 mark for the energy expression; 1 mark for the difference."
+],
+[
+"A metal has a threshold wavelength of 600 nm. Find its work function in eV and the maximum kinetic energy of electrons ejected by 400 nm light.",
+"φ = 1240/600 = 2.07 eV. The 400 nm photon carries 1240/400 = 3.10 eV, so K_max = 3.10 − 2.07 = 1.03 eV.",
+"1 mark for the work function; 1 mark for the photon energy; 1 mark for K_max."
+],
+[
+"Calculate the de Broglie wavelength of an electron that has been accelerated through 1000 V.",
+"K = eV = 1.602 × 10⁻¹⁶ J, so v = 1.876 × 10⁷ m s⁻¹. Then λ = h/(mv) = 3.88 × 10⁻¹¹ m, about 0.0388 nm.",
+"1 mark for K; 1 mark for v; 1 mark for λ."
+],
+[
+"Write the electronic configuration of copper (Z = 29) and explain why it differs from the expected pattern.",
+"Cu: [Ar] 3d¹⁰ 4s¹. A completely filled d subshell gives extra stability, so one 4s electron occupies 3d, giving 3d¹⁰ 4s¹ instead of the expected 3d⁹ 4s².",
+"1 mark for the configuration; 2 marks for the explanation."
+],
+[
+"Explain how the quantum mechanical model describes the position of an electron, and why it does not use orbits.",
+"It describes position by a probability distribution |ψ|², so only the likelihood of finding the electron in a region is predicted. The uncertainty principle forbids a definite path with simultaneous definite position and momentum, so a fixed orbit cannot be a valid description.",
+"1 mark for the probability description; 1 mark for the uncertainty argument; 1 mark for the conclusion about orbits."
+],
+[
+"Calculate the energy difference between the n = 1 and n = 3 levels of hydrogen in eV and in joules.",
+"E₁ = −13.6 eV and E₃ = −1.51 eV, so the difference is 12.09 eV, which is 1.94 × 10⁻¹⁸ J.",
+"1 mark for each energy; 1 mark for the difference in both units."
+],
+[
+"Explain why the 2p orbitals are degenerate but the 2p and 3p orbitals are not.",
+"The three 2p orbitals have the same n and l values and differ only in m_l, which does not enter the energy in a field-free atom, so they are degenerate. The 3p orbitals have a larger n and therefore a higher energy, so they are not degenerate with 2p.",
+"1 mark for degeneracy within a subshell; 1 mark for the n dependence; 1 mark for the conclusion."
+],
+[
+"Describe the Bohr model's three postulates and state one experimental fact it explains successfully.",
+"Electrons move in circular orbits without radiating; only orbits with angular momentum a whole multiple of h/2π are allowed; and radiation is emitted or absorbed only when the electron jumps between allowed orbits, with energy hν. The model explains the discrete line spectrum of hydrogen and predicts the Rydberg formula correctly.",
+"1 mark for each postulate; 2 marks for the explained fact."
+],
+[
+"An electron is confined to a region of uncertainty Δx = 1.0 × 10⁻¹⁰ m. Estimate the minimum uncertainty in its momentum. (h = 6.626 × 10⁻³⁴ J s)",
+"Δp ≥ h/(4πΔx) = 6.626 × 10⁻³⁴/(4π × 1.0 × 10⁻¹⁰) = 5.3 × 10⁻²⁵ kg m s⁻¹.",
+"1 mark for the formula; 2 marks for the substitution; 2 marks for the value."
+],
+[
+"Explain how the emission spectrum of a hydrogen atom supports the idea of quantised energy levels.",
+"A continuous distribution of energies would give a continuous spectrum. The observed spectrum consists of narrow lines at fixed frequencies, and each frequency corresponds through E = hν to a fixed energy difference. That is possible only if the atom's energies are restricted to a discrete set of levels.",
+"2 marks for the continuous-spectrum contrast; 2 marks for the fixed energy differences; 1 mark for the conclusion."
+],
+[
+"Compare the ionisation energies of hydrogen and helium and explain the difference.",
+"Hydrogen needs 13.6 eV to remove its single electron from n = 1, while helium needs about 24.6 eV to remove its first electron and far more for the second. Helium has two protons, so each electron feels a stronger nuclear attraction, and the 1s electrons also shield each other only partially — both raise the ionisation energy.",
+"2 marks for the values; 2 marks for the nuclear charge argument; 1 mark for the shielding remark."
+],
+[
+"(a) State the photoelectric equation. (b) For a metal of work function 3.0 eV, find the maximum kinetic energy produced by 250 nm light. (c) Find the stopping potential. (d) State whether 450 nm light would produce any electrons and justify.",
+"(a) hν = φ + K_max. (b) The photon energy is 1240/250 = 4.96 eV, so K_max = 1.96 eV. (c) The stopping potential is 1.96 V. (d) At 450 nm the photon energy is 1240/450 = 2.76 eV, which is below the work function 3.0 eV, so no electrons are emitted.",
+"1 mark for (a); 2 marks for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"(a) Explain why the 4s orbital fills before 3d in potassium. (b) Write the configuration of potassium. (c) Explain why the configuration of Fe²⁺ loses 4s electrons before 3d electrons. (d) Relate this to the stability of the 3d⁵ arrangement.",
+"(a) The 4s orbital penetrates the inner shells and is less shielded, so it lies lower in energy for potassium despite having a larger n. (b) K: [Ar] 4s¹. (c) Once the 3d subshell is occupied, the balance of shielding changes and the 4s electrons become the highest in energy, so they are removed first. (d) For Fe²⁺ the resulting 3d⁶ is not especially stable, but for Mn²⁺ the 3d⁵ half-filled arrangement is, which is why the pattern of removal still follows the 4s-first rule.",
+"2 marks for (a); 1 mark for (b); 2 marks for (c); 1 mark for (d)."
+],
+[
+"(a) Calculate the wavelength of the photon emitted in the transition n = 3 to n = 2 of hydrogen. (b) State the colour of that line. (c) Calculate the wavelength of the n = 4 to n = 2 transition. (d) Explain why the second wavelength is shorter.",
+"(a) 1/λ = R_H(1/4 − 1/9) = 1.524 × 10⁶ m⁻¹, so λ = 656 nm. (b) Red. (c) 1/λ = R_H(1/4 − 1/16) = 2.057 × 10⁶ m⁻¹, so λ = 486 nm. (d) The n = 4 level lies closer to n = 2 in energy than n = 3 does, so the gap is larger and the photon more energetic; energy is inversely proportional to wavelength, so the wavelength is shorter.",
+"2 marks for (a); 1 mark for (b); 2 marks for (c); 1 mark for (d)."
+],
+[
+"Read the situation and answer all parts. A hydrogen atom in its ground state is irradiated with photons of wavelength 80 nm. (a) Calculate the photon energy in eV. (b) State whether the atom can be ionised and justify. (c) If ionised, find the kinetic energy of the ejected electron. (d) Explain what happens to photons of 200 nm instead.",
+"(a) E = 1240/80 = 15.5 eV. (b) The ground-state electron needs 13.6 eV to escape, and 15.5 eV exceeds that, so ionisation is possible. (c) The surplus is 15.5 − 13.6 = 1.9 eV of kinetic energy. (d) At 200 nm the photon energy is 6.2 eV, well below 13.6 eV, so from the ground state no ionisation occurs — though such photons could excite the electron to a higher bound level if one matched.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. Two students are asked for the de Broglie wavelength of an electron moving at 1.0 × 10⁷ m s⁻¹. Student A answers 7.3 × 10⁻¹¹ m and student B answers 7.3 × 10⁻⁸ m. (a) Which answer is correct and why? (b) Calculate the correct value. (c) Identify the likely error in the other answer. (d) Explain why the wavelength of a car at the same speed is not observable.",
+"(a) Student A is correct in order of magnitude. (b) λ = h/(mv) = 6.626 × 10⁻³⁴/(9.109 × 10⁻³¹ × 1.0 × 10⁷) = 7.3 × 10⁻¹¹ m. (c) Student B is off by a factor of 1000, which suggests a mistaken mass — using a value three orders of magnitude too small, or misplacing a factor of 10 in the exponent. (d) For a car of mass 1000 kg the wavelength would be about 6.6 × 10⁻⁴⁴ m, far too small for any diffraction effect to be detected.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

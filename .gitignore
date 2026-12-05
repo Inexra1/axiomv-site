@@ -6,3 +6,6 @@ node_modules/
 !.env.example
 .wrangler/
 coverage/
+
+# local QA scratch: chromium build, screenshots, logs
+.qa/

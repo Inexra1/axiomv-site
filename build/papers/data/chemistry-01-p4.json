@@ -1,0 +1,152 @@
+[
+[
+"Define equivalent mass.",
+"The mass of a substance that combines with, or supplies, one mole of hydrogen atoms or one mole of electrons, depending on the reaction type.",
+"1 mark."
+],
+[
+"State Avogadro's law.",
+"Equal volumes of all gases at the same temperature and pressure contain equal numbers of molecules.",
+"1 mark."
+],
+[
+"What is the effect of temperature on the molarity of a solution?",
+"Molarity decreases as temperature rises, because the solution's volume expands while the moles of solute stay the same.",
+"1 mark."
+],
+[
+"Why is the mole called a counting unit?",
+"Because it counts entities by fixed number, 6.022 × 10²³ per mole, much as a dozen counts objects by twelve.",
+"1 mark."
+],
+[
+"Write the balanced equation for the reaction of zinc with hydrochloric acid.",
+"Zn + 2HCl → ZnCl₂ + H₂.",
+"1 mark."
+],
+[
+"What is the mass of 0.5 mol of oxygen gas? (O = 16)",
+"0.5 × 32 = 16 g, because one mole of O₂ weighs 32 g.",
+"1 mark."
+],
+[
+"Define mass percentage.",
+"The mass of solute as a percentage of the total mass of the solution.",
+"1 mark."
+],
+[
+"Which law explains why 2 g of hydrogen always reacts with 16 g of oxygen to give 18 g of water?",
+"The law of conservation of mass combined with the law of definite proportions.",
+"1 mark."
+],
+[
+"What is the numerical value of the molar volume of an ideal gas at 273 K and 1 bar?",
+"22.7 L mol⁻¹ at 1 bar; the value 22.4 L mol⁻¹ applies at 1 atm.",
+"1 mark."
+],
+[
+"What does the formula of an ionic compound such as NaCl represent?",
+"The simplest whole-number ratio of ions in the crystal lattice, not a discrete molecule.",
+"1 mark."
+],
+[
+"Explain the difference between the empirical and molecular formula of a compound whose molecular formula is C₂H₄.",
+"Both contain carbon and hydrogen in the ratio 1 : 2, so the empirical formula is CH₂. The molecular formula C₂H₄ states the actual number of atoms in one molecule, and the multiplier is 2, found by dividing the molar mass 28 by the empirical mass 14.",
+"1 mark for the empirical formula CH₂; 1 mark for the multiplier and its derivation."
+],
+[
+"How many moles of ions are present in 1 mol of aluminium sulphate, Al₂(SO₄)₃?",
+"Each formula unit gives two Al³⁺ ions and three SO₄²⁻ ions, so one mole gives 2 mol of Al³⁺ and 3 mol of SO₄²⁻, a total of 5 mol of ions.",
+"1 mark for the two ion counts; 1 mark for the total of 5 mol."
+],
+[
+"Calculate the mass of barium sulphate precipitated when 0.10 mol of barium chloride reacts with excess sodium sulphate. (Ba = 137, S = 32, O = 16)",
+"BaCl₂ + Na₂SO₄ → BaSO₄ + 2NaCl, so n(BaSO₄) = 0.10 mol. M(BaSO₄) = 137 + 32 + 64 = 233 g mol⁻¹, so m = 0.10 × 233 = 23.3 g.",
+"1 mark for the equation and ratio; 1 mark for the molar mass; 1 mark for 23.3 g."
+],
+[
+"Explain why the percentage of nitrogen in ammonia is greater than in ammonium chloride.",
+"Ammonia, NH₃, has M = 17 and contains 14 g of nitrogen per mole, so it is 82.4% nitrogen. Ammonium chloride, NH₄Cl, has M = 53.5 and contains the same 14 g per mole, so it is 26.2%. The lighter the molecule that carries the nitrogen, the greater the percentage.",
+"1 mark for each percentage; 1 mark for the explanation in terms of molar mass."
+],
+[
+"A 0.5 M solution of glucose is diluted to half its concentration. What happens to the number of moles of glucose present?",
+"The number of moles is unchanged; dilution adds solvent and increases the volume. If the volume is doubled, the molarity halves while the moles stay the same.",
+"1 mark for the moles being unchanged; 1 mark for the volume explanation."
+],
+[
+"Calculate the mass of silver chloride precipitated when 0.20 mol of silver nitrate reacts with excess sodium chloride. (Ag = 108, Cl = 35.5)",
+"AgNO₃ + NaCl → AgCl + NaNO₃, so n(AgCl) = 0.20 mol. M(AgCl) = 143.5 g mol⁻¹, so m = 0.20 × 143.5 = 28.7 g.",
+"1 mark for the ratio; 1 mark for the molar mass; 1 mark for 28.7 g."
+],
+[
+"A compound has the empirical formula CH and a molar mass of 78 g mol⁻¹. Find its molecular formula. (C = 12, H = 1)",
+"The empirical formula mass is 13, so n = 78/13 = 6 and the molecular formula is C₆H₆, benzene.",
+"1 mark for the empirical mass; 1 mark for n = 6; 1 mark for C₆H₆."
+],
+[
+"What volume of 0.50 M HCl is needed to react completely with 0.10 mol of CaCO₃? CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂",
+"The ratio requires 2 × 0.10 = 0.20 mol of HCl. Volume = n/molarity = 0.20/0.50 = 0.40 L, that is 400 mL.",
+"1 mark for the moles of HCl; 1 mark for V = n/M; 1 mark for 400 mL."
+],
+[
+"Calculate the mass of precipitate formed when 50 mL of 0.10 M silver nitrate is mixed with excess sodium chloride. (Ag = 108, Cl = 35.5)",
+"n(AgNO₃) = 0.10 × 0.050 = 0.0050 mol, so n(AgCl) = 0.0050 mol and m = 0.0050 × 143.5 = 0.718 g.",
+"1 mark for n(AgNO₃); 1 mark for the ratio; 1 mark for 0.718 g."
+],
+[
+"A solution contains 0.20 mol of A and 0.30 mol of B in 1.0 kg of solvent. Calculate the mole fractions of A and B.",
+"The total is 0.50 mol, so x_A = 0.20/0.50 = 0.40 and x_B = 0.30/0.50 = 0.60, and the two add to 1.",
+"1 mark for each mole fraction; 1 mark for the sum check."
+],
+[
+"Ethanol burns as C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Calculate the volume of CO₂ at STP formed when 4.6 g of ethanol burns completely. (C = 12, H = 1, O = 16)",
+"M(C₂H₅OH) = 46 g mol⁻¹, so n = 4.6/46 = 0.10 mol. From the 1 : 2 ratio, n(CO₂) = 0.20 mol. Volume at STP = 0.20 × 22.4 = 4.48 L.",
+"1 mark for the molar mass; 1 mark for n(ethanol); 1 mark for the ratio; 1 mark for 0.20 mol; 1 mark for 4.48 L."
+],
+[
+"A sample of sodium hydroxide is contaminated with sodium chloride. 2.0 g of the mixture is titrated and requires 0.045 mol of HCl. Calculate the percentage of NaOH in the sample. (Na = 23, O = 16, H = 1)",
+"Only NaOH reacts with HCl: NaOH + HCl → NaCl + H₂O, in a 1 : 1 ratio. So n(NaOH) = 0.045 mol and m = 0.045 × 40 = 1.80 g. Percentage of NaOH = 1.80/2.0 × 100 = 90%.",
+"1 mark for the 1 : 1 ratio; 1 mark for 1.80 g; 1 mark for 90%; 1 mark for noting that NaCl does not react."
+],
+[
+"Read the situation and answer all parts. A vitamin C tablet contains 500 mg of ascorbic acid, C₆H₈O₆. (C = 12, H = 1, O = 16)\n(a) Calculate the molar mass of ascorbic acid.\n(b) Calculate the moles of ascorbic acid in one tablet.\n(c) Calculate the percentage of carbon by mass.\n(d) Explain why a manufacturer might report the content in mg rather than in moles.",
+"(a) M = 6(12) + 8(1) + 6(16) = 72 + 8 + 96 = 176 g mol⁻¹.\n(b) 500 mg = 0.500 g, so n = 0.500/176 = 2.84 × 10⁻³ mol.\n(c) The carbon mass is 72 g per mole, so % C = 72/176 × 100 = 40.9%.\n(d) Milligrams are what a consumer can weigh and understand; moles are a chemical counting unit that is invisible on a packet label, though moles are what a chemist uses in any reaction calculation.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A solution of potassium hydroxide has a molarity of 0.500 mol L⁻¹. (K = 39, O = 16, H = 1)\n(a) Calculate the mass of KOH in 250 mL of this solution.\n(b) Calculate the mass percentage, taking the density of the solution as 1.02 g mL⁻¹.\n(c) Calculate the moles of KOH needed to neutralise 25.0 mL of this solution with sulphuric acid.\n(d) State the balanced equation for that neutralisation.",
+"(a) n = 0.500 × 0.250 = 0.125 mol and M(KOH) = 56 g mol⁻¹, so m = 0.125 × 56 = 7.00 g.\n(b) The solution mass is 1.02 × 250 = 255 g, so mass % = 7.00/255 × 100 = 2.75%.\n(c) n(KOH) in 25.0 mL = 0.500 × 0.0250 = 0.0125 mol.\n(d) 2KOH + H₂SO₄ → K₂SO₄ + 2H₂O, so neutralising 0.0125 mol of KOH needs 0.00625 mol of sulphuric acid.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Define the term 'amount of substance' and state its SI unit.",
+"The amount of substance is the quantity measured in moles, counting entities by number; its SI unit is the mole (mol).",
+"1 mark."
+],
+[
+"How many grams of oxygen are there in 0.25 mol of O₂? (O = 16)",
+"0.25 × 32 = 8.0 g, since one mole of O₂ weighs 32 g.",
+"1 mark."
+],
+[
+"State Avogadro's number to three significant figures.",
+"6.02 × 10²³ mol⁻¹, which is the number of entities in one mole of a substance.",
+"1 mark."
+],
+[
+"What is meant by the term 'formula unit'?",
+"The simplest group of ions that represents the composition of an ionic compound, such as NaCl for sodium chloride; it is not a discrete molecule.",
+"1 mark."
+],
+[
+"Calculate the mass of 0.10 mol of sodium carbonate, Na₂CO₃. (Na = 23, C = 12, O = 16)",
+"M(Na₂CO₃) = 106 g mol⁻¹, so m = 0.10 × 106 = 10.6 g.",
+"1 mark."
+],
+[
+"Give one example of a chemical change and one of a physical change.",
+"Rusting of iron is a chemical change; melting of ice is a physical change.",
+"1 mark."
+]
+]

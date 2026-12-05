@@ -1,0 +1,152 @@
+[
+[
+"A 4 kg body rises 3 m. Find the increase in its potential energy. Take g = 9.8 m s⁻².",
+"ΔU = 4 × 9.8 × 3 = 117.6 J.",
+"1 mark."
+],
+[
+"Define the coefficient of restitution.",
+"The ratio of the relative speed of separation to the relative speed of approach for two colliding bodies.",
+"1 mark."
+],
+[
+"What happens to kinetic energy in a perfectly inelastic collision?",
+"It decreases by the maximum amount consistent with momentum conservation; the missing energy becomes heat, sound and deformation.",
+"1 mark."
+],
+[
+"A force does 400 J of work in 5 s. Find the power.",
+"P = 400/5 = 80 W.",
+"1 mark."
+],
+[
+"Write the expression for the work done by a spring force when it is stretched from 0 to x.",
+"W_spring = −½kx², the negative of the increase in potential energy.",
+"1 mark."
+],
+[
+"Why is the work done by the normal reaction on a sliding block zero?",
+"The normal reaction is perpendicular to the displacement, so cos 90° = 0.",
+"1 mark."
+],
+[
+"A 250 g ball moves at 4 m s⁻¹. Find its momentum and kinetic energy.",
+"p = 1.0 kg m s⁻¹ and K = ½(0.25)(16) = 2.0 J.",
+"1 mark for each."
+],
+[
+"State one situation where mechanical energy is not conserved.",
+"A block sliding to rest on a rough floor, where friction converts the kinetic energy into internal energy.",
+"1 mark."
+],
+[
+"What is the minimum speed at the top of a vertical circle of radius 0.4 m? Take g = 9.8 m s⁻².",
+"v = √(gr) = √3.92 = 1.98 m s⁻¹.",
+"1 mark."
+],
+[
+"Explain in one line why the kinetic energy of a body can change while its momentum stays constant in magnitude.",
+"Because kinetic energy depends on the speed, and a change of direction at constant speed leaves the magnitude of momentum unchanged while the kinetic energy is also unchanged — the kinetic energy changes only if the speed changes.",
+"1 mark."
+],
+[
+"Explain why a photon has momentum even though it has no mass.",
+"Its momentum is p = h/λ, arising from its wave properties rather than from mass; it can transfer that momentum in collisions, which is what happens in the photoelectric effect and in radiation pressure.",
+"1 mark for the relation; 1 mark for the consequence."
+],
+[
+"A 5 kg block slides 4 m down a 30° frictionless incline. Find the work done by gravity and the final speed. Take g = 9.8 m s⁻².",
+"The height fallen is 4 sin 30° = 2 m, so W = mgh = 98 J and v = √(2 × 98/5) = 6.26 m s⁻¹.",
+"1 mark for the work; 1 mark for the speed."
+],
+[
+"Explain why a cyclist crouches low when descending a hill.",
+"Crouching reduces the frontal area and hence air resistance, so the drag force at a given speed is smaller and the cyclist can reach a higher speed for the same gravitational power.",
+"1 mark for the frontal area; 1 mark for the consequence."
+],
+[
+"A 2 kg body is at rest at a height of 10 m. Find its total mechanical energy relative to the ground, and its speed just before reaching the ground. Take g = 9.8 m s⁻².",
+"E = mgh = 196 J, all potential at the start. Just before landing it is all kinetic, so ½(2)v² = 196 gives v = 14 m s⁻¹.",
+"1 mark for the energy; 1 mark for the speed."
+],
+[
+"Distinguish between the conservation of momentum and the conservation of kinetic energy in collisions.",
+"Momentum is conserved in every collision where external forces are negligible, because the internal forces are equal and opposite. Kinetic energy is conserved only if the collision is elastic, since real bodies deform and generate heat.",
+"1 mark for each, with the reason."
+],
+[
+"A 60 W lamp runs for 2 hours. Find the energy consumed in joules and in kilowatt-hours.",
+"E = 60 × 7200 = 4.32 × 10⁵ J, which is 0.06 kW × 2 h = 0.12 kWh.",
+"1 mark for the joules; 2 marks for the kilowatt-hours."
+],
+[
+"A 2 kg block at rest is pulled by a 20 N force along a frictionless surface for 4 m. Find the final speed two ways: by the work–energy theorem and by kinematics.",
+"Work = 80 J, so v = √(2 × 80/2) = 8.94 m s⁻¹. Kinematics: a = 10 m s⁻² and v² = 2 × 10 × 4 = 80, giving the same speed.",
+"1 mark for the work; 1 mark for the kinematics; 1 mark for agreement."
+],
+[
+"A 3 kg block moving at 4 m s⁻¹ collides with a 1 kg block at rest and they stick. Find the final speed and the percentage of kinetic energy lost.",
+"v = 12/4 = 3.0 m s⁻¹. Initial K = 24 J, final K = 18 J, so 25% is lost.",
+"1 mark for the speed; 2 marks for the percentage."
+],
+[
+"A ball dropped from 3 m rebounds to 1.2 m. Find e and the speed of rebound.",
+"e = √(1.2/3) = 0.632. The impact speed is √(2 × 9.8 × 3) = 7.67 m s⁻¹, so the rebound speed is 0.632 × 7.67 = 4.85 m s⁻¹, consistent with √(2 × 9.8 × 1.2).",
+"1 mark for e; 2 marks for the speed."
+],
+[
+"A 0.5 kg ball is whirled in a vertical circle of radius 1.0 m at 7 m s⁻¹ at the bottom. Find the tension at the bottom and at the top. Take g = 9.8 m s⁻².",
+"At the bottom T = mv²/r + mg = 0.5(49) + 4.9 = 29.4 N. The speed at the top follows from energy: v² = 49 − 39.2 = 9.8, so T = 0.5(9.8) − 4.9 = 0 N — exactly the minimum case.",
+"1 mark for the bottom; 2 marks for the top."
+],
+[
+"A 100 kg crate is dragged 20 m across a floor by a rope at 30° with 400 N tension, and μk = 0.3. Find the work done by the rope and by friction. Take g = 9.8 m s⁻².",
+"Rope work = 400 × 20 × cos 30° = 6928 J. The normal reaction is 980 − 200 = 780 N, so friction is 234 N and its work is −4680 J.",
+"1 mark for the rope; 2 marks for friction."
+],
+[
+"A 2 kg block is released from rest at the top of a 4 m high frictionless ramp, travels along a horizontal rough section 6 m long with μk = 0.3, and then climbs a second frictionless ramp. Find the height it reaches on the second ramp. Take g = 9.8 m s⁻².",
+"Energy at the top of the first ramp = 78.4 J. Friction on the rough section removes 0.3 × 2 × 9.8 × 6 = 35.3 J, leaving 43.1 J. The height on the second ramp is then 43.1/(2 × 9.8) = 2.20 m.",
+"2 marks for the initial energy; 2 marks for the friction; 1 mark for the height."
+],
+[
+"A 0.2 kg ball at 12 m s⁻¹ strikes a 0.6 kg ball at rest elastically. Find both velocities afterwards and check the kinetic energy.",
+"v₁ = ((0.2 − 0.6)/0.8)(12) = −6.0 m s⁻¹ and v₂ = (0.4/0.8)(12) = 6.0 m s⁻¹. Initial K = 14.4 J; final K = ½(0.2)(36) + ½(0.6)(36) = 3.6 + 10.8 = 14.4 J, so energy is conserved and the light ball rebounds.",
+"2 marks for each velocity; 1 mark for the energy check."
+],
+[
+"A pump lifts water from a 30 m well and discharges it at 5 m s⁻¹. Find the power needed to deliver 100 kg per minute, and the extra power if the efficiency is 70%. Take g = 9.8 m s⁻².",
+"Energy per kg = gh + ½v² = 294 + 12.5 = 306.5 J. For 100 kg per minute, P = 30 650/60 = 511 W. Input at 70% efficiency = 730 W.",
+"2 marks for the energy per kg; 2 marks for the useful power; 1 mark for the input."
+],
+[
+"A 50 kg person climbs 20 stairs, each 0.15 m high, in 6 s. Find the work done and the average power, and state why the actual energy expended is larger. Take g = 9.8 m s⁻².",
+"Work = 50 × 9.8 × 3.0 = 1470 J, so P = 245 W. The actual metabolic energy is larger because the body is only about 20–25% efficient, and additional work is done in moving the limbs and carrying body weight upward.",
+"2 marks for the work; 2 marks for the power; 1 mark for the efficiency comment."
+],
+[
+"(a) Derive the expression for the work done in stretching a spring through x. (b) Explain why the work is stored as potential energy. (c) A spring of k = 1200 N m⁻¹ is compressed by 0.05 m. Find the stored energy and the speed it gives a 0.3 kg ball.",
+"(a) The force is F = kx, so W = ∫kx dx = ½kx². (b) The spring force is conservative — its work is path-independent and fully recoverable — so the work done in stretching it is stored as potential energy. (c) U = ½(1200)(0.0025) = 1.5 J, so ½(0.3)v² = 1.5 gives v = 3.16 m s⁻¹.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) State the law of conservation of mechanical energy. (b) A ball is thrown upward at 15 m s⁻¹. Find its speed at 6 m height using energy. (c) Explain why the answer would be different if air resistance were significant.",
+"(a) If only conservative forces do work, the total of kinetic and potential energy remains constant. (b) ½(15²) = 112.5 and gh = 58.8, so the remaining kinetic energy per unit mass is 53.7 and v = 10.4 m s⁻¹. (c) Air resistance does negative work on the way up, so less kinetic energy would remain at the same height and the speed would be lower — the ball would not reach the same maximum height either.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by a perfectly inelastic collision. (b) A 1500 kg car at 20 m s⁻¹ collides with a 1000 kg car at rest and they move together. Find their speed and the energy lost. (c) State where the lost energy has gone and why the outcome is safer than an elastic collision would be.",
+"(a) A collision in which the bodies stick together, conserving momentum but losing the maximum possible kinetic energy. (b) v = 30 000/2500 = 12 m s⁻¹. Initial K = 3.0 × 10⁵ J, final K = 1.8 × 10⁵ J, so 1.2 × 10⁵ J is lost. (c) The energy becomes deformation of the vehicles, heat and sound. Absorbing energy by crumpling is what protects the occupants; a fully elastic collision would bounce the cars apart, but the deceleration during impact would be far more violent.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 0.5 kg block slides from rest down a curved frictionless track from 1.6 m height and collides with a 0.3 kg block at rest at the bottom, the two sticking together. Take g = 9.8 m s⁻². (a) Find the speed of the first block just before the collision. (b) Find the common speed after. (c) Find the kinetic energy lost in the collision. (d) Find how far the combined blocks slide if μk = 0.4.",
+"(a) v = √(2 × 9.8 × 1.6) = 5.6 m s⁻¹. (b) Momentum: 0.5 × 5.6 = 2.8 kg m s⁻¹ over 0.8 kg, so v = 3.5 m s⁻¹. (c) K before = ½(0.5)(31.4) = 7.84 J; K after = ½(0.8)(12.25) = 4.9 J; so 2.94 J is lost. (d) Friction removes μ(m₁ + m₂)g = 0.4 × 0.8 × 9.8 = 3.14 J per metre, so the distance is 4.9/3.14 = 1.56 m.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A small hydroelectric plant uses water falling 40 m at 200 kg s⁻¹. Take g = 9.8 m s⁻². (a) Find the maximum power available from the falling water. (b) If the turbine is 85% efficient, find the electrical output. (c) Find the energy generated in one day in kilowatt-hours. (d) Explain two reasons why the actual output is lower than the theoretical maximum even at 85% efficiency.",
+"(a) P = 200 × 9.8 × 40 = 7.84 × 10⁴ W, about 78 kW. (b) Output = 0.85 × 78.4 = 66.6 kW. (c) In 24 h that is 66.6 × 24 = 1600 kWh. (d) The water leaves the turbine with some kinetic energy that is not extracted; there are losses in the penstock from friction and turbulence; and the generator and transformer lose further energy as heat. Real head and flow also vary with rainfall.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

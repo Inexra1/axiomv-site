@@ -1,18 +1,102 @@
 name: AxiomV quality checks
+
 on:
   push:
-    branches: ["build/**"]
+    branches: ["build/**", "arena/**"]
   pull_request:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   static-checks:
+    name: Content and link checks
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
-      - name: Check local links and chapter data
+          node-version: 22
+      - name: Verify links, chapter data, marks totals and solutions
         run: node scripts/check-site.mjs
+
+  build-reproducible:
+    name: Generated data matches source
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild from build/curriculum and build/papers
+        run: node build/lesson-builder.mjs
+      - name: Fail if generated files are stale
+        run: |
+          if [ -n "$(git status --porcelain public/data)" ]; then
+            echo "::error::public/data is out of date with build/. Run 'node build/lesson-builder.mjs' and commit the result."
+            git --no-pager diff --stat public/data
+            exit 1
+          fi
+
+  browser-checks:
+    name: Rendering and interaction checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # jsdom is the only test dependency. Capture npm's output: runner job
+      # logs are not always retrievable, but check annotations are.
+      - name: Install jsdom
+        run: |
+          set +e
+          for attempt in 1 2 3; do
+            npm install --no-save --no-audit --no-fund --loglevel=error jsdom@31 > npm.log 2>&1
+            STATUS=$?
+            echo "npm install attempt $attempt exit=$STATUS"
+            if [ "$STATUS" -eq 0 ]; then break; fi
+            sleep 5
+          done
+          set -e
+          cat npm.log
+          if ! node -e "require('jsdom')" 2> import.log; then
+            echo "::error::jsdom is not importable after npm install"
+            cat import.log
+            grep -v '^$' npm.log | head -10 | while IFS= read -r line; do echo "::error::$line"; done
+            exit 1
+          fi
+          node -e "console.log('jsdom', require('jsdom/package.json').version)"
+      # The server must start in the same step as the tests: a background
+      # process is killed when its step ends, so a separate start step would
+      # leave nothing listening.
+      - name: Run interaction tests against a local server
+        run: |
+          node -v
+          [ -d node_modules/jsdom ] || { echo "::error::jsdom is not installed"; exit 1; }
+          node scripts/serve.mjs > server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8080/index.html > /dev/null; then break; fi
+            sleep 1
+          done
+          if ! curl -sf http://localhost:8080/index.html > /dev/null; then
+            echo "::error::server did not start"
+            cat server.log
+            exit 1
+          fi
+          set +e
+          BASE=http://localhost:8080/ node scripts/render-tests.cjs > tests.log 2>&1
+          STATUS=$?
+          set -e
+          cat tests.log
+          if [ "$STATUS" -ne 0 ]; then
+            # Job logs are not always retrievable from outside, so put the
+            # failure into a check annotation the API can read.
+            while IFS= read -r line; do
+              echo "::error::$line"
+            done < <(grep -v '^PASS' tests.log | head -12)
+            exit 1
+          fi

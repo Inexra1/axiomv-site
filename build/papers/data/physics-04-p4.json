@@ -1,0 +1,152 @@
+[
+[
+"A 5 kg body experiences a net force of 20 N. Find its acceleration.",
+"a = 20/5 = 4 m s⁻² in the direction of the force.",
+"1 mark."
+],
+[
+"What is the SI unit of impulse?",
+"The newton second, N s, which is the same as kg m s⁻¹.",
+"1 mark."
+],
+[
+"State Newton's second law in terms of momentum.",
+"The net force equals the rate of change of momentum: F = dp/dt.",
+"1 mark."
+],
+[
+"Why does a parachute slow a falling person?",
+"It increases the drag force, so the net downward force becomes small and the terminal velocity much lower.",
+"1 mark."
+],
+[
+"Define limiting friction.",
+"The maximum value of static friction before relative motion begins, equal to μsN.",
+"1 mark."
+],
+[
+"What supplies the centripetal force for a satellite?",
+"The gravitational attraction of the planet.",
+"1 mark."
+],
+[
+"What is the acceleration of a body moving in a circle of radius 4 m at 2 m s⁻¹?",
+"a = v²/r = 4/4 = 1 m s⁻² towards the centre.",
+"1 mark."
+],
+[
+"A 3 kg body at rest is acted on by an impulse of 12 N s. Find its final speed.",
+"Δp = 12 kg m s⁻¹, so v = 12/3 = 4 m s⁻¹.",
+"1 mark."
+],
+[
+"State one difference between rolling and sliding friction.",
+"Rolling friction arises mainly from deformation at the contact and is usually much smaller than sliding friction for the same materials.",
+"1 mark."
+],
+[
+"Why does a swimmer push water backwards?",
+"To gain forward momentum by conservation of momentum: the water carries backward momentum and the swimmer forward momentum.",
+"1 mark."
+],
+[
+"Explain why a body in uniform circular motion is accelerating even though its speed is constant.",
+"Acceleration is the rate of change of velocity, which is a vector. The direction of the velocity changes continuously, so there is a change in velocity even at constant speed, directed towards the centre with magnitude v²/r.",
+"1 mark for the vector nature of velocity; 1 mark for the centripetal conclusion."
+],
+[
+"A block of 4 kg is on a 37° incline with μs = 0.6. Determine whether it slides. Take g = 9.8 m s⁻², sin 37° = 0.6, cos 37° = 0.8.",
+"The driving component is 4 × 9.8 × 0.6 = 23.5 N and the friction limit is 0.6 × 4 × 9.8 × 0.8 = 18.8 N. Since 23.5 > 18.8, the block slides.",
+"1 mark for each computed value; 1 mark for the verdict."
+],
+[
+"Explain why a cricketer lowers his hands while catching a fast ball.",
+"Lowering the hands increases the distance over which the ball is brought to rest and therefore the contact time. Since the change in momentum is fixed, a longer time means a smaller average force on the hands.",
+"1 mark for the time; 1 mark for the force consequence."
+],
+[
+"A 50 kg person stands on a scale in a lift. The scale reads 600 N. Determine the acceleration of the lift. Take g = 9.8 m s⁻².",
+"N = 600 N is greater than mg = 490 N, so the acceleration is upward: N − mg = ma gives a = 110/50 = 2.2 m s⁻² upward.",
+"1 mark for identifying the direction; 1 mark for the value."
+],
+[
+"Distinguish between an inertial and a non-inertial frame with one example each.",
+"An inertial frame moves at constant velocity, so a force-free body stays at rest or moves uniformly — the ground is a good approximation. A non-inertial frame accelerates, so fictitious forces appear — a braking bus is an example.",
+"1 mark for each, with examples."
+],
+[
+"A 1.5 kg ball moving at 8 m s⁻¹ is struck and moves at 12 m s⁻¹ in the same direction. If the contact lasts 0.02 s, find the average force.",
+"Δp = 1.5(12 − 8) = 6.0 kg m s⁻¹, so F = 6.0/0.02 = 300 N in the direction of motion.",
+"1 mark for the momentum change; 1 mark for the time; 1 mark for the force."
+],
+[
+"A block of 6 kg is pulled up a frictionless 30° incline by a force of 50 N parallel to the plane. Find the acceleration. Take g = 9.8 m s⁻².",
+"The weight component down the plane is 6 × 9.8 × 0.5 = 29.4 N, so the net force is 50 − 29.4 = 20.6 N and a = 3.43 m s⁻².",
+"1 mark for the weight component; 1 mark for the net force; 1 mark for the acceleration."
+],
+[
+"A car of mass 900 kg takes a banked curve of radius 120 m at 20 m s⁻¹ with no friction. Find the required banking angle. Take g = 9.8 m s⁻².",
+"tan θ = v²/(rg) = 400/1176 = 0.340, so θ = 18.8°.",
+"1 mark for the formula; 1 mark for the substitution; 1 mark for the angle."
+],
+[
+"Two blocks of 4 kg and 2 kg hang over a frictionless pulley. Find the acceleration, tension and the time to fall 1 m from rest. Take g = 9.8 m s⁻².",
+"a = 2 × 9.8/6 = 3.27 m s⁻², T = 2(8)(9.8)/6 = 26.1 N. From s = ½at², 1 = ½(3.27)t² gives t = 0.78 s.",
+"1 mark for the acceleration; 1 mark for the tension; 1 mark for the time."
+],
+[
+"A 0.8 kg stone on a 1.2 m string is whirled in a vertical circle. Find the tension at the lowest point if its speed there is 6 m s⁻¹, and the minimum speed at the top. Take g = 9.8 m s⁻².",
+"At the bottom, T = mv²/r + mg = 0.8(36)/1.2 + 7.84 = 24 + 7.84 = 31.8 N. At the top, v_min = √(gr) = √(1.2 × 9.8) = 3.43 m s⁻¹.",
+"2 marks for the bottom tension; 1 mark for the top speed."
+],
+[
+"A body of mass 10 kg is in equilibrium under three forces. Two of them are 30 N at 0° and 40 N at 90°. Find the third.",
+"The resultant of the two is √(30² + 40²) = 50 N at 53° above the first, so the third force must be 50 N in the exactly opposite direction, at 233°.",
+"1 mark for the resultant magnitude; 1 mark for the direction; 1 mark for the equilibriating force."
+],
+[
+"A 15 kg block on a rough horizontal floor is connected by a string over a pulley to a 10 kg hanging mass. If μk = 0.25, find the acceleration and tension. Take g = 9.8 m s⁻².",
+"For the hanging mass, 98 − T = 10a. For the block, T − 0.25 × 15 × 9.8 = 15a, so T − 36.75 = 15a. Adding gives 98 − 36.75 = 25a, so a = 2.45 m s⁻² and T = 98 − 24.5 = 73.5 N.",
+"2 marks for the equations; 2 marks for the acceleration; 1 mark for the tension."
+],
+[
+"A car rounds a flat curve of radius 45 m. The coefficient of friction is 0.55 in dry weather and 0.30 in rain. Find the maximum speed in each case and the percentage reduction. Take g = 9.8 m s⁻².",
+"Dry: v = √(0.55 × 45 × 9.8) = 15.6 m s⁻¹. Wet: v = √(0.30 × 45 × 9.8) = 11.5 m s⁻¹. The reduction is (15.6 − 11.5)/15.6 = 26%.",
+"2 marks for the dry speed; 2 marks for the wet; 1 mark for the percentage."
+],
+[
+"A man of mass 80 kg is in a lift that accelerates upward from rest at 1.2 m s⁻² for 3 s and then moves at constant speed. Find the normal reaction during each phase, and the distance covered in the first 3 s. Take g = 9.8 m s⁻².",
+"During acceleration N = 80(9.8 + 1.2) = 880 N; at constant speed N = 80 × 9.8 = 784 N. The distance is ½(1.2)(9) = 5.4 m.",
+"2 marks for the first phase; 2 marks for the second; 1 mark for the distance."
+],
+[
+"State and prove the principle of conservation of momentum for two bodies interacting with no external force.",
+"The third law gives equal and opposite forces on the two bodies. With F_AB = dp_B/dt and F_BA = dp_A/dt, adding gives d(p_A + p_B)/dt = 0, so the total momentum is constant. Integrating over the interaction gives equal total momentum before and after.",
+"2 marks for the third-law step; 2 marks for the differentiation; 1 mark for the integration conclusion."
+],
+[
+"(a) Explain the origin of the pseudo force in a lift. (b) A 0.5 kg mass hangs from a spring balance attached to the ceiling of a lift accelerating upward at 3 m s⁻². Find the reading. (c) Explain whether the reading would differ if the lift were moving down at constant speed.",
+"(a) In the accelerating frame of the lift, Newton's laws need an extra term −ma to keep their form, because the frame itself is accelerating; that term is the pseudo force. (b) The tension equals the apparent weight: T = m(g + a) = 0.5 × 12.8 = 6.4 N, which a balance would read as about 0.65 kg. (c) At constant velocity a = 0, so T = mg = 4.9 N; the reading would be smaller and equal to the true weight.",
+"2 marks for (a); 3 marks for (b); 1 mark for (c)."
+],
+[
+"(a) State the work–energy relation for a constant net force. (b) Use it to derive v² = u² + 2as. (c) Explain why the centripetal force does no work on a body in uniform circular motion.",
+"(a) The work done by the net force equals the change in kinetic energy, W = ΔK. (b) With W = F s = mas and ΔK = ½m(v² − u²), equating gives mas = ½m(v² − u²), so v² = u² + 2as. (c) The centripetal force is perpendicular to the velocity at every instant, so the work it does is zero and the kinetic energy — and hence the speed — is unchanged.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by terminal velocity, using a falling body with air resistance. (b) State how it would change if the body's mass were increased. (c) Explain whether terminal velocity depends on the initial speed.",
+"(a) Drag increases with speed and opposes gravity. The body accelerates until the drag equals its weight, after which the net force is zero and the speed stays constant at the terminal value. (b) A heavier body of the same shape has a larger terminal velocity, since it needs a larger drag and therefore a larger speed to balance its weight. (c) No: the terminal speed is the equilibrium speed reached from any starting speed, so it does not depend on how the body was released.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 60 kg firefighter slides down a vertical pole. The friction force is 400 N. Take g = 9.8 m s⁻². (a) Find the acceleration. (b) Find the time to descend 12 m from rest. (c) State how the friction force could be changed to land more slowly. (d) Explain the limit to that change.",
+"(a) The net downward force is 588 − 400 = 188 N, so a = 188/60 = 3.13 m s⁻². (b) From s = ½at², 12 = 0.5(3.13)t² gives t = 2.77 s. (c) Increasing the friction by gripping more firmly reduces the net force and the acceleration. (d) The limiting case is friction equal to the weight, which gives zero acceleration and requires infinite time to descend from rest; beyond that the firefighter would not slide at all. So the slowest steady descent is a very small acceleration, not zero.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 2000 kg truck moving at 15 m s⁻¹ collides with a stationary 1000 kg car and the two lock together. Take g = 9.8 m s⁻². (a) Find their common speed after the collision. (b) Find the kinetic energy lost. (c) Explain why momentum is conserved but kinetic energy is not. (d) Explain how crumple zones and seat belts keep the occupants' momentum change safe even though the collision is inelastic.",
+"(a) 2000 × 15 = 3000v, so v = 10 m s⁻¹. (b) Initial KE = ½(2000)(225) = 225 kJ; final KE = ½(3000)(100) = 150 kJ, so 75 kJ is lost. (c) Momentum is conserved because the net external force during the very short collision is negligible; kinetic energy is not because the collision is perfectly inelastic and some energy becomes deformation, heat and sound. (d) The occupants' momentum change is fixed by their change of speed, but the crumple zone and belt extend the time over which it happens, so F = Δp/Δt is smaller and the force is distributed over a larger area.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

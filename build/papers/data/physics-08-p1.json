@@ -1,0 +1,152 @@
+[
+[
+"Define stress and give its SI unit.",
+"Stress is the restoring force per unit area inside a deformed body, F/A; SI unit is the pascal (Pa) = N m⁻².",
+"1 mark."
+],
+[
+"Define longitudinal strain.",
+"Longitudinal strain is the fractional change in length, ΔL/L; it is dimensionless.",
+"1 mark."
+],
+[
+"State Hooke's law.",
+"Within the proportional limit, stress is proportional to strain: stress = Y × strain.",
+"1 mark."
+],
+[
+"What does Young's modulus measure?",
+"A material's stiffness in extension or compression: Y = (F/A)/(ΔL/L).",
+"1 mark."
+],
+[
+"Write the bulk modulus formula.",
+"B = −p/(ΔV/V); the minus sign makes B positive since pressure reduces volume.",
+"1 mark."
+],
+[
+"What is compressibility?",
+"Compressibility is k = 1/B, the fractional volume change per unit pressure.",
+"1 mark."
+],
+[
+"Do fluids have a shear modulus?",
+"No — fluids cannot sustain a static shear stress and flow instead.",
+"1 mark."
+],
+[
+"Write Poisson's ratio.",
+"σ = −(lateral strain)/(longitudinal strain) = −(Δd/d)/(ΔL/L).",
+"1 mark."
+],
+[
+"What is the elastic energy stored in a stretched wire?",
+"U = ½FΔL, equal to the work done in stretching it.",
+"1 mark."
+],
+[
+"Write the elastic energy density.",
+"Energy density = ½ × stress × strain = ½Y(strain)² = stress²/2Y.",
+"1 mark."
+],
+[
+"A steel wire of length 2.0 m and area 1.0 mm² carries a 5.0 kg load. Find the stress. Take g = 9.8 m s⁻².",
+"Stress = F/A = (5.0 × 9.8)/(1.0 × 10⁻⁶) = 4.9 × 10⁷ Pa.",
+"1 mark for F = mg; 1 mark for stress value."
+],
+[
+"Find the extension of the same wire if Y_steel = 2.0 × 10¹¹ Pa.",
+"ΔL = FL/(AY) = (49 × 2.0)/(1.0 × 10⁻⁶ × 2.0 × 10¹¹) = 4.9 × 10⁻⁴ m = 0.49 mm.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A 2 m³ volume of water at 1 km ocean depth feels pressure 10⁷ Pa. Take B = 2.2 × 10⁹ Pa. Find ΔV/V.",
+"ΔV/V = −p/B = −10⁷/(2.2 × 10⁹) ≈ −4.5 × 10⁻³, about 0.45% decrease.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A rubber cord and a steel wire of the same length and area carry the same load. Which stretches more?",
+"Rubber, because its Young's modulus (~10⁶–10⁷ Pa) is far below steel's (~2 × 10¹¹ Pa); ΔL ∝ 1/Y.",
+"1 mark for answer; 1 mark for reason."
+],
+[
+"A wire of diameter 1.0 mm is stretched with longitudinal strain 2.0 × 10⁻⁴. Take Poisson's ratio σ = 0.30. Find the fractional decrease in diameter.",
+"Δd/d = −σ × ΔL/L = −0.30 × 2.0 × 10⁻⁴ = −6.0 × 10⁻⁵, so the diameter decreases by 0.006%.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive Young's modulus Y = FL/(A ΔL) from stress = Y × strain.",
+"Stress = F/A, strain = ΔL/L, so Y = (F/A)/(ΔL/L) = FL/(A ΔL).",
+"1 mark for stress; 1 mark for strain; 1 mark for Y."
+],
+[
+"A copper wire of length 2.0 m, area 1.0 mm², stretches 0.50 mm under load. Take Y = 1.1 × 10¹¹ Pa. Find the stored elastic energy.",
+"Strain = 2.5 × 10⁻⁴, stress = 2.75 × 10⁷ Pa, energy density = ½ × 2.75 × 10⁷ × 2.5 × 10⁻⁴ = 3.44 × 10³ J m⁻³; volume = 2.0 × 10⁻⁶ m³, so U = 6.9 × 10⁻³ J.",
+"1 mark for strain; 1 mark for stress; 1 mark for energy density; 1 mark for volume; 1 mark for U."
+],
+[
+"Compare the compressibility of air and water using B_air = 1.0 × 10⁵ Pa, B_water = 2.2 × 10⁹ Pa.",
+"k = 1/B, so air is B_water/B_air ≈ 2.2 × 10⁴ times more compressible than water.",
+"1 mark for k = 1/B; 2 marks for the factor."
+],
+[
+"Derive the energy density ½ × stress × strain for a stretched wire.",
+"Work = average force × extension = ½FΔL. Per unit volume AL: ½(F/A)(ΔL/L) = ½ × stress × strain.",
+"1 mark for average force; 1 mark for division by volume; 1 mark for result."
+],
+[
+"A wire of length L and area A is stretched by load F giving extension ΔL. If a second wire of the same material has length 2L and area A/2 under the same load, compare its extension.",
+"ΔL = FL/(AY). Second wire: ΔL′ = F(2L)/(A/2 × Y) = 4 FL/(AY) = 4ΔL. It stretches four times as much.",
+"1 mark for identifying the scaling; 2 marks for the factor 4."
+],
+[
+"A cube of side 10 cm is subjected to uniform pressure 2 × 10⁷ Pa. Take B = 1.6 × 10¹¹ Pa. Find the change in volume.",
+"ΔV/V = −p/B = −2 × 10⁷/1.6 × 10¹¹ = −1.25 × 10⁻⁴. Volume = 10⁻³ m³, so ΔV = −1.25 × 10⁻⁷ m³ = −0.125 cm³.",
+"1 mark for strain; 2 marks for ΔV."
+],
+[
+"A structural steel column of area 2.0 × 10⁻² m² supports a load of 5.0 × 10⁴ kg. Find the compressive stress and state whether it is below steel's breaking stress ~5.0 × 10⁸ Pa.",
+"Stress = F/A = (5.0 × 10⁴ × 9.8)/(2.0 × 10⁻²) = 2.45 × 10⁷ Pa, which is below 5.0 × 10⁸ Pa by a factor of ~20.",
+"2 marks for stress; 2 marks for comparison."
+],
+[
+"Derive the relation between bulk modulus and compressibility and state the unit of compressibility.",
+"k = 1/B by definition; since B is in Pa, compressibility is in Pa⁻¹.",
+"1 mark for relation; 2 marks for unit."
+],
+[
+"A wire of length L, area A and Young's modulus Y is stretched by a load F. Show that doubling the length doubles the extension while doubling the area halves it.",
+"ΔL = FL/(AY): doubling L doubles ΔL; doubling A halves ΔL, at fixed F and Y.",
+"1 mark for formula; 2 marks for the two scaling statements."
+],
+[
+"Explain qualitatively why a rubber rope is used in bungee jumping rather than a steel cable of the same dimensions.",
+"Rubber's small Y lets the rope stretch substantially, storing elastic energy ½FΔL and reducing the peak force on the jumper; steel would stretch too little and the impulse would be large.",
+"2 marks for energy absorption; 2 marks for contrast with steel."
+],
+[
+"A steel wire of length 4.0 m and area 2.0 mm² is stretched by 1.0 mm. Take Y = 2.0 × 10¹¹ Pa. Find the stored energy.",
+"Strain = 2.5 × 10⁻⁴; stress = 5.0 × 10⁷ Pa; energy density = 3.125 × 10³ J m⁻³; volume = 8.0 × 10⁻⁶ m³; U = 2.5 × 10⁻² J.",
+"2 marks for strain/stress; 2 marks for energy density; 1 mark for U."
+],
+[
+"Find the fractional volume change of a steel sphere under pressure 10⁸ Pa. Take B = 1.6 × 10¹¹ Pa.",
+"ΔV/V = −p/B = −10⁸/(1.6 × 10¹¹) = −6.25 × 10⁻⁴, about 0.06% decrease.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Two wires, steel and brass (Y_brass ≈ 1.0 × 10¹¹ Pa), same L and A, same load. Find the ratio of their extensions.",
+"ΔL_steel/ΔL_brass = Y_brass/Y_steel = 1.0/2.0 = 0.5, so the brass wire stretches twice as much.",
+"1 mark for inverse proportionality; 2 marks for ratio."
+],
+[
+"Read the situation and answer all parts. A steel wire of length 3.0 m and diameter 2.0 mm carries a 10 kg load. Take Y = 2.0 × 10¹¹ Pa, g = 9.8 m s⁻². (a) Find the stress. (b) Find the strain and the extension. (c) Find the elastic energy stored. (d) If the load is doubled, what happens to the extension?",
+"(a) A = π(1.0 × 10⁻³)² = 3.14 × 10⁻⁶ m²; stress = 98/3.14 × 10⁻⁶ = 3.12 × 10⁷ Pa. (b) strain = stress/Y = 1.56 × 10⁻⁴; ΔL = strain × 3.0 = 4.7 × 10⁻⁴ m = 0.47 mm. (c) U = ½FΔL = ½ × 98 × 4.7 × 10⁻⁴ = 2.3 × 10⁻² J. (d) ΔL ∝ F at fixed L, A, Y, so the extension doubles to 0.94 mm.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A spherical steel ball of volume 1.0 × 10⁻² m³ is taken to ocean depth where pressure is 5 × 10⁷ Pa. Take B_steel = 1.6 × 10¹¹ Pa. (a) Find the fractional volume change. (b) Find the actual volume change. (c) Compare with water (B = 2.2 × 10⁹ Pa) under the same pressure. (d) Explain why the ball's density changes only imperceptibly.",
+"(a) ΔV/V = −p/B = −5 × 10⁷/1.6 × 10¹¹ = −3.1 × 10⁻⁴. (b) ΔV = −3.1 × 10⁻⁴ × 10⁻² = −3.1 × 10⁻⁶ m³ = −3.1 cm³. (c) Water: ΔV/V = −5 × 10⁷/2.2 × 10⁹ = −2.3 × 10⁻², about 74 times larger than steel's. (d) Steel's fractional volume change is only 0.03%, so its density ρ = m/V changes by the same tiny fraction — imperceptible.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

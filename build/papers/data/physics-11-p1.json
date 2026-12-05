@@ -1,0 +1,152 @@
+[
+[
+"State the zeroth law of thermodynamics in one line.",
+"If two systems are each in thermal equilibrium with a third system, they are in thermal equilibrium with each other.",
+"1 mark for the correct statement."
+],
+[
+"Write the first law of thermodynamics.",
+"ΔQ = ΔU + ΔW, where Q is heat absorbed, U is internal energy and W is work done by the system.",
+"1 mark."
+],
+[
+"What is internal energy of a system?",
+"The total kinetic and potential energy of the system's molecules; a state function depending only on P, V, T.",
+"1 mark."
+],
+[
+"In an isothermal process, what remains constant?",
+"Temperature T (so ΔU = 0 for an ideal gas).",
+"1 mark."
+],
+[
+"In an adiabatic process, what is zero?",
+"Heat exchange Q = 0 — no heat enters or leaves the system.",
+"1 mark."
+],
+[
+"Write the ideal gas equation of state.",
+"PV = nRT, with R ≈ 8.314 J mol⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"Write the efficiency of a heat engine.",
+"η = W/Q₁ = 1 − Q₂/Q₁, always less than 1.",
+"1 mark."
+],
+[
+"Write the Carnot efficiency between reservoirs at T₁ and T₂.",
+"η = 1 − T₂/T₁ (temperatures in kelvin).",
+"1 mark."
+],
+[
+"What is the work done by a gas expanding from V₁ to V₂?",
+"W = ∫ P dV; for isothermal ideal gas, W = nRT ln(V₂/V₁).",
+"1 mark."
+],
+[
+"What is γ = C_p/C_v called?",
+"The adiabatic index (ratio of molar heat capacities), γ > 1.",
+"1 mark."
+],
+[
+"Distinguish heat from internal energy.",
+"Heat is energy transferred due to a temperature difference (in transit); internal energy is the stored molecular energy of the system.",
+"1 mark each for heat and internal energy distinction."
+],
+[
+"State the Kelvin–Planck form of the second law.",
+"No process can convert heat from a single reservoir completely into work with no other effect; some heat must be rejected.",
+"1 mark for statement; 1 mark for the 'some heat rejected' point."
+],
+[
+"Why does an ideal gas cool in adiabatic expansion?",
+"Q = 0, so ΔU = −W; the gas does work at the expense of internal energy, lowering its temperature.",
+"1 mark for Q = 0; 1 mark for ΔU = −W."
+],
+[
+"What is a reversible process?",
+"A quasi-static process with no dissipative effects that can be retraced exactly, leaving no change in system or surroundings.",
+"1 mark for quasi-static; 1 mark for no dissipation/retraceable."
+],
+[
+"What is the net internal energy change over a cyclic process?",
+"Zero, because internal energy is a state function and the system returns to its initial state.",
+"1 mark for zero; 1 mark for state-function reason."
+],
+[
+"500 J of heat is supplied to a system which does 200 J of work. Find ΔU.",
+"ΔU = Q − W = 500 − 200 = 300 J.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 300 J."
+],
+[
+"2 mol of an ideal gas expand isothermally at 300 K from 10 L to 20 L. Find work done. R = 8.314.",
+"W = nRT ln(V₂/V₁) = 2 × 8.314 × 300 × ln 2 ≈ 3457 J ≈ 3.46 kJ.",
+"1 mark for formula; 1 mark for substitution; 1 mark for result."
+],
+[
+"A monatomic gas (γ = 5/3) expands adiabatically from 10 L, 300 K to 20 L. Find final T.",
+"T₂ = T₁(V₁/V₂)^(γ−1) = 300 × (0.5)^(2/3) ≈ 189 K.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 189 K."
+],
+[
+"A heat engine absorbs 8000 J and rejects 6000 J per cycle. Find efficiency and work.",
+"W = 8000 − 6000 = 2000 J; η = 2000/8000 = 25%.",
+"1 mark for W; 1 mark for η formula; 1 mark for 25%."
+],
+[
+"A Carnot engine works between 500 K and 300 K. Find maximum efficiency.",
+"η = 1 − T₂/T₁ = 1 − 300/500 = 0.40 = 40%.",
+"1 mark for formula; 1 mark for substitution; 1 mark for 40%."
+],
+[
+"A refrigerator extracts 2000 J from the cold body using 500 J work. Find heat rejected and COP.",
+"Q_rejected = Q + W = 2500 J; COP = Q/W = 2000/500 = 4.",
+"1 mark for Q_rejected; 1 mark for COP formula; 1 mark for COP = 4."
+],
+[
+"Derive the first law of thermodynamics ΔQ = ΔU + ΔW.",
+"Energy absorbed as heat either raises internal energy ΔU or leaves as work W done by the system; by conservation, ΔQ = ΔU + ΔW.",
+"1 mark for energy balance idea; 2 marks for ΔU and W identification; 2 marks for final equation."
+],
+[
+"Derive work done in an isothermal process W = nRT ln(V₂/V₁).",
+"dW = P dV with P = nRT/V; integrating from V₁ to V₂ gives W = nRT ln(V₂/V₁).",
+"1 mark for dW = P dV; 2 marks for substitution and integration; 2 marks for final result."
+],
+[
+"Derive the adiabatic relation PV^γ = constant for an ideal gas.",
+"From dQ = 0, dU + dW = 0; with dU = nC_v dT and dW = P dV, and PV = nRT, integration yields PV^γ = constant, γ = C_p/C_v.",
+"2 marks for first-law setup; 2 marks for substitution; 1 mark for final relation."
+],
+[
+"Derive the Carnot efficiency η = 1 − T₂/T₁.",
+"η = 1 − Q₂/Q₁ and for reversible isothermal steps Q₂/Q₁ = T₂/T₁, so η = 1 − T₂/T₁.",
+"1 mark for η = 1 − Q₂/Q₁; 2 marks for Q₂/Q₁ = T₂/T₁; 2 marks for final result."
+],
+[
+"A diatomic gas (γ = 7/5) is compressed adiabatically from 1 atm, 20 L to 5 L. Find final pressure and temperature.",
+"P₂ = P₁(V₁/V₂)^γ = 1 × 4^(1.4) ≈ 6.96 atm. T₂/T₁ = (P₂V₂)/(P₁V₁) = (6.96 × 5)/(1 × 20) = 1.74; if T₁ = 300 K, T₂ ≈ 522 K.",
+"2 marks for P₂ formula/substitution; 2 marks for P₂ ≈ 6.96 atm; 2 marks for T₂ ≈ 522 K."
+],
+[
+"A heat engine absorbs 12000 J from a hot reservoir at 600 K and rejects heat to a cold reservoir at 300 K. If it is a Carnot engine, find work done per cycle.",
+"η = 1 − 300/600 = 0.5; W = ηQ₁ = 0.5 × 12000 = 6000 J.",
+"2 marks for η; 2 marks for W formula; 2 marks for 6000 J."
+],
+[
+"3 mol of an ideal gas expand isothermally at 400 K from 15 L to 45 L. Find work done and heat absorbed.",
+"W = nRT ln(V₂/V₁) = 3 × 8.314 × 400 × ln 3 ≈ 9977 × 1.099 ≈ 10960 J ≈ 11.0 kJ. Since ΔU = 0, Q = W ≈ 11.0 kJ absorbed.",
+"2 marks for W formula; 2 marks for substitution; 1 mark for Q = W; 1 mark for 11.0 kJ."
+],
+[
+"A steam power plant operates between a boiler at 450 K and a condenser at 300 K. (a) What is the maximum possible efficiency? (b) If it absorbs 6 × 10⁸ J of heat per hour from the boiler, find the work done per hour and heat rejected per hour. (c) Comment on whether a real plant can reach this efficiency.",
+"(a) η_Carnot = 1 − 300/450 = 1/3 ≈ 33.3%. (b) W = ηQ₁ = (1/3)(6 × 10⁸) = 2 × 10⁸ J/hour; Q₂ = Q₁ − W = 4 × 10⁸ J/hour rejected. (c) No — a real plant has friction, irreversible heat transfer and non-quasi-static steps, so its efficiency is below the Carnot limit.",
+"4 marks for (a); 4 marks for (b) W and Q₂; 4 marks for (c) real-plant comment."
+],
+[
+"One mole of an ideal gas undergoes a cycle: (i) isothermal expansion at 400 K from V₀ to 2V₀, (ii) adiabatic expansion to 4V₀, (iii) isothermal compression back, (iv) adiabatic compression to V₀. Sketch the cycle on a PV diagram and find the net work per cycle. Take γ = 5/3, R = 8.314.",
+"(i) W₁ = nRT₀ ln 2 = 1 × 8.314 × 400 × 0.693 ≈ 2305 J. (ii)–(iv) the adiabatic and return-isothermal legs complete the Carnot cycle between T₀ = 400 K and T₂ = T₀(2)^(1−γ) = 400 × 2^(−2/3) ≈ 252 K; net work W = nR(T₀ − T₂) ln 2 ≈ 1 × 8.314 × 148 × 0.693 ≈ 853 J. The PV diagram is a closed loop with two isotherms and two adiabats (Carnot cycle); clockwise traversal gives positive net work equal to the enclosed area.",
+"4 marks for PV diagram sketch; 4 marks for W₁ isothermal; 4 marks for T₂ and net work ≈ 853 J."
+]
+]

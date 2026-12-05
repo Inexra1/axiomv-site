@@ -1,0 +1,152 @@
+[
+[
+"Write the expression for rotational kinetic energy.",
+"K_rot = ½Iω², the rotational analogue of ½mv².",
+"1 mark."
+],
+[
+"What is the moment of inertia of a disc about a diameter?",
+"¼MR², half of the perpendicular-axis value ½MR².",
+"1 mark."
+],
+[
+"A torque of 8 N m acts on a body of I = 2 kg m² for 10 s from rest. Find the angular speed.",
+"α = 4 rad s⁻², so ω = 40 rad s⁻¹.",
+"1 mark."
+],
+[
+"Define the centre of mass.",
+"The mass-weighted average position of all the particles of a system.",
+"1 mark."
+],
+[
+"Why does a ring have I = MR² about its centre?",
+"Because all its mass is at distance R from the axis, so Σmᵢrᵢ² = MR².",
+"1 mark."
+],
+[
+"State the condition for translational equilibrium.",
+"The net force on the body must be zero.",
+"1 mark."
+],
+[
+"A body rolls without slipping. What is its contact point doing?",
+"The contact point is instantaneously at rest relative to the ground.",
+"1 mark."
+],
+[
+"What is angular impulse?",
+"Torque multiplied by time, τΔt, equal to the change in angular momentum.",
+"1 mark."
+],
+[
+"A solid sphere has I = 2/5 MR². Find I for M = 3 kg, R = 0.4 m.",
+"I = 2/5 × 3 × 0.16 = 0.192 kg m².",
+"1 mark."
+],
+[
+"Why is torque a vector rather than a scalar?",
+"Because its direction matters — it specifies the axis and sense of the rotation produced.",
+"1 mark."
+],
+[
+"Explain why the centre of mass of a system cannot move unless an external force acts.",
+"Internal forces cancel in pairs by Newton's third law, so only external forces change the total momentum, and V = P/M.",
+"1 mark for cancellation; 1 mark for V = P/M."
+],
+[
+"A uniform rod of length 2 m and mass 4 kg pivots about its centre. Find its moment of inertia.",
+"I = ML²/12 = 4 × 4/12 = 1.33 kg m².",
+"1 mark."
+],
+[
+"A force of 50 N acts perpendicular to a spanner of length 0.3 m. Find the torque.",
+"τ = 50 × 0.3 = 15 N m.",
+"1 mark."
+],
+[
+"Distinguish between angular momentum of a particle and of a rigid body.",
+"For a particle L = mvr sin θ about a point; for a rigid body rotating about a fixed axis L = Iω.",
+"1 mark for each."
+],
+[
+"A spinning platform slows down when someone steps onto it. Explain.",
+"Stepping on increases the moment of inertia; with no external torque, L = Iω is constant so ω falls.",
+"1 mark for the inertia; 1 mark for the conservation."
+],
+[
+"A rod of mass 6 kg and length 1.5 m rotates about one end at 8 rad s⁻¹. Find its kinetic energy.",
+"I = ML²/3 = 6 × 2.25/3 = 4.5 kg m², so K = ½(4.5)(64) = 144 J.",
+"1 mark for I; 2 marks for K."
+],
+[
+"A 0.3 kg particle moves at 8 m s⁻¹ along a line 2 m from a point O. Find L about O.",
+"L = mvr⊥ = 0.3 × 8 × 2 = 4.8 kg m² s⁻¹.",
+"1 mark for the formula; 2 marks for the value."
+],
+[
+"A flywheel of I = 10 kg m² spins at 20 rad s⁻¹. Find its stored energy.",
+"K = ½(10)(400) = 2000 J.",
+"1 mark for the substitution; 1 mark for the value."
+],
+[
+"A torque of 12 N m acts on I = 4 kg m² for 4 s from rest. Find the angle turned.",
+"α = 3 rad s⁻², θ = ½(3)(16) = 24 rad.",
+"1 mark for α; 2 marks for θ."
+],
+[
+"A disc of I = 0.5 kg m² spinning at 10 rad s⁻¹ has a stationary ring of I = 1.5 kg m² coupled to it. Find the final speed and energy lost.",
+"L = 5, combined I = 2, ω = 2.5 rad s⁻¹. K before = 25 J, after = ½(2)(6.25) = 6.25 J, so 18.75 J lost.",
+"1 mark for L; 1 mark for ω; 1 mark for the energy loss."
+],
+[
+"A 2 kg mass hangs from a string over a pulley of I = 0.1 kg m² and radius 0.1 m. Find the acceleration. Take g = 9.8 m s⁻².",
+"For the mass, 19.6 − T = 2a; for the pulley, T = 0.1a/0.01 = 10a. So 19.6 = 12a and a = 1.63 m s⁻².",
+"1 mark for each equation; 1 mark for the acceleration."
+],
+[
+"A uniform beam of length 5 m and mass 30 kg rests on supports at the ends. A 40 kg mass is placed 1 m from the left end. Find both reactions. Take g = 9.8 m s⁻².",
+"Total load 98 + 392 = 490 N. Torques about the left end: R₂ × 5 = 98 × 2.5 + 392 × 1 = 637, so R₂ = 127.4 N and R₁ = 362.6 N.",
+"2 marks for the torque equation; 2 marks for both reactions; 1 mark for the sum check."
+],
+[
+"A solid sphere and a ring of equal mass and radius roll down the same incline from rest. Compare their times to reach the bottom.",
+"a = g sin θ/(1 + k): the sphere has k = 2/5 and the ring k = 1, so a_sphere/a_ring = (1 + 1)/(1 + 0.4) = 10/7 ≈ 1.43. The sphere accelerates more and takes less time — both start from rest over the same distance, so t ∝ 1/√a and t_sphere/t_ring = √(7/10) ≈ 0.84.",
+"2 marks for the accelerations; 2 marks for the time ratio; 1 mark for which is faster."
+],
+[
+"A 5 kg mass hangs from a string over a pulley of I = 0.25 kg m² and radius 0.2 m. Find the acceleration and tension. Take g = 9.8 m s⁻².",
+"For the mass, 49 − T = 5a; for the pulley, T = 0.25a/0.04 = 6.25a. So 49 = 11.25a and a = 4.36 m s⁻², T = 27.2 N.",
+"2 marks for the equations; 2 marks for a; 1 mark for T."
+],
+[
+"Explain why a body rotating at constant angular speed requires no net torque.",
+"Constant ω means α = 0, and τ = Iα = 0, just as a body moving at constant velocity needs no net force.",
+"2 marks for the equation; 2 marks for the analogy."
+],
+[
+"(a) State the law of conservation of angular momentum. (b) Explain why a diver spins faster in a tuck. (c) Is energy conserved during the tuck?",
+"(a) When the net external torque is zero, the total angular momentum L = Iω stays constant. (b) Tucking reduces I, so ω rises to keep L fixed. (c) Kinetic energy is not conserved — K = L²/2I rises as I falls, with the extra energy coming from the work done by the diver's muscles.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) State the parallel-axis theorem. (b) Find I of a 3 kg rod of length 2 m about an axis 0.75 m from its centre, parallel to one through the centre. (c) Explain why this value must exceed I_cm.",
+"(a) I = I_cm + Md². (b) I_cm = ML²/12 = 1.0 kg m², so I = 1.0 + 3(0.75)² = 2.69 kg m². (c) I_cm is the minimum over all parallel axes because shifting the axis adds Md², which is always positive.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Define rolling without slipping. (b) Derive v = ωR from the contact point being instantaneously at rest. (c) State the condition on friction for rolling without slipping.",
+"(a) Rolling without slipping means the contact point has no relative motion with the surface. (b) The contact point's speed is v − ωR, which must be zero. (c) Static friction must suffice: f ≤ μN; if the required friction exceeds this, the body slips and energy is lost.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A uniform rod of length 2 m and mass 4 kg is pivoted at one end and released from rest at the horizontal position. Take g = 9.8 m s⁻². (a) Find its moment of inertia about the pivot. (b) Find the initial torque and angular acceleration. (c) Find the speed of the free end when the rod reaches the vertical position. (d) Explain why the angular acceleration is greatest at the start.",
+"(a) I = ML²/3 = 4 × 4/3 = 5.33 kg m². (b) The weight acts at the centre, 1 m from the pivot, so τ = 39.2 N m and α = 7.35 rad s⁻². (c) The centre falls 1 m: ½Iω² = 39.2, so ω = √(78.4/5.33) = 3.83 rad s⁻¹ and the end speed is 7.67 m s⁻¹. (d) The torque is mg times the horizontal distance from the pivot to the line of weight; this distance is greatest when the rod is horizontal, so both torque and angular acceleration are greatest there.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A solid cylinder of mass 8 kg and radius 0.4 m rolls without slipping up a 25° incline at 6 m s⁻¹. Take g = 9.8 m s⁻². (a) Find its total kinetic energy. (b) Find the height it reaches. (c) Find the friction force needed. (d) Say whether a hoop of the same mass and radius at the same speed would climb higher, lower or the same.",
+"(a) k = ½, so K = ½(8)(36)(1.5) = 216 J. (b) h = 216/(8 × 9.8) = 2.76 m. (c) Rolling up, Mg sin θ + f = Ma and fR = Iα = Ia/R, so f = kMa = ½ × 8 × a with a = g sin θ/1.5 = 2.76 m s⁻², giving f = 11.0 N. (d) A hoop has larger k, so K = ½Mv²(1 + k) is larger at the same speed; it has more total energy and climbs higher.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

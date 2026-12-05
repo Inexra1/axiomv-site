@@ -1,9 +1,129 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071426"><title>My Study Progress | AxiomV</title>
-<style>:root{--navy:#071426;--blue:#176fc1;--line:#dce6f1;--muted:#5d6e82}*{box-sizing:border-box}body{margin:0;background:#f5f8fc;color:#152943;font:16px/1.6 system-ui,sans-serif}.wrap{width:min(900px,calc(100% - 32px));margin:auto}header,.panel{background:white;border:1px solid var(--line)}header{padding:17px}.brand{font-size:22px;font-weight:850;text-decoration:none;color:var(--navy)}.brand span{color:var(--blue)}main{padding:32px 0}.panel{padding:22px;border-radius:14px;margin:14px 0}h1{font-size:clamp(30px,5vw,42px);margin:0 0 8px}p{color:var(--muted)}.bar{height:12px;background:#e8eef6;border-radius:99px;overflow:hidden}.fill{height:100%;width:0;background:#176fc1;transition:width .2s}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.btn{min-height:32px;min-width:32px;padding:10px 14px;border:0;border-radius:9px;background:var(--navy);color:#fff;font:inherit;font-weight:700;cursor:pointer}a{color:var(--blue)}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:10px;z-index:4}</style></head><body><a class="skip" href="#main">Skip to main content</a><header><div class="wrap"><a class="brand" href="index.html">Axiom<span>V</span></a> · <a href="learn.html">All chapters</a></div></header><main class="wrap" id="main"><h1>My study progress</h1><p>Your progress is stored locally in this browser. No account is required, and this device-only record is not synced.</p><section class="panel"><div class="row"><b>Topics completed</b><strong id="count">0</strong></div><div class="bar"><div class="fill" id="fill"></div></div><p id="detail"></p><p id="warning" role="status" aria-live="polite"></p></section><section class="panel"><div class="row"><div><b>Manage local progress</b><p>Clearing this data cannot be undone.</p></div><button class="btn" id="reset" type="button">Reset progress</button></div><p id="status" aria-live="polite"></p></section><p><a href="learn.html">Browse subjects and chapters →</a></p></main><script src="data/chapters.js"></script><script>
-const key='axiomv-progress-v1';
-function validKeys(){const out=new Set();(window.AXIOMV_CHAPTERS||[]).forEach(c=>c.lessons.forEach((_,i)=>out.add(c.id+'-'+i)));return out;}
-function read(){try{const v=JSON.parse(localStorage.getItem(key)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){document.getElementById('warning').textContent='Browser storage could not be read. Progress may be unavailable on this device.';return {};}}
-function render(){const raw=read(),valid=validKeys(),state={};let done=0;for(const k of valid){if(raw[k]===true){state[k]=true;done++;}}const total=valid.size,pct=total?Math.min(100,Math.max(0,done/total*100)):0;document.getElementById('count').textContent=done+' / '+total;document.getElementById('fill').style.width=pct+'%';document.getElementById('detail').textContent='Across '+(window.AXIOMV_CHAPTERS||[]).length+' chapter topic maps. Only recognised topic keys are counted.';try{if(Object.keys(raw).length!==Object.keys(state).length)localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
-document.getElementById('reset').addEventListener('click',()=>{if(confirm('Reset all AxiomV progress saved in this browser?')){try{localStorage.removeItem(key);render();document.getElementById('status').textContent='Local progress reset.';}catch(e){document.getElementById('status').textContent='Could not clear browser storage.';}}});render();
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>My progress | AxiomV</title>
+<meta name="description" content="Your AxiomV Class 11 topic progress, stored only in this browser.">
+<link rel="stylesheet" href="assets/site.css">
+<script src="data/chapters.js"></script>
+<style>
+.row{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap}
+.stat{font-size:clamp(30px,5vw,44px);font-weight:800;color:var(--navy);line-height:1.1}
+.subject-block{padding:14px 0;border-bottom:1px solid #eef2f8}
+.subject-block:last-child{border-bottom:0}
+.subject-block h3{margin:0 0 4px;font-size:17px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to progress</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Axiom<span>V</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="learn.html">All chapters</a>
+      <a href="papers.html">Practice papers</a>
+      <a href="progress.html" aria-current="page">My progress</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main" style="padding:30px 0 60px">
+  <h1>My study progress</h1>
+  <p class="muted" style="max-width:70ch">Ticks are saved in this browser on this device only. There is no account, no sync and no server — which also means clearing your browser data clears your progress.</p>
+
+  <section class="panel">
+    <div class="row"><div><div class="small muted">Topics completed in published lessons</div><div class="stat" id="count">0 / 0</div></div>
+      <div style="min-width:200px;flex:0 1 260px"><div class="bar"><div class="fill" id="fill"></div></div><p class="small muted" id="detail" style="margin-top:8px"></p></div></div>
+    <p class="small" id="scope"></p>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-bottom:6px">By subject</h2>
+    <div id="bysubject"></div>
+  </section>
+
+  <section class="panel">
+    <h2 style="margin-bottom:6px">Chapters in progress</h2>
+    <div id="inprogress"><p class="muted small">No topics ticked yet. Open a lesson and use its topic checklist.</p></div>
+    <div class="btn-row"><a class="btn secondary" href="learn.html">Browse chapters</a></div>
+  </section>
+
+  <section class="panel">
+    <div class="row"><div><h2 style="margin-bottom:4px">Reset local progress</h2><p class="small muted" style="margin:0">Removes every tick stored by AxiomV in this browser. This cannot be undone.</p></div>
+      <button class="btn secondary" type="button" id="reset">Reset progress</button></div>
+    <p id="status" class="small" aria-live="polite"></p>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><strong>AxiomV</strong> · Progress is browser-local, device-specific and never uploaded.</p>
+</div></footer>
+
+<script src="assets/ax.js"></script>
+<script>
+(function () {
+  "use strict";
+  var chapters = Ax.chapters();
+
+  function render() {
+    var t = Ax.totals();
+    document.getElementById("count").textContent = t.done + " / " + t.total;
+    document.getElementById("fill").style.width = (t.total ? (t.done / t.total) * 100 : 0) + "%";
+    document.getElementById("detail").textContent = t.total
+      ? Math.round((t.done / t.total) * 100) + "% of available topics"
+      : "No published lessons yet.";
+    document.getElementById("scope").innerHTML =
+      "Only <strong>" + t.published + "</strong> of " + t.chapters +
+      " chapters currently have a published lesson, so the denominator counts the " +
+      t.total + " topics those lessons actually contain. Chapters with a roadmap only are not counted — " +
+      "that would inflate your percentage with material that has not been written.";
+
+    var bysub = {};
+    t.published && chapters.forEach(function (c) {
+      var p = t.per[c.id];
+      if (!p) return;
+      var s = bysub[c.subject] || (bysub[c.subject] = { done: 0, total: 0, chapters: [] });
+      s.done += p.done; s.total += p.total; s.chapters.push({ id: c.id, title: c.title, num: c.num, p: p });
+    });
+
+    document.getElementById("bysubject").innerHTML = ["physics", "chemistry", "mathematics"].map(function (sub) {
+      var s = bysub[sub];
+      var all = chapters.filter(function (c) { return c.subject === sub; }).length;
+      if (!s) return '<div class="subject-block"><h3>' + Ax.subjectName(sub) + '</h3><p class="small muted">No lesson published yet in this subject (' + all + " chapters mapped).</p></div>";
+      return '<div class="subject-block"><h3>' + Ax.subjectName(sub) + "</h3>" +
+        '<div class="row"><span class="small muted">' + s.done + " of " + s.total + " topics in " + s.chapters.length + " published chapter" + (s.chapters.length === 1 ? "" : "s") + "</span>" +
+        '<span class="bar" style="flex:1 1 140px;max-width:260px"><span class="fill" style="width:' + (s.total ? (s.done / s.total) * 100 : 0) + '%"></span></span></div></div>';
+    }).join("");
+
+    var active = [];
+    Object.keys(t.per).forEach(function (id) {
+      var p = t.per[id];
+      var c = Ax.chapter(id);
+      if (p && p.done > 0 && c) active.push({ c: c, p: p });
+    });
+    document.getElementById("inprogress").innerHTML = active.length
+      ? active.map(function (a) {
+        return '<div class="row" style="padding:9px 0;border-bottom:1px solid #eef2f8"><a href="' + (a.c.path || "chapter.html?id=" + a.c.id) + '">' + a.c.num + ". " + Ax.escape(a.c.title) + "</a>" +
+          '<span class="small muted">' + a.p.done + " / " + a.p.total + " topics</span></div>";
+      }).join("")
+      : '<p class="muted small">No topics ticked yet. Open a lesson and use its topic checklist.</p>';
+  }
+
+  document.getElementById("reset").addEventListener("click", function () {
+    if (!confirm("Reset all AxiomV progress saved in this browser? This cannot be undone.")) return;
+    var ok = false;
+    try { localStorage.removeItem("axiomv-progress-v1"); ok = true; } catch (e) { ok = false; }
+    var s = document.getElementById("status");
+    s.textContent = ok ? "Local progress cleared." : "This browser blocked storage access, so nothing could be cleared.";
+    s.style.color = ok ? "#116b4c" : "#a3212b";
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

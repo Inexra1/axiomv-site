@@ -1,0 +1,152 @@
+[
+[
+"Write heat equation Q = mc Delta T terms.",
+"Q heat, m mass, c specific heat, Delta T temperature rise.",
+"1 mark."
+],
+[
+"Write latent heat Q = mL.",
+"Q heat, m mass, L latent heat per unit mass.",
+"1 mark."
+],
+[
+"Write Mayer's relation.",
+"Cp - Cv = R for one mole of ideal gas.",
+"1 mark."
+],
+[
+"Write thermal resistance R.",
+"R = d/(kA), H = Delta theta/R.",
+"1 mark."
+],
+[
+"Write blackbody emissivity range.",
+"0 < e < 1; e = 1 ideal blackbody.",
+"1 mark."
+],
+[
+"What does lambda_max T = b mean?",
+"Peak wavelength shifts shorter as T rises (Wien).",
+"1 mark."
+],
+[
+"Write radiation power of real body.",
+"P = e sigma A T^4.",
+"1 mark."
+],
+[
+"Write volume expansion approx.",
+"Delta V/V0 = gamma Delta T, gamma ≈ 3 alpha.",
+"1 mark."
+],
+[
+"What is thermal equilibrium?",
+"Same temperature, no net heat flow between bodies.",
+"1 mark."
+],
+[
+"Write units of latent heat.",
+"Latent heat is measured in joules per kilogram, J kg⁻¹.",
+"1 mark."
+],
+[
+"0.4 kg water heated 30 °C to 70 °C — heat?",
+"Q = 0.4 × 4186 × 40 = 66976 J ≈ 67 kJ.",
+"1 mark substitutions; 1 mark value."
+],
+[
+"0.2 kg ice at 0 °C melted to water at 0 °C. L_f = 3.36 × 10⁵ — heat?",
+"Q = 0.2 × 3.36 × 10⁵ = 6.72 × 10⁴ J.",
+"1 mark formula; 1 mark value."
+],
+[
+"Copper rod alpha = 1.7 × 10⁻⁵, 3 m, cooled 40 °C to 10 °C — change?",
+"Delta T = −30; Delta L = 1.7 × 10⁻⁵ × 3 × (−30) = −1.53 × 10⁻³ m (contracts 1.53 mm).",
+"1 mark Delta T; 2 marks value."
+],
+[
+"Slab k = 0.6, A = 2 m², d = 0.1 m, Delta theta = 30 K — H?",
+"H = 0.6 × 2 × 30/0.1 = 360 W.",
+"1 mark formula; 1 mark value."
+],
+[
+"Body cools 100 °C to 80 °C in 5 min, surroundings 30 °C — k estimate.",
+"Avg excess 60 °C; k = 20/(5 × 60) ≈ 0.067 min⁻¹.",
+"2 marks avg; 2 marks k."
+],
+[
+"Derive Q = mL for latent heat.",
+"Heat during change of state goes into breaking bonds, not temperature: Q = mL.",
+"1 mark meaning; 2 marks equation."
+],
+[
+"Derive linear expansion effect on area: Delta A approx 2 alpha A0 Delta T.",
+"Two linear dimensions each expand alpha Delta T; area factor (1 + alpha Delta T)^2 ≈ 1 + 2 alpha Delta T.",
+"1 mark reasoning; 2 marks result."
+],
+[
+"Derive conduction H inversely proportional to thickness d.",
+"Thicker slab -> longer path, more resistance -> H proportional to 1/d.",
+"1 mark resistance idea; 2 marks result."
+],
+[
+"Derive Stefan consequence at T and 2T.",
+"P(2T) = sigma (2T)^4 = 16 sigma T^4 = 16 P(T).",
+"1 mark substitution; 2 marks result."
+],
+[
+"A 100 W heater melts 0.25 kg ice at 0 °C. L_f = 3.36 × 10⁵ — time?",
+"Q = 0.25 × 3.36 × 10⁵ = 8.4 × 10⁴ J; t = 8.4 × 10⁴/100 = 840 s = 14 min.",
+"2 marks Q; 2 marks t."
+],
+[
+"Derive why gases have two specific heats Cp and Cv.",
+"At constant pressure some heat does expansion work p Delta V, so more heat is needed for same Delta T than at constant volume.",
+"1 mark expansion work; 2 marks two values."
+],
+[
+"A 0.6 kg aluminium pan (c = 900) at 20 °C on stove; 0.3 kg water (c = 4186) at 20 °C added; both heated to 80 °C. Total heat?",
+"Q = (0.6 × 900 + 0.3 × 4186) × 60 = (540 + 1255.8) × 60 = 107748 J ≈ 108 kJ.",
+"2 marks heat capacities; 2 marks Q."
+],
+[
+"A blackbody surface 0.5 m² at 1200 K — power? Take sigma = 5.67 × 10⁻⁸.",
+"P = sigma A T^4 = 5.67 × 10⁻⁸ × 0.5 × (1200)⁴ ≈ 5.67 × 10⁻⁸ × 0.5 × 2.0736 × 10¹² ≈ 5.89 × 10⁴ W.",
+"3 marks substitutions; 2 marks P."
+],
+[
+"Water equivalent of calorimeter 0.03 kg; 0.35 kg water at 28 °C; 0.2 kg metal (c = 500) at 90 °C added. Final T?",
+"Effective cold mass = 0.38 kg. 0.2 × 500 × (90 − T) = 0.38 × 4186 × (T − 28) → 100(90 − T) = 1590.68(T − 28) → 9000 − 100T = 1590.68T − 44539 → T = 53539/1690.68 ≈ 31.7 °C.",
+"3 marks effective mass/equation; 2 marks T."
+],
+[
+"A 0.5 kg aluminium block (c = 900) heated 25 °C to 75 °C — heat?",
+"Q = 0.5 × 900 × 50 = 22500 J = 22.5 kJ.",
+"1 mark substitutions; 2 marks Q."
+],
+[
+"A 2 m² roof (k = 0.5, d = 0.2 m concrete) inside 18 °C outside −2 °C — loss rate?",
+"H = 0.5 × 2 × 20/0.2 = 100 W.",
+"1 mark formula; 2 marks value."
+],
+[
+"500 g water evaporated at 100 °C. L_v = 2.26 × 10⁶ — heat?",
+"Q = 0.5 × 2.26 × 10⁶ = 1.13 × 10⁶ J.",
+"1 mark formula; 2 marks value."
+],
+[
+"A star at 7000 K — lambda_max? Take b = 2.9 × 10⁻³.",
+"lambda_max = 2.9 × 10⁻³/7000 ≈ 4.14 × 10⁻⁷ m = 414 nm (violet).",
+"1 mark formula; 2 marks value."
+],
+[
+"Read situation and answer all parts. A copper calorimeter (mass 0.15 kg, c = 385) contains 0.3 kg water at 18 °C. A 0.25 kg iron sphere (c = 470) at 150 °C is dropped in. Assume no heat loss. (a) Final temperature. (b) Heat gained by water + calorimeter. (c) Heat lost by sphere — verify equality. (d) Role of calorimeter's water equivalent.",
+"(a) Heat capacities: calorimeter 0.15 × 385 = 57.75 J/K; water 0.3 × 4186 = 1255.8 J/K; total cold = 1313.55 J/K. Hot: 0.25 × 470 = 117.5 J/K. 117.5(150 − T) = 1313.55(T − 18) → 17625 − 117.5T = 1313.55T − 23643.9 → T = 41268.9/1431.05 ≈ 28.8 °C. (b) Q_cold = 1313.55 × (28.8 − 18) ≈ 14190 J. (c) Q_hot = 117.5 × (150 − 28.8) ≈ 14240 J (rounding difference). (d) Water equivalent accounts for calorimeter absorbing heat; include its heat capacity as extra water mass.",
+"3 marks (a); 3 marks (b); 3 marks (c); 3 marks (d)."
+],
+[
+"Read situation and answer all parts. A room 4 m × 5 m × 3 m is kept at 20 °C; outside −5 °C. Walls total area 60 m², k = 0.7, d = 0.25 m. (a) Heat loss rate through walls. (b) Energy lost in a day. (c) If insulation (k = 0.04, d = 0.05 m) added in series, compare resistance. (d) What assumption underlies steady H formula?",
+"(a) H = 0.7 × 60 × 25/0.25 = 4200 W. (b) E = 4200 × 86400 = 3.63 × 10⁸ J ≈ 363 MJ. (c) Insulation R = 0.05/(0.04 × 60) = 0.0208 K/W vs wall R = 0.25/(0.7 × 60) = 0.0060 K/W — insulation adds ~3.5× resistance, cutting loss. (d) Steady state: temperatures at every point constant in time.",
+"3 marks (a); 3 marks (b); 3 marks (c); 3 marks (d)."
+]
+]

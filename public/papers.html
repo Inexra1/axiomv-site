@@ -1,24 +1,245 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071426"><meta name="description" content="Create a printable study-paper blueprint for a Class 11 chapter. This is a planner, not a reviewed question bank."><title>Practice Paper Planner | AxiomV</title>
-<style>
-:root{--navy:#071426;--blue:#176fc1;--line:#dce6f1;--muted:#5d6e82}*{box-sizing:border-box}body{margin:0;background:#f5f8fc;color:#152943;font:16px/1.6 system-ui,sans-serif}.wrap{width:min(900px,calc(100% - 32px));margin:auto}header{background:#fff;border-bottom:1px solid var(--line);padding:16px}.brand{font-size:22px;font-weight:850;text-decoration:none;color:var(--navy)}.brand span{color:var(--blue)}main{padding:30px 0}.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin:14px 0}h1{font-size:clamp(29px,5vw,42px);margin:0 0 8px}p,.muted{color:var(--muted)}label{display:block;font-weight:700;margin:12px 0 5px}select{width:100%;padding:12px;border:1px solid #cbd8e8;border-radius:9px;font:inherit;background:white}.btn{min-height:36px;margin-top:16px;padding:11px 16px;border:0;border-radius:9px;background:var(--navy);color:white;font:inherit;font-weight:700;cursor:pointer}.paper{margin-top:20px;padding:20px;border:1px solid var(--line);border-radius:10px}.paper h2{margin-top:0}.part{padding:12px 0;border-bottom:1px solid var(--line)}.part:last-child{border:0}.part b{display:block}.notice{background:#edf5ff;padding:12px;border-radius:9px}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:white;padding:10px;z-index:4}@media print{body{background:#fff;color:#000}header,.controls,.no-print,.notice{display:none!important}.wrap{width:100%;max-width:none}.panel,.paper{border:0;padding:0;margin:0}.paper{display:block!important}a{color:#000;text-decoration:none}main{padding:0}.part{break-inside:avoid}}
-</style></head><body><a class="skip" href="#main">Skip to main content</a><header><div class="wrap"><a class="brand" href="index.html">Axiom<span>V</span></a> · <a href="learn.html">All chapters</a></div></header><main class="wrap" id="main"><h1>Practice paper planner</h1><p>This tool creates a structured, printable <b>blueprint</b> for planning your own practice paper. It does not yet contain a reviewed question bank, official exam paper or answer key. Do not use a blueprint as a completed assessment.</p><section class="panel controls"><label for="chapter">Choose chapter</label><select id="chapter"></select><label for="type">Planning emphasis</label><select id="type"><option value="Foundation">Foundation — definitions and core ideas</option><option value="Applications">Applications — concepts in context</option><option value="Numerical practice">Numerical practice — calculations and units</option><option value="Advanced reasoning">Advanced reasoning — multi-step thinking</option><option value="Mastery revision">Mastery revision — balanced review</option></select><button class="btn" id="build" type="button">Create blueprint</button> <button class="btn" id="print" type="button">Print / save as PDF</button></section><section class="panel"><b>Suggested practice structure · 100 marks</b><div class="notice">A: 10 × 1 = 10 · B: 5 × 2 = 10 · C: 6 × 3 = 18 · D: 4 × 5 = 20 · E: 3 × 6 = 18 · F: 2 × 12 = 24. Total = 100 marks.</div><p>This is an AxiomV practice structure, not an official CBSE pattern. Follow your current school's assessment format when preparing for an examination.</p></section><section id="output" aria-live="polite"></section><p class="no-print"><a href="learn.html">← Return to chapter directory</a></p></main><script src="data/chapters.js"></script><script>
-const select=document.getElementById('chapter'),out=document.getElementById('output');
-(window.AXIOMV_CHAPTERS||[]).forEach(c=>{const o=document.createElement('option');o.value=c.id;o.textContent=c.subject.toUpperCase()+' · '+c.num+' · '+c.title;select.append(o);});
-const styles={
- 'Foundation':['Recall and explain key definitions','State laws, principles and assumptions','Use a direct one-step method','Explain a standard worked example','Connect two foundational ideas','Summarise a complete concept with justified steps'],
- 'Applications':['Interpret a real-world situation','Choose a suitable principle and justify it','Translate given information into a model','Solve a contextual problem','Compare two possible methods','Explain assumptions and limitations'],
- 'Numerical practice':['Substitute values with correct units','Convert units and track significant figures','Rearrange a relation before substitution','Solve a multi-step numerical problem','Estimate the result and check dimensions','Show a complete calculation with units'],
- 'Advanced reasoning':['Analyse a changed condition','Combine two or more chapter ideas','Identify an invalid assumption','Construct and justify a multi-step argument','Compare limiting cases','Evaluate a solution and its validity'],
- 'Mastery revision':['Recall a core definition','Interpret a representation or diagram','Apply a standard relation','Solve a moderate application','Explain a derivation or proof','Integrate several topics in one response']
-};
-const sections=[['Section A · Objective','10 questions × 1 mark',10],['Section B · Very short answer','5 questions × 2 marks',5],['Section C · Short answer','6 questions × 3 marks',6],['Section D · Structured response','4 questions × 5 marks',4],['Section E · Extended response','3 questions × 6 marks',3],['Section F · Challenge response','2 questions × 12 marks',2]];
-function add(parent,tag,cls,txt){const el=document.createElement(tag);if(cls)el.className=cls;if(txt!==undefined)el.textContent=txt;parent.append(el);return el;}
-document.getElementById('build').addEventListener('click',()=>{
- const c=(window.AXIOMV_CHAPTERS||[]).find(x=>x.id===select.value),type=document.getElementById('type').value;
- out.replaceChildren();const paper=add(out,'article','paper');add(paper,'h2','', 'AxiomV · '+type+' Practice Blueprint');add(paper,'p','', 'Class 11 · '+c.subject+' · Chapter '+c.num+' · '+c.title+' · Maximum marks: 100');
- const topics=c.lessons;sections.forEach((section,i)=>{const d=add(paper,'section','part');add(d,'b','',section[0]+' — '+section[1]);const chosen=[topics[(i*2)%topics.length],topics[(i*2+1)%topics.length]].filter((v,j,a)=>a.indexOf(v)===j);add(d,'p','', 'Topic coverage: '+chosen.join('; '));add(d,'p','', 'Planning focus: '+styles[type][i]+'.');});
- add(paper,'p','muted','Blueprint only. Write original questions, assign marks, prepare a worked answer key and have the material reviewed before using it with students.');
-});
-document.getElementById('print').addEventListener('click',()=>{if(!out.querySelector('.paper'))document.getElementById('build').click();window.print();});
-</script></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>Practice papers | AxiomV</title>
+<meta name="description" content="Free AxiomV 100-mark chapter practice papers for Class 11 Physics, Chemistry and Mathematics, with worked solutions and marking schemes.">
+<link rel="stylesheet" href="assets/site.css">
+<script src="data/chapters.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to paper</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Axiom<span>V</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="learn.html">All chapters</a>
+      <a href="papers.html" aria-current="page">Practice papers</a>
+      <a href="progress.html">My progress</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap"><nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav></div>
+
+<section class="hero no-print"><div class="wrap">
+  <div class="eyebrow">The V-Series · Chapter practice</div>
+  <h1 id="ptitle">Practice papers</h1>
+  <p id="pintro">Five complete 100-mark practice papers per chapter, each with a full answer key, worked solutions and a marking scheme. Free, no registration, printable.</p>
+  <div class="btn-row">
+    <label class="sr-only" for="chapter-select">Choose a chapter</label>
+    <select id="chapter-select" style="min-height:44px;padding:10px 12px;border:1px solid #c9d8e8;border-radius:10px;font:inherit;background:#fff;max-width:100%"></select>
+    <button class="btn small" type="button" id="print-btn">Print / save as PDF</button>
+  </div>
+</div></section>
+
+<main id="main" class="wrap" style="padding-bottom:60px">
+  <div class="no-print" id="paper-tabs-wrap">
+    <div class="tabsbar" id="paper-tabs" role="tablist" aria-label="Choose paper"></div>
+    <div class="tabsbar" id="view-tabs" role="tablist" aria-label="Choose view">
+      <button type="button" data-view="paper" role="tab" aria-selected="true">Question paper</button>
+      <button type="button" data-view="key" role="tab" aria-selected="false">Answer key &amp; marking scheme</button>
+    </div>
+  </div>
+  <div id="paper-root"></div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p><strong>AxiomV</strong> · Independent Class 11 learning initiative · Free, no account required.</p>
+  <p>These are original AxiomV practice papers. The 100-mark section pattern is an AxiomV chapter-practice design and is not the CBSE board examination pattern (CBSE Class XI theory is 70 marks in Physics and Chemistry and 80 marks in Mathematics). AxiomV is not affiliated with CBSE, NCERT or CISCE. Verify current syllabus requirements in the <a href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener noreferrer">official CBSE curriculum</a>.</p>
+</div></footer>
+
+<script src="assets/ax.js"></script>
+<script>
+(function () {
+  "use strict";
+  var Esc = Ax.escape;
+  var root = document.getElementById("paper-root");
+  var chapterId = Ax.qs("chapter");
+  var paperNo = parseInt(Ax.qs("paper") || "1", 10);
+  var view = Ax.qs("view") === "key" ? "key" : "paper";
+  var data = null, meta = null;
+
+  var E = {
+    a: function (chips) { return '<div class="meta" style="margin-top:14px">' + chips.join("") + "</div>"; },
+    note: function (html) { return '<div class="callout"><p>' + html + "</p></div>"; }
+  };
+
+  function setUrl(push) {
+    var u = "papers.html?chapter=" + encodeURIComponent(chapterId) + "&paper=" + paperNo + "&view=" + view;
+    if (push) history.replaceState(null, "", u);
+  }
+
+  function sum(p) {
+    var total = 0, count = 0;
+    p.sections.forEach(function (s) {
+      s.questions.forEach(function (q) { total += q.marks; count++; });
+    });
+    return { total: total, count: count };
+  }
+
+  function renderTabs() {
+    var sel = document.getElementById("chapter-select");
+    ["physics", "chemistry", "mathematics"].forEach(function (sub) {
+      var g = document.createElement("optgroup");
+      g.label = Ax.subjectName(sub);
+      Ax.chapters().filter(function (c) { return c.subject === sub; }).forEach(function (c) {
+        var o = document.createElement("option");
+        o.value = c.id;
+        o.textContent = c.num + ". " + c.title + (c.status === "notes" ? "" : "");
+        if (c.id === chapterId) o.selected = true;
+        g.appendChild(o);
+      });
+      sel.appendChild(g);
+    });
+    sel.addEventListener("change", function () {
+      chapterId = sel.value; paperNo = 1; view = "paper"; load(); setUrl(true);
+    });
+
+    document.getElementById("view-tabs").querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-selected", b.dataset.view === view);
+      b.addEventListener("click", function () {
+        view = b.dataset.view; load(); setUrl(true);
+      });
+    });
+  }
+
+  function render() {
+    var p = data.papers[paperNo - 1];
+    var t = sum(p);
+    var okTotal = t.total === 100;
+
+    document.getElementById("ptitle").textContent = meta.title + " — Practice paper " + paperNo;
+    document.getElementById("pintro").textContent =
+      "Paper " + paperNo + " of " + data.papers.length + " · " + p.level + " · " + t.count + " questions · 100 marks · " +
+      Ax.subjectName(meta.subject);
+
+    var head =
+      '<section class="panel paper-head">' +
+        '<div>' +
+          '<div class="pill">AxiomV V-Series · ' + Ax.subjectName(meta.subject) + ' · Chapter ' + meta.num + '</div>' +
+          "<h2 style='margin:10px 0 4px'>" + Esc(meta.title) + "</h2>" +
+          '<p class="small muted">Practice paper ' + paperNo + " · " + Esc(p.level) + " · " + (view === "key" ? "Answer key and marking scheme" : "Question paper") + "</p>" +
+        "</div>" +
+        '<div class="small muted" style="text-align:right">' + (view === "key" ? "Answer key" : "Questions only") + "</div>" +
+      "</section>" +
+      '<section class="panel">' +
+        '<div class="paper-meta">' +
+          "<div><b>Time</b>" + (p.time || "2 hours") + "</div>" +
+          "<div><b>Maximum marks</b>" + t.total + "</div>" +
+          "<div><b>Questions</b>" + t.count + "</div>" +
+          "<div><b>Level</b>" + Esc(p.level) + "</div>" +
+        "</div>" +
+        (view === "paper" ? E.note("<b>General instructions.</b> " + (p.instructions || "All questions are compulsory. Marks for each part are shown in the margin. Show all working; marks are awarded for method as well as the final answer. Take g = 9.8 m s⁻² unless a question states otherwise.")) : "") +
+        (okTotal ? "" : '<div class="callout warn"><p><b>Internal check failed.</b> This paper totals ' + t.total + " marks instead of 100. Report it before using the paper for timed practice.</p></div>") +
+      "</section>";
+
+    var sections = p.sections.map(function (s) {
+      var secTotal = s.questions.reduce(function (n, q) { return n + q.marks; }, 0);
+      var n = 0;
+      return '<section class="panel">' +
+        '<div class="section-head"><h3>' + Esc(s.name) + '</h3><span class="mk">' + s.questions.length + " question" + (s.questions.length === 1 ? "" : "s") + " · " + secTotal + " marks</span></div>" +
+        (s.note ? '<p class="small muted">' + s.note + "</p>" : "") +
+        s.questions.map(function (q) {
+          n++;
+          var body = "<div class='qt'><span class='qm'>" + q.marks + (q.marks === 1 ? " mark" : " marks") + "</span>" + q.q;
+          if (view === "key") {
+            body += "<div class='sol'><b>Solution.</b> " + q.sol + "</div>" +
+              (q.marking ? "<div class='marking'><b>Marking scheme:</b> " + q.marking + "</div>" : "");
+          }
+          body += "</div>";
+          return "<div class='q'><div class='qn'>" + n + ".</div>" + body + "</div>";
+        }).join("") +
+        "</section>";
+    }).join("");
+
+    var keyTotal = p.sections.reduce(function (n, s) { return n + s.questions.reduce(function (m, q) { return m + q.marks; }, 0); }, 0);
+    var footerCheck =
+      '<section class="panel small muted">' +
+        "<p><b>Marks verification.</b> " +
+        p.sections.map(function (s) {
+          var st = s.questions.reduce(function (n, q) { return n + q.marks; }, 0);
+          return Esc(s.name) + ": " + s.questions.length + " × [" + s.questions.map(function (q) { return q.marks; }).join(" + ") + "] = " + st;
+        }).join(" · ") + ". Total = " + keyTotal + " marks.</p>" +
+        "<p><b>Originality.</b> Every question in this paper was written for AxiomV. It is not a board question paper and does not claim to be one. The 100-mark section pattern is an AxiomV practice design, not the CBSE examination pattern.</p>" +
+      "</section>";
+
+    root.innerHTML = head + sections + (view === "key" ? footerCheck : "") +
+      '<div class="btn-row no-print" style="justify-content:center;margin-top:22px">' +
+        '<button class="btn secondary" type="button" id="toggle-view">' + (view === "key" ? "Back to questions" : "Open answer key") + "</button>" +
+        '<button class="btn secondary" type="button" id="next-paper">Next paper →</button>' +
+      "</div>";
+
+    document.getElementById("toggle-view").addEventListener("click", function () {
+      view = view === "key" ? "paper" : "key"; load(); setUrl(true); window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    document.getElementById("next-paper").addEventListener("click", function () {
+      paperNo = paperNo === data.papers.length ? 1 : paperNo + 1; view = "paper"; load(); setUrl(true); window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  function renderEmpty(msg, hint) {
+    root.innerHTML = '<section class="panel"><h2>No paper available</h2><p>' + Esc(msg) + "</p><p>" + Esc(hint) +
+      '</p><p><a class="btn" href="learn.html">Back to the chapter directory</a></p></section>';
+  }
+
+  function load() {
+    if (!meta) { renderEmpty("Unknown chapter.", "Choose a chapter from the list."); return; }
+    if (paperNo < 1) paperNo = 1;
+    document.getElementById("crumbs").innerHTML =
+      '<a href="index.html">Home</a> › <a href="papers.html">Papers</a> › ' +
+      '<a href="learn.html#' + meta.subject + '">' + Ax.subjectName(meta.subject) + '</a> › <span aria-current="page">' + Esc(meta.title) + "</span>";
+
+    root.innerHTML = '<section class="panel"><p class="muted">Loading paper…</p></section>';
+    document.getElementById("paper-tabs").innerHTML = "";
+
+    Ax.loadScript("data/papers/" + meta.id + ".js").then(function (ok) {
+      data = ok && window.AXIOMV_PAPERS && window.AXIOMV_PAPERS[meta.id];
+      if (!data || !data.papers || !data.papers.length) {
+        document.getElementById("ptitle").textContent = meta.title + " — papers not yet published";
+        document.getElementById("pintro").textContent = "This chapter's paper set is not written yet. AxiomV does not publish placeholder papers.";
+        renderEmpty("Five full 100-mark papers for this chapter have not been written yet.",
+          "Papers appear here only once every question, worked solution and marking scheme has been written and checked. Until then, use the chapter lesson or roadmap.");
+        return;
+      }
+      var key = document.getElementById("paper-tabs");
+      key.innerHTML = data.papers.map(function (p, i) {
+        /* The label is fully wrapped in spans. With bare text between two spans the
+           text became an anonymous flex item that stretched, leaving a gap in the
+           middle of the pill on a narrow screen. */
+        return '<button type="button" role="tab" data-paper="' + (i + 1) + '" aria-selected="' + ((i + 1) === paperNo) + '">' +
+          '<span class="tnum">Paper ' + (i + 1) + '</span> <span class="count">· ' + Esc(p.level) + "</span></button>";
+      }).join("");
+      key.querySelectorAll("button").forEach(function (b) {
+        b.addEventListener("click", function () { paperNo = +b.dataset.paper; view = "paper"; load(); setUrl(true); });
+      });
+      document.getElementById("view-tabs").querySelectorAll("button").forEach(function (b) {
+        b.setAttribute("aria-selected", b.dataset.view === view);
+      });
+      if (paperNo > data.papers.length) paperNo = 1;
+      render();
+    });
+  }
+
+  meta = Ax.chapter(chapterId);
+  renderTabs();
+  if (meta) {
+    document.getElementById("chapter-select").value = meta.id;
+    load();
+  } else {
+    var first = Ax.chapters().filter(function (c) { return c.status === "notes"; })[0] || Ax.chapters()[0];
+    chapterId = first.id;
+    meta = first;
+    document.getElementById("chapter-select").value = meta.id;
+    setUrl(true);
+    load();
+  }
+
+  document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+})();
+</script>
+</body>
+</html>

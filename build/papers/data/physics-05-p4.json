@@ -1,0 +1,152 @@
+[
+[
+"A body moves 5 m under a force of 25 N in the same direction. Find the work done.",
+"W = 25 × 5 = 125 J.",
+"1 mark."
+],
+[
+"Define potential energy.",
+"The energy a body has by virtue of its position or configuration, defined for conservative forces.",
+"1 mark."
+],
+[
+"Write the potential energy of a body of mass m at height h.",
+"U = mgh, with h measured from the chosen reference level.",
+"1 mark."
+],
+[
+"What is the unit of spring constant?",
+"The newton per metre, N m⁻¹: the force needed to stretch the spring by one metre. A stiffer spring has a larger value of k and stores more energy for the same extension.",
+"1 mark."
+],
+[
+"State one difference between elastic and inelastic collisions.",
+"Kinetic energy is conserved in an elastic collision and not in an inelastic one; momentum is conserved in both.",
+"1 mark."
+],
+[
+"A body of 2 kg has 100 J of kinetic energy. Find its speed.",
+"½(2)v² = 100 gives v = 10 m s⁻¹.",
+"1 mark."
+],
+[
+"What does the area under a force–displacement graph represent?",
+"The work done by the force over that displacement.",
+"1 mark."
+],
+[
+"Why is power a scalar?",
+"Because it is defined as the rate of change of work, and work is itself a scalar.",
+"1 mark."
+],
+[
+"A ball is dropped from a height h and rebounds to h/4. Find e.",
+"e = √((h/4)/h) = 0.5.",
+"1 mark."
+],
+[
+"Give one example of a device that converts electrical energy to mechanical energy.",
+"An electric motor, which uses the magnetic force on a current-carrying coil.",
+"1 mark."
+],
+[
+"Explain why the work done by the net force, not by each force separately, appears in the work–energy theorem.",
+"Each force does its own work, and the theorem is derived for the resultant force F_net = ΣF. Because work is linear in F, the work of the net force equals the sum of the works of the individual forces, so both statements are equivalent — but the theorem's statement is about the net work.",
+"1 mark for the derivation point; 1 mark for the linearity."
+],
+[
+"A 3 kg block is lifted 2 m at constant speed. Find the work done by the applied force and by gravity. Take g = 9.8 m s⁻².",
+"Applied work = mgh = 58.8 J upward; gravity does −58.8 J. The net work is zero, consistent with constant speed.",
+"1 mark for each work; 1 mark for the net."
+],
+[
+"Explain how a spring stores energy and why the energy is ½kx² rather than kx².",
+"The force is not constant but grows linearly from 0 to kx, so the work is the average force ½kx times the displacement x, giving ½kx². Using kx² would assume the full force acted throughout.",
+"1 mark for the varying force; 1 mark for the average."
+],
+[
+"A 0.4 kg ball at 8 m s⁻¹ strikes a 0.6 kg ball at rest and they move together. Find the common speed and the energy lost.",
+"v = 3.2/1.0 = 3.2 m s⁻¹. Initial K = 12.8 J, final K = 5.12 J, so 7.68 J is lost.",
+"1 mark for the speed; 1 mark for the energy lost."
+],
+[
+"Explain why a bouncing ball's successive heights decrease.",
+"Each bounce is inelastic, with a coefficient of restitution below one, so the rebound speed is a fixed fraction of the impact speed. Since the height depends on the square of the speed, the heights form a geometric sequence that tends to zero.",
+"1 mark for the inelasticity; 1 mark for the geometric decrease."
+],
+[
+"A force of 50 N acts at 37° above the horizontal on a 5 kg block for 10 m. If μk = 0.1, find the work done by each force and the final speed. Take g = 9.8 m s⁻², cos 37° = 0.8, sin 37° = 0.6.",
+"Applied work = 50 × 10 × 0.8 = 400 J. Normal = 49 − 30 = 19 N, so friction = 1.9 N and its work is −19 J. Net work = 381 J, so v = √(2 × 381/5) = 12.3 m s⁻¹.",
+"1 mark for the applied work; 1 mark for the normal reaction; 1 mark for the speed."
+],
+[
+"A 0.25 kg ball moving at 6 m s⁻¹ hits a wall and rebounds at 4 m s⁻¹. Find the energy lost and the coefficient of restitution.",
+"K before = 4.5 J and after = 2.0 J, so 2.5 J is lost. e = 4/6 = 0.667.",
+"1 mark for the energy; 2 marks for e."
+],
+[
+"A pump lifts 800 kg of water per minute through 10 m. Find the power output. Take g = 9.8 m s⁻².",
+"P = 800 × 9.8 × 10/60 = 1307 W, about 1.3 kW.",
+"1 mark for the expression; 2 marks for the value."
+],
+[
+"A 2 kg object is thrown downward at 5 m s⁻¹ from 20 m. Find its speed on impact. Take g = 9.8 m s⁻².",
+"Energy: ½(2)(25) + 2 × 9.8 × 20 = 25 + 392 = 417 J, so v = √417 = 20.4 m s⁻¹.",
+"1 mark for the total energy; 2 marks for the speed."
+],
+[
+"A 0.5 kg ball is whirled in a vertical circle of radius 0.6 m with a speed at the bottom of 6 m s⁻¹. Find its speed at the top. Take g = 9.8 m s⁻².",
+"Energy: ½v_top² = ½(36) − 9.8 × 1.2, so v_top² = 36 − 23.5 = 12.5 and v_top = 3.54 m s⁻¹.",
+"1 mark for the energy equation; 2 marks for the speed."
+],
+[
+"A machine of 80% efficiency requires 2 kW of input. Find its useful output and the energy wasted in 30 s.",
+"Output = 0.8 × 2000 = 1600 W. Waste = 400 W, so in 30 s the wasted energy is 12 kJ.",
+"1 mark for the output; 2 marks for the waste."
+],
+[
+"A 3 kg block slides from rest down a curved frictionless track from a height of 5 m and then along a horizontal rough section. If it stops after 20 m on the rough part, find μk. Take g = 9.8 m s⁻².",
+"The kinetic energy at the bottom is mgh = 147 J. Friction removes μmg per metre, so over 20 m the work is 3 × 9.8 × 20 × μ = 588μ. Setting 588μ = 147 gives μ = 0.25.",
+"2 marks for the energy; 2 marks for the friction work; 1 mark for μ."
+],
+[
+"A 0.1 kg ball at 20 m s⁻¹ hits a 0.9 kg block at rest and rebounds at 10 m s⁻¹ (the block moves off). Find the block's speed and the coefficient of restitution.",
+"Momentum: 2 = 0.1(−10) + 0.9v, so 2 + 1 = 0.9v and v = 3.33 m s⁻¹. Relative separation = 3.33 + 10 = 13.3 and relative approach = 20, so e = 0.667.",
+"2 marks for the speed; 2 marks for e; 1 mark for the check that momentum balances."
+],
+[
+"A car of mass 900 kg accelerates from rest to 30 m s⁻¹ over 150 m against a total resistance of 500 N. Find the work done by the engine and the average power if the run takes 12 s.",
+"Gain in kinetic energy = 4.05 × 10⁵ J; work against resistance = 500 × 150 = 7.5 × 10⁴ J. Total engine work = 4.8 × 10⁵ J, so P = 4.0 × 10⁴ W.",
+"2 marks for the kinetic energy; 2 marks for the resistance work; 1 mark for the power."
+],
+[
+"A 70 kg person jumps down 2 m onto a platform and stops in 0.25 m. Find the average force on the legs. Take g = 9.8 m s⁻².",
+"The energy to be absorbed is mg(2 + 0.25) = 70 × 9.8 × 2.25 = 1544 J over 0.25 m, so the average force is 6174 N, about 9 times the weight.",
+"2 marks for the energy; 2 marks for the force; 1 mark for the comparison."
+],
+[
+"(a) State and explain the work–energy theorem. (b) A 1500 kg car at 25 m s⁻¹ applies its brakes, and the braking force is 7500 N. Find the distance to stop. (c) Compare the distance needed from 50 m s⁻¹ with the same force and explain the factor.",
+"(a) The net work done on a body equals its change in kinetic energy, which follows from integrating Newton's second law along the path. (b) ΔK = −½(1500)(625) = −4.69 × 10⁵ J, so d = 4.69 × 10⁵/7500 = 62.5 m. (c) From 50 m s⁻¹ the energy is four times larger, so the distance becomes 250 m — a factor of four, because energy scales as v².",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Define power and give its relation to force and velocity. (b) A 2000 kg car with a 60 kW engine climbs a 10° slope at constant speed. Find that speed, ignoring friction. (c) Explain why the actual speed is lower.",
+"(a) Power is the rate of doing work, P = Fv for a force along the motion. (b) The force needed is mg sin 10° = 2000 × 9.8 × 0.1736 = 3404 N, so v = 60 000/3404 = 17.6 m s⁻¹. (c) Friction and air resistance add to the required force, so for the same power the speed is lower; at high speed drag grows rapidly and limits it further.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by mechanical energy and its conservation. (b) A 0.6 kg pendulum bob is released from a horizontal position with a 1.2 m string. Find its speed at the lowest point. (c) Find the tension in the string there.",
+"(a) Mechanical energy is the sum of kinetic and potential energies; it is conserved when only conservative forces act. (b) The bob falls a distance equal to the string length, so mgl = ½mv² gives v = √(2 × 9.8 × 1.2) = 4.85 m s⁻¹. (c) At the lowest point T − mg = mv²/l, so T = mg + m(2gl)/l = 3mg = 3 × 0.6 × 9.8 = 17.6 N.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 1200 kg car has a 45 kW engine and a total resistance force of 600 N at a steady speed. Take g = 9.8 m s⁻². (a) Find the maximum steady speed on level ground. (b) Find the maximum speed on a 5° incline. (c) Explain why the answer to (b) is much lower than the proportional reduction you might expect. (d) State one design change that would raise the level-ground speed.",
+"(a) At steady speed the driving force equals the resistance, so v = 45 000/600 = 75 m s⁻¹. (b) On the incline the extra force is mg sin 5° = 1200 × 9.8 × 0.0872 = 1025 N, so the total is 1625 N and v = 45 000/1625 = 27.7 m s⁻¹. (c) The incline force is not a small fraction of the resistance but nearly twice it, so the required force rises by a factor of 2.7 and the speed falls by that factor — the reduction is large because the added force dominates. (d) Reducing aerodynamic drag, by a smaller frontal area or better shape, would raise the speed on the level, since drag is the limiting resistance.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 2 kg block is pressed against a spring of k = 500 N m⁻¹, compressing it by 0.2 m. It is released on a horizontal surface with μk = 0.15. Take g = 9.8 m s⁻². (a) Find the energy stored in the spring. (b) Find the speed of the block when it leaves the spring. (c) Find how far it travels on the rough surface after leaving the spring. (d) Explain whether the block would travel further if the spring were stiffer but compressed by the same amount.",
+"(a) U = ½(500)(0.04) = 10 J. (b) The friction during the compression is 0.15 × 2 × 9.8 = 2.94 N, removing 0.59 J, so 9.41 J becomes kinetic energy and v = √(9.41) = 3.07 m s⁻¹. (c) After leaving the spring, the block has 9.41 J and friction removes 2.94 J per metre, so it travels 3.2 m. (d) A stiffer spring at the same compression stores more energy, so the block would leave faster and travel further — the distance is proportional to the stored energy.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

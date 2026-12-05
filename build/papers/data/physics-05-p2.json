@@ -1,0 +1,152 @@
+[
+[
+"A force of 20 N acts at 60° to a displacement of 5 m. Find the work done.",
+"W = 20 × 5 × cos 60° = 50 J.",
+"1 mark."
+],
+[
+"Write the relation between kinetic energy and momentum.",
+"K = p²/2m, since p = mv and K = ½mv².",
+"1 mark."
+],
+[
+"What is the work done by a force perpendicular to the displacement?",
+"Zero, because cos 90° = 0.",
+"1 mark."
+],
+[
+"Define one watt.",
+"One joule of work done per second: 1 W = 1 J s⁻¹.",
+"1 mark."
+],
+[
+"State the condition for conservation of mechanical energy.",
+"Only conservative forces must do work on the body; no friction or air resistance.",
+"1 mark."
+],
+[
+"What is the coefficient of restitution for a perfectly inelastic collision?",
+"Zero, since the bodies move together afterwards and the relative velocity of separation is zero.",
+"1 mark."
+],
+[
+"A spring of k = 100 N m⁻¹ is stretched by 0.2 m. Find the energy stored.",
+"U = ½(100)(0.04) = 2.0 J.",
+"1 mark."
+],
+[
+"Give the SI unit of power and one practical unit.",
+"The watt; the horsepower, 1 hp ≈ 746 W.",
+"1 mark."
+],
+[
+"A 3 kg body moves at 4 m s⁻¹. Find its kinetic energy.",
+"K = ½(3)(16) = 24 J.",
+"1 mark."
+],
+[
+"Why can kinetic energy never be negative?",
+"Because it depends on v², which is never negative, whatever the direction of motion.",
+"1 mark."
+],
+[
+"Explain why a body moving in a circle at constant speed has constant kinetic energy but changing velocity.",
+"The speed is constant, so v² is constant and so is the kinetic energy. The velocity is a vector whose direction changes continuously, so the velocity changes even though its magnitude does not.",
+"1 mark for the kinetic energy; 1 mark for the vector velocity."
+],
+[
+"A 500 g ball is thrown upward at 10 m s⁻¹. Find its kinetic energy at the start and its potential energy at the highest point. Take g = 9.8 m s⁻².",
+"K = ½(0.5)(100) = 25 J. At the top all of it is potential, so U = 25 J and the height is 25/(0.5 × 9.8) = 5.1 m.",
+"1 mark for the kinetic energy; 1 mark for the height."
+],
+[
+"Explain the difference between work and power.",
+"Work is the energy transferred by a force and is measured in joules; power is the rate of that transfer and is measured in watts. A machine can do a large amount of work slowly or a small amount quickly, and only power distinguishes them.",
+"1 mark for each definition; 1 mark for the rate distinction."
+],
+[
+"A 0.2 kg ball at 5 m s⁻¹ hits a wall and rebounds at 3 m s⁻¹. Find the kinetic energy lost.",
+"Initial K = 2.5 J, final K = 0.9 J, so 1.6 J is lost to the wall and to internal energy.",
+"1 mark for each kinetic energy; 1 mark for the loss."
+],
+[
+"State whether the tension in a string does work on a stone whirled in a horizontal circle. Justify.",
+"No. The tension is radial and the displacement is tangential at every instant, so the angle between them is 90° and the work is zero; that is why the speed does not change.",
+"1 mark for the answer; 1 mark for the perpendicularity."
+],
+[
+"A 3 kg block is pushed 6 m up a 30° incline by a force of 40 N parallel to the plane, with μk = 0.25. Find the work done by each force and the net work. Take g = 9.8 m s⁻².",
+"Applied: 40 × 6 = 240 J. Gravity: −mg sin 30° × 6 = −88.2 J. Friction: −0.25 × 3 × 9.8 × cos 30° × 6 = −38.2 J. Net work = 240 − 88.2 − 38.2 = 114 J.",
+"1 mark for each of the three works; 1 mark for the net."
+],
+[
+"A 1200 kg car climbs a hill 60 m high while travelling 500 m along the road, at constant speed. Find the work done against gravity and the power if it takes 40 s. Take g = 9.8 m s⁻².",
+"Work against gravity = 1200 × 9.8 × 60 = 7.06 × 10⁵ J, and P = 7.06 × 10⁵/40 = 1.76 × 10⁴ W.",
+"1 mark for the work; 2 marks for the power."
+],
+[
+"A 0.5 kg ball moving at 8 m s⁻¹ collides with a 1.5 kg ball at rest and sticks to it. Find the final speed and the energy lost.",
+"v = 4/2 = 2.0 m s⁻¹. Initial K = 16 J, final K = ½(2)(4) = 4 J, so 12 J is lost.",
+"1 mark for the speed; 1 mark for the energy; 1 mark for the fraction check (0.75)."
+],
+[
+"A body of mass 2 kg is lifted 5 m by a force of 30 N. Find the work done by the applied force and the gain in potential energy. Take g = 9.8 m s⁻².",
+"The applied work is 30 × 5 = 150 J. The gain in potential energy is mgh = 98 J; the remaining 52 J appears as kinetic energy, so the body is still moving at the top.",
+"1 mark for each value; 1 mark for the interpretation."
+],
+[
+"A 70 kg athlete runs up a 5 m high slope in 4 s. Find the average power output. Take g = 9.8 m s⁻².",
+"Work = 70 × 9.8 × 5 = 3430 J, so P = 3430/4 = 858 W.",
+"1 mark for the work; 2 marks for the power."
+],
+[
+"A 2 kg body moving at 4 m s⁻¹ is subjected to a constant resisting force of 8 N. Find how far it travels before stopping, using energy.",
+"ΔK = −16 J, so 8d = 16 and d = 2.0 m.",
+"1 mark for the energy; 2 marks for the distance."
+],
+[
+"A 0.4 kg ball is dropped from 5 m onto a spring of k = 500 N m⁻¹. Find the maximum compression, taking the free length of the spring into account. Take g = 9.8 m s⁻².",
+"Energy: mg(5 + x) = ½kx², so 3.92(5 + x) = 250x². This gives 250x² − 3.92x − 19.6 = 0, and the positive root is x = 0.29 m.",
+"2 marks for the energy equation including x; 2 marks for solving; 1 mark for the answer."
+],
+[
+"A 5 kg block slides from rest down a 3 m high ramp and along a rough horizontal floor with μ = 0.25. Find the distance it travels on the floor. Take g = 9.8 m s⁻².",
+"Energy at the bottom is mgh = 147 J. Friction removes μmg = 12.25 J per metre, so the distance is 147/12.25 = 12.0 m.",
+"2 marks for the energy; 2 marks for the friction per metre; 1 mark for the distance."
+],
+[
+"Two bodies of masses 3 kg and 5 kg move towards each other at 4 m s⁻¹ and 2 m s⁻¹ and stick together. Find the final velocity and the energy lost.",
+"Momentum: 12 − 10 = 2 kg m s⁻¹, so v = 2/8 = 0.25 m s⁻¹ in the direction of the 3 kg body. Initial K = 24 + 10 = 34 J, final K = 0.25 J, so 33.75 J is lost.",
+"2 marks for the velocity with direction; 2 marks for the energy; 1 mark for the interpretation."
+],
+[
+"A pump raises water from a well 20 m deep and delivers 2000 kg per minute. If the overall efficiency is 65%, find the electrical power required. Take g = 9.8 m s⁻².",
+"Useful power = 2000 × 9.8 × 20/60 = 6533 W. Input = 6533/0.65 = 1.01 × 10⁴ W.",
+"2 marks for the useful power; 2 marks for the input; 1 mark for the units."
+],
+[
+"(a) Define kinetic energy and state the work–energy theorem. (b) A body of mass 4 kg is accelerated from 2 m s⁻¹ to 8 m s⁻¹. Find the work done. (c) Explain why this work equals the change in kinetic energy even if the force was not constant.",
+"(a) K = ½mv² is the energy a body has by virtue of its motion; the work–energy theorem states that the net work done equals the change in kinetic energy. (b) ΔK = ½(4)(64 − 4) = 120 J. (c) The theorem was derived by integrating F dx along the path, which is valid for a variable force; the integral accumulates the same total work whatever the profile, so the result depends only on the initial and final speeds.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by an elastic collision. (b) Two balls of masses 2 kg and 3 kg approach at 5 m s⁻¹ and 2 m s⁻¹ in the same direction and collide elastically. Find the velocities afterwards using the relative-speed relation.",
+"(a) An elastic collision conserves both momentum and kinetic energy, so the relative speed of approach equals the relative speed of separation. (b) Momentum: 10 + 6 = 2v₁ + 3v₂. Relative speed: 5 − 2 = v₂ − v₁, so v₂ = v₁ + 3. Substituting: 16 = 2v₁ + 3v₁ + 9, so v₁ = 1.4 m s⁻¹ and v₂ = 4.4 m s⁻¹.",
+"2 marks for (a); 4 marks for (b)."
+],
+[
+"(a) Explain why a body needs a minimum speed to complete a vertical circle. (b) A 0.3 kg ball on a 1.0 m string is whirled in a vertical circle. Find the minimum speed at the top and at the bottom. (c) State the tension at the top at the minimum speed.",
+"(a) At the top gravity and the tension both act inward; if the speed is too low the required centripetal force falls below the weight and the string goes slack. (b) v_top = √(gr) = 3.13 m s⁻¹ and v_bottom = √(5gr) = 7.0 m s⁻¹. (c) At the minimum speed the tension at the top is zero, since the weight alone supplies the centripetal force.",
+"2 marks for (a); 3 marks for (b); 1 mark for (c)."
+],
+[
+"Read the situation and answer all parts. A 2 kg block is attached to a spring of k = 200 N m⁻¹ on a frictionless horizontal surface, pulled 0.3 m from equilibrium and released. (a) Find the total energy. (b) Find the speed as it passes the equilibrium point. (c) Find the speed at a displacement of 0.15 m. (d) Explain why the sum of kinetic and potential energy stays constant.",
+"(a) E = ½kx² = ½(200)(0.09) = 9.0 J. (b) All is kinetic at equilibrium, so ½(2)v² = 9 and v = 3.0 m s⁻¹. (c) At 0.15 m the potential energy is ½(200)(0.0225) = 2.25 J, leaving 6.75 J of kinetic energy, so v = 2.6 m s⁻¹. (d) The spring force is conservative, so no energy leaves the system as heat; it is only exchanged between the spring and the block, which is why the sum is fixed.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 1000 kg car with a 30 kW engine climbs a 1 in 20 slope at a steady 15 m s⁻¹. Take g = 9.8 m s⁻². (a) Find the component of the weight along the slope. (b) Find the power needed to overcome gravity. (c) Find the remaining power available against friction and drag. (d) Explain what happens to the maximum speed as the slope steepens.",
+"(a) A 1 in 20 slope has sin θ = 1/20 = 0.05, so the component is 1000 × 9.8 × 0.05 = 490 N. (b) Power against gravity = Fv = 490 × 15 = 7350 W. (c) That leaves 30 000 − 7350 = 22.7 kW for friction and drag. (d) A steeper slope increases the gravitational component, so more power is needed for the same speed; at fixed power the maximum speed falls, and beyond a certain gradient the car cannot climb at all.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

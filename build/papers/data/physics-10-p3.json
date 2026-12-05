@@ -1,0 +1,152 @@
+[
+[
+"What is specific heat capacity?",
+"Heat per unit mass per degree rise, c = Q/(m Delta T), J kg⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"What is latent heat of fusion?",
+"Heat per unit mass to melt a solid at its melting point.",
+"1 mark."
+],
+[
+"Which is larger: Cp or Cv for a gas?",
+"Cp, because expansion work is done at constant pressure.",
+"1 mark."
+],
+[
+"Which conducts heat better: copper or wood?",
+"Copper (much larger k).",
+"1 mark."
+],
+[
+"What does Stefan's law say about doubling T?",
+"Radiated power per area increases 16 times (T⁴).",
+"1 mark."
+],
+[
+"Write anomalous expansion of water consequence.",
+"Ice floats; lakes freeze from top.",
+"1 mark."
+],
+[
+"Write blackbody definition.",
+"Absorbs all incident radiation; emits spectrum depending only on T.",
+"1 mark."
+],
+[
+"Write conduction vs convection difference.",
+"Conduction: molecular, no bulk motion; convection: bulk fluid motion.",
+"1 mark."
+],
+[
+"Write units of thermal conductivity.",
+"Thermal conductivity is measured in watts per metre kelvin, W m⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"Write Newton's cooling validity.",
+"Small temperature difference from surroundings.",
+"1 mark."
+],
+[
+"Iron (c = 470) 0.5 kg cooled 100 °C to 30 °C — heat released?",
+"Q = mc Delta T = 0.5 × 470 × 70 = 16450 J ≈ 16.5 kJ.",
+"1 mark substitutions; 1 mark value."
+],
+[
+"0.1 kg ice at −10 °C warmed to 0 °C. Take c_ice = 2100. Heat?",
+"Q = 0.1 × 2100 × 10 = 2100 J.",
+"1 mark formula; 1 mark value."
+],
+[
+"Window 3 m², k = 0.8, d = 4 mm, Delta theta = 25 K — H?",
+"H = 0.8 × 3 × 25/0.004 = 15000 W.",
+"1 mark formula; 1 mark value."
+],
+[
+"A body at 90 °C in 20 °C room — Newton cooling applies?",
+"Yes if difference small-ish; rate proportional to 70 K initially.",
+"1 mark applicability; 1 mark reason."
+],
+[
+"Blackbody at 4000 K — lambda_max? Take b = 2.9 × 10⁻³.",
+"lambda_max = 2.9 × 10⁻³/4000 = 7.25 × 10⁻⁷ m = 725 nm (red/infrared boundary).",
+"1 mark formula; 2 marks value."
+],
+[
+"Derive Q = mc Delta T definition of c.",
+"c is heat per unit mass per degree: Q = mc Delta T by definition of specific heat capacity.",
+"1 mark definition; 2 marks statement."
+],
+[
+"Derive linear expansion effect on a pendulum clock period.",
+"T = 2 pi sqrt(L/g); L increases by alpha Delta T, so period increases, clock runs slow in summer.",
+"1 mark period relation; 2 marks consequence."
+],
+[
+"Derive H = kA Delta theta/d terms meaning.",
+"k conductivity, A area, Delta theta temp difference, d thickness; larger A or Delta theta, more flow; larger d, less.",
+"1 mark terms; 2 marks reasoning."
+],
+[
+"Stefan law: body at 500 K radiates P per area; at 1000 K?",
+"Ratio = (1000/500)^4 = 16 times.",
+"2 marks ratio; 1 mark result."
+],
+[
+"Wien's law: star peaks at 290 nm — find T. Take b = 2.9 × 10⁻³.",
+"T = b/lambda_max = 2.9 × 10⁻³/290 × 10⁻⁹ = 10⁴ K.",
+"1 mark rearrangement; 2 marks T."
+],
+[
+"Derive why good absorber is good emitter (Kirchhoff qualitative).",
+"At thermal equilibrium, absorption equals emission for each wavelength; a body absorbing strongly at a wavelength emits strongly at that wavelength.",
+"1 mark equilibrium; 2 marks conclusion."
+],
+[
+"A 200 W immersion heater heats 0.8 kg water 15 °C to 65 °C. Take c = 4186, no loss. Time?",
+"Q = 0.8 × 4186 × 50 = 167440 J; t = Q/P = 167440/200 = 837 s ≈ 14 min.",
+"2 marks Q; 2 marks t."
+],
+[
+"Steam at 100 °C, 0.05 kg, condensed and cooled to 40 °C — heat released? Take L_v = 2.26 × 10⁶.",
+"Q = m L_v + m c Delta T = 0.05 × 2.26 × 10⁶ + 0.05 × 4186 × 60 = 113000 + 12558 = 125558 J ≈ 1.26 × 10⁵ J.",
+"2 marks terms; 2 marks value."
+],
+[
+"Conduction through two slabs in series: same H, total Delta theta = Delta theta1 + Delta theta2. Explain.",
+"Same heat current through each; resistances add R = R1 + R2 = d1/(k1 A) + d2/(k2 A).",
+"2 marks same H; 2 marks add resistance."
+],
+[
+"A steel tape reads correctly at 20 °C. Used at 40 °C to measure 20 m — actual length? Take alpha = 1.2 × 10⁻⁵.",
+"Tape expanded: each marked metre is now 1 + alpha Delta T = 1 + 1.2 × 10⁻⁵ × 20 = 1.00024 m. Actual = 20 × 1.00024 = 20.0048 m.",
+"2 marks expansion factor; 2 marks actual length."
+],
+[
+"A copper sphere radius 3 cm at 400 K, e = 0.7 — radiated power? Take sigma = 5.67 × 10⁻⁸.",
+"A = 4 pi (0.03)² = 1.13 × 10⁻² m². P = 0.7 × 5.67 × 10⁻⁸ × 1.13 × 10⁻² × (400)⁴ ≈ 0.7 × 5.67 × 10⁻⁸ × 1.13 × 10⁻² × 2.56 × 10⁹ ≈ 114 W.",
+"3 marks substitutions; 2 marks P."
+],
+[
+"Water (T = 0.072, theta = 0) capillary radius 0.25 mm — rise h? rho = 1000.",
+"h = 2 T cos theta/(r rho g) = 0.144/(0.25 × 10⁻³ × 1000 × 9.8) ≈ 0.0588 m = 5.9 cm.",
+"2 marks substitutions; 1 mark h."
+],
+[
+"Mercury (theta = 140°, T = 0.46, rho = 13600) in 0.4 mm capillary — level change?",
+"h = 2 × 0.46 × cos 140°/(0.4 × 10⁻³ × 13600 × 9.8) ≈ −2.6 cm (depressed).",
+"2 marks value; 1 mark sign."
+],
+[
+"Read situation and answer all parts. A calorimeter (water equivalent 0.05 kg) contains 0.4 kg water at 25 °C. A 0.3 kg metal block (c = 450) at 200 °C is dropped in. Find final T. Take c_water = 4186.",
+"Effective water mass = 0.4 + 0.05 = 0.45 kg. 0.3 × 450 × (200 − T) = 0.45 × 4186 × (T − 25) → 135(200 − T) = 1883.7(T − 25) → 27000 − 135T = 1883.7T − 47092.5 → T = 74092.5/2018.7 ≈ 36.7 °C.",
+"3 marks effective mass; 3 marks equation; 3 marks T; 3 marks water equivalent concept."
+],
+[
+"Read situation and answer all parts. A metal rod 2 m long, area 4 × 10⁻⁴ m², k = 50 W m⁻¹ K⁻¹, ends at 100 °C and 0 °C. (a) Heat current. (b) Temperature gradient. (c) Heat flowing in 10 min. (d) If area doubled, new current?",
+"(a) H = kA Delta theta/d = 50 × 4 × 10⁻⁴ × 100/2 = 1 W. (b) Gradient = 100/2 = 50 K m⁻¹. (c) Q = H t = 1 × 600 = 600 J. (d) H doubles to 2 W (H proportional to A).",
+"3 marks each part."
+]
+]

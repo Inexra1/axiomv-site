@@ -1,0 +1,152 @@
+[
+[
+"Define atomic mass unit.",
+"One-twelfth of the mass of a carbon-12 atom, approximately 1.66 × 10⁻²⁴ g.",
+"1 mark."
+],
+[
+"What is the molecular mass of glucose, C₆H₁₂O₆? (C = 12, H = 1, O = 16)",
+"72 + 12 + 96 = 180 u.",
+"1 mark."
+],
+[
+"State the law of multiple proportions.",
+"When two elements form more than one compound, the masses of one element combining with a fixed mass of the other are in a small whole-number ratio.",
+"1 mark."
+],
+[
+"Define molality and give its unit.",
+"The number of moles of solute per kilogram of solvent; unit mol kg⁻¹.",
+"1 mark."
+],
+[
+"What is the difference between a molecular formula and an empirical formula?",
+"The molecular formula gives the actual number of atoms per molecule; the empirical formula gives only the simplest whole-number ratio.",
+"1 mark."
+],
+[
+"How many moles are there in 6.022 × 10²² molecules of water?",
+"0.10 mol, since 6.022 × 10²²/6.022 × 10²³ = 0.10.",
+"1 mark."
+],
+[
+"What is the mass of one mole of nitrogen gas, N₂? (N = 14)",
+"28 g, since M(N₂) = 2 × 14 g mol⁻¹.",
+"1 mark."
+],
+[
+"Give one example of a heterogeneous mixture.",
+"Sand mixed with iron filings, or oil and water.",
+"1 mark."
+],
+[
+"State the law of conservation of mass in one sentence.",
+"In a closed system the total mass of the products of a chemical reaction equals the total mass of the reactants.",
+"1 mark."
+],
+[
+"What does the coefficient 2 in 2H₂O tell you?",
+"That there are two moles (or two molecules) of water; coefficients are mole ratios, not masses.",
+"1 mark."
+],
+[
+"Calculate the mass of 2.5 mol of calcium carbonate. (Ca = 40, C = 12, O = 16)",
+"M(CaCO₃) = 100 g mol⁻¹, so m = 2.5 × 100 = 250 g.",
+"1 mark for the molar mass; 1 mark for 250 g."
+],
+[
+"Define mole fraction and state how the mole fractions of a two-component solution are related.",
+"The mole fraction of a component is its moles divided by the total moles in the solution. For two components, x_A + x_B = 1.",
+"1 mark for the definition; 1 mark for the sum-to-one property."
+],
+[
+"Calculate the number of oxygen atoms in 4.0 mol of oxygen gas, O₂.",
+"Molecules = 4.0 × 6.022 × 10²³ = 2.41 × 10²⁴; each molecule has two atoms, so atoms = 4.82 × 10²⁴.",
+"1 mark for the molecules; 1 mark for doubling to 4.82 × 10²⁴."
+],
+[
+"Why does the molar volume of a gas depend on temperature and pressure?",
+"Because the volume of a gas is determined by how far apart its particles are, and raising the temperature or lowering the pressure increases that separation. Avogadro's law relates volume to moles only when temperature and pressure are fixed.",
+"1 mark for the particle-separation idea; 1 mark for the constant-conditions requirement."
+],
+[
+"Distinguish between molarity and molality in terms of what they divide by.",
+"Molarity divides moles of solute by litres of solution; molality divides moles of solute by kilograms of solvent. Only molarity depends on the final volume, which is why it changes with temperature.",
+"1 mark for the two denominators; 1 mark for the temperature consequence."
+],
+[
+"Find the percentage of sulphur in sulphuric acid, H₂SO₄. (H = 1, S = 32, O = 16)",
+"M = 2 + 32 + 64 = 98 g mol⁻¹ and the sulphur mass is 32 g, so % = 32/98 × 100 = 32.7%.",
+"1 mark for the molar mass; 1 mark for the ratio; 1 mark for 32.7%."
+],
+[
+"A compound contains 24.3% magnesium, 32.4% sulphur and 43.3% oxygen. Find its empirical formula. (Mg = 24, S = 32, O = 16)",
+"n(Mg) = 24.3/24 = 1.01, n(S) = 32.4/32 = 1.01, n(O) = 43.3/16 = 2.71. Dividing by 1.01 gives 1 : 1 : 2.68, which is close to 1 : 1 : 3, so the formula is MgSO₃; the small deviation comes from rounding in the given percentages.",
+"1 mark for the mole values; 1 mark for dividing by the smallest; 1 mark for MgSO₃."
+],
+[
+"Balance the equation C₃H₈ + O₂ → CO₂ + H₂O and state the volume of oxygen needed to burn 1 L of propane at the same conditions.",
+"C₃H₈ + 5O₂ → 3CO₂ + 4H₂O, with three carbon, eight hydrogen and ten oxygen atoms on each side. The mole ratio propane : oxygen is 1 : 5, and for gases volume follows moles at the same conditions, so 5 L of oxygen is required.",
+"1 mark for the balanced equation; 1 mark for the ratio; 1 mark for 5 L."
+],
+[
+"Calculate the molarity of a solution made by dissolving 0.50 mol of solute in 2.0 L of solution, and state the mass of solute if it is sodium chloride. (Na = 23, Cl = 35.5)",
+"Molarity = 0.50/2.0 = 0.25 mol L⁻¹. For NaCl, m = 0.50 × 58.5 = 29.25 g.",
+"1 mark for 0.25 M; 1 mark for 29.25 g; 1 mark for the unit."
+],
+[
+"How many grams of sodium sulphate form when 4.0 g of sodium hydroxide reacts completely with excess sulphuric acid? (Na = 23, O = 16, H = 1, S = 32)",
+"2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. n(NaOH) = 4.0/40 = 0.10 mol, so n(Na₂SO₄) = 0.050 mol by the 2 : 1 ratio. M(Na₂SO₄) = 142 g mol⁻¹, so m = 0.050 × 142 = 7.1 g.",
+"1 mark for the equation; 1 mark for n(NaOH); 1 mark for the ratio; 1 mark for 7.1 g; 1 mark for the unit."
+],
+[
+"48 g of oxygen reacts with excess hydrogen. Find the mass of water formed and its volume as steam at STP. (H = 1, O = 16)",
+"2H₂ + O₂ → 2H₂O. n(O₂) = 48/32 = 1.5 mol, so n(H₂O) = 3.0 mol. Mass = 3.0 × 18 = 54 g and volume = 3.0 × 22.4 = 67.2 L.",
+"1 mark for n(O₂); 1 mark for the ratio; 1 mark for 54 g; 1 mark for 67.2 L; 1 mark for the units."
+],
+[
+"A sample of an organic compound contains 24.2% carbon, 4.0% hydrogen and 71.8% chlorine. Its molar mass is 99 g mol⁻¹. Find its empirical and molecular formulae. (C = 12, H = 1, Cl = 35.5)",
+"n(C) = 24.2/12 = 2.02, n(H) = 4.0/1 = 4.0, n(Cl) = 71.8/35.5 = 2.02. Dividing by 2.02 gives 1 : 2 : 1, so the empirical formula is CH₂Cl, with mass 49.5. Then n = 99/49.5 = 2, so the molecular formula is C₂H₄Cl₂.",
+"1 mark for the mole values; 1 mark for CH₂Cl; 1 mark for the empirical mass; 1 mark for C₂H₄Cl₂; 1 mark for the multiplier."
+],
+[
+"25.0 g of a solution contains 2.50 g of solute. Find its mass percentage and its concentration in ppm.",
+"Mass % = 2.50/25.0 × 100 = 10.0%. In ppm, 2.50/25.0 × 10⁶ = 1.00 × 10⁵ ppm.",
+"1 mark for 10.0%; 1 mark for the ppm formula; 1 mark for 1.00 × 10⁵ ppm."
+],
+[
+"What mass of chlorine is needed to react completely with 2.0 g of hydrogen? (H = 1, Cl = 35.5)",
+"H₂ + Cl₂ → 2HCl. n(H₂) = 2.0/2 = 1.0 mol, so n(Cl₂) = 1.0 mol and m = 1.0 × 71 = 71 g.",
+"1 mark for the equation; 1 mark for n(H₂); 1 mark for the 1 : 1 ratio; 1 mark for 71 g; 1 mark for the unit."
+],
+[
+"A solution was made by dissolving 20 g of NaOH in 180 g of water. Calculate the mole fraction of NaOH. (Na = 23, O = 16, H = 1)",
+"n(NaOH) = 20/40 = 0.50 mol and n(H₂O) = 180/18 = 10.0 mol. The total is 10.5 mol, so x(NaOH) = 0.50/10.5 = 0.0476.",
+"1 mark for each mole value; 1 mark for the total; 1 mark for 0.0476."
+],
+[
+"Limestone is 90% calcium carbonate by mass. What mass of limestone is needed to produce 11.2 g of calcium oxide? (Ca = 40, C = 12, O = 16)",
+"CaCO₃ → CaO + CO₂. n(CaO) = 11.2/56 = 0.20 mol, so n(CaCO₃) = 0.20 mol and the pure mass is 0.20 × 100 = 20 g. Since the limestone is 90% CaCO₃, the mass of limestone needed is 20/0.90 = 22.2 g.",
+"1 mark for n(CaO); 1 mark for the 1 : 1 ratio; 1 mark for 20 g of CaCO₃; 1 mark for dividing by 0.90; 1 mark for 22.2 g."
+],
+[
+"In a reaction, 8.0 g of sulphur reacts with 8.0 g of oxygen to form sulphur dioxide. Identify the limiting reagent and calculate the mass of SO₂ formed. (S = 32, O = 16)",
+"S + O₂ → SO₂. n(S) = 8.0/32 = 0.25 mol and n(O₂) = 8.0/32 = 0.25 mol. Both give 0.25 reaction sets, so neither is limiting. n(SO₂) = 0.25 mol and m = 0.25 × 64 = 16 g. Mass check: 8.0 + 8.0 = 16 g.",
+"2 marks for the two mole values; 2 marks for the ratio comparison; 2 marks for identifying that neither is limiting, with the mass and check."
+],
+[
+"Read the situation and answer all parts. A car's airbag inflates using the decomposition of sodium azide: 2NaN₃ → 2Na + 3N₂. A capsule contains 65 g of NaN₃. (Na = 23, N = 14)\n(a) Calculate the molar mass of NaN₃.\n(b) Calculate the moles of nitrogen gas produced.\n(c) Calculate the volume of nitrogen at STP.\n(d) Explain why the real inflation volume at the high temperature inside the airbag differs from the STP value.",
+"(a) M = 23 + 3(14) = 65 g mol⁻¹.\n(b) n(NaN₃) = 65/65 = 1.0 mol. From the 2 : 3 ratio, n(N₂) = 1.5 mol.\n(c) V = 1.5 × 22.4 = 33.6 L at STP.\n(d) The gas inside the airbag is hot, and by Charles's law the volume occupied by a fixed amount of gas increases with temperature; the pressure also rises. The STP figure describes the gas only at 273 K and 1 atm.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A student prepares a solution by dissolving 5.85 g of NaCl in enough water to make 1.0 L. (Na = 23, Cl = 35.5)\n(a) Calculate the molarity.\n(b) Calculate the mass percentage, taking the solution density as 1.02 g mL⁻¹.\n(c) Explain why the mass percentage is very small but the molarity is not negligible.\n(d) State what happens to the molarity if the solution is left open and half the water evaporates.",
+"(a) n = 5.85/58.5 = 0.100 mol in 1.0 L, so molarity = 0.100 mol L⁻¹.\n(b) The solution mass is 1.02 × 1000 = 1020 g, so mass % = 5.85/1020 × 100 = 0.574%.\n(c) Sodium chloride is light in molar mass relative to water; 0.1 mol is only 5.85 g but that is a substantial fraction of a mole of ions, which is what governs colligative and volumetric behaviour.\n(d) The moles are unchanged but the volume halves, so the molarity doubles to 0.200 mol L⁻¹ (ignoring the volume change of the water itself).",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Calculate the number of moles in 1.0 kg of water. (H = 1, O = 16)",
+"M(H₂O) = 18 g mol⁻¹, so n = 1000/18 = 55.6 mol. A kilogram of water is a large amount in mole terms because water molecules are light.",
+"1 mark for the molar mass; 2 marks for 55.6 mol with the unit."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"Define stoichiometry.",
+"The calculation of the quantities of reactants and products involved in a chemical reaction, using the mole ratios from a balanced equation.",
+"1 mark."
+],
+[
+"What is meant by a limiting reagent?",
+"The reactant that is completely consumed first and therefore determines the maximum amount of product that can form.",
+"1 mark."
+],
+[
+"State the molar volume of a gas at STP.",
+"22.4 L mol⁻¹ at 273 K and 1 atm.",
+"1 mark."
+],
+[
+"What is theoretical yield?",
+"The maximum mass of product that can be obtained from the limiting reagent, calculated from the balanced equation.",
+"1 mark."
+],
+[
+"Write the expression for percentage yield.",
+"Percentage yield = actual yield / theoretical yield × 100.",
+"1 mark."
+],
+[
+"What is an excess reagent?",
+"A reactant present in more than the stoichiometric amount, so some of it remains unreacted when the limiting reagent is used up.",
+"1 mark."
+],
+[
+"How many moles of NaOH are in 250 mL of a 0.2 M solution?",
+"n = molarity × volume = 0.2 × 0.250 = 0.05 mol.",
+"1 mark."
+],
+[
+"Define a mole fraction.",
+"The ratio of the number of moles of one component to the total number of moles in the mixture.",
+"1 mark."
+],
+[
+"Give the SI unit of molar mass.",
+"g mol⁻¹ (grams per mole), which is numerically the same as kg kmol⁻¹.",
+"1 mark."
+],
+[
+"Write the balanced equation for the combustion of methane.",
+"CH₄ + 2O₂ → CO₂ + 2H₂O.",
+"1 mark."
+],
+[
+"Explain why the coefficients of a balanced equation cannot be used directly as a mass ratio.",
+"The coefficients count particles (moles), and different substances have different molar masses. Two moles of hydrogen weigh 4 g while one mole of oxygen weighs 32 g, so the mole ratio 2 : 1 corresponds to the mass ratio 4 : 32, that is 1 : 8.",
+"1 mark for coefficients as mole ratios; 1 mark for the differing molar masses with the example."
+],
+[
+"Calculate the number of moles of CO₂ produced when 0.5 mol of CH₄ burns completely.",
+"CH₄ + 2O₂ → CO₂ + 2H₂O, with CH₄ : CO₂ = 1 : 1, so 0.5 mol of CO₂ forms.",
+"1 mark for the balanced equation; 1 mark for 0.5 mol."
+],
+[
+"A reaction has a theoretical yield of 40 g and gives 34 g. Calculate the percentage yield.",
+"34/40 × 100 = 85.0%.",
+"1 mark for the ratio; 1 mark for 85.0%."
+],
+[
+"What mass of solute is needed to prepare 500 mL of a 0.20 M solution of NaCl? (Na = 23, Cl = 35.5)",
+"n = 0.20 × 0.500 = 0.100 mol, so m = 0.100 × 58.5 = 5.85 g.",
+"1 mark for n = 0.100 mol; 1 mark for 5.85 g."
+],
+[
+"Why is molality preferred over molarity in the study of colligative properties?",
+"Molality uses the mass of solvent, which does not change when the solution is heated or cooled, whereas molarity uses volume and therefore changes with temperature. Colligative properties are measured at varying temperatures, so a temperature-independent concentration is required.",
+"1 mark for the temperature independence of molality; 1 mark for the consequence for colligative measurements."
+],
+[
+"Calculate the mass of oxygen needed to burn 16 g of methane completely. (C = 12, H = 1, O = 16)",
+"CH₄ + 2O₂ → CO₂ + 2H₂O. n(CH₄) = 16/16 = 1.0 mol, so n(O₂) = 2.0 mol and m = 2.0 × 32 = 64 g.",
+"1 mark for the equation; 1 mark for n(CH₄); 1 mark for 64 g."
+],
+[
+"Find the mass of CO₂ produced when 10 g of CaCO₃ is completely decomposed. (Ca = 40, C = 12, O = 16)",
+"CaCO₃ → CaO + CO₂. n(CaCO₃) = 10/100 = 0.10 mol, so n(CO₂) = 0.10 mol and m = 0.10 × 44 = 4.4 g.",
+"1 mark for n; 1 mark for the ratio; 1 mark for 4.4 g."
+],
+[
+"Balance Al + HCl → AlCl₃ + H₂ and state the moles of HCl needed for 2 mol of aluminium.",
+"2Al + 6HCl → 2AlCl₃ + 3H₂, with two aluminium, six hydrogen and six chlorine atoms on each side. The ratio Al : HCl is 1 : 3, so 2 mol of aluminium needs 6 mol of HCl.",
+"1 mark for the coefficients; 1 mark for checking the atoms; 1 mark for 6 mol."
+],
+[
+"A mixture contains 4.0 g of hydrogen and 4.0 g of oxygen. Which is the limiting reagent for the formation of water? (H = 1, O = 16)",
+"n(H₂) = 2.0 mol, giving 2.0/2 = 1.0 sets; n(O₂) = 0.125 mol, giving 0.125 sets. Oxygen is limiting, so the mass of hydrogen is irrelevant beyond ensuring an excess.",
+"1 mark for each mole value; 1 mark for the quotients; 1 mark for identifying oxygen."
+],
+[
+"Calculate the mole fraction of glucose in a solution of 18 g of glucose and 90 g of water. (C = 12, H = 1, O = 16)",
+"n(glucose) = 18/180 = 0.10 mol and n(water) = 90/18 = 5.0 mol. The total is 5.1 mol, so x = 0.10/5.1 = 0.0196.",
+"1 mark for each mole value; 1 mark for the total; 1 mark for 0.0196."
+],
+[
+"Calculate the volume of CO₂ at STP produced when 0.5 mol of CaCO₃ decomposes.",
+"n(CO₂) = 0.5 mol, so V = 0.5 × 22.4 = 11.2 L.",
+"1 mark for the ratio; 1 mark for the relation; 1 mark for 11.2 L."
+],
+[
+"What volume of oxygen at STP is required for the complete combustion of 5.6 L of methane at STP? CH₄ + 2O₂ → CO₂ + 2H₂O",
+"For gases at the same temperature and pressure, volume follows moles. The ratio CH₄ : O₂ is 1 : 2, so 5.6 L of methane needs 11.2 L of oxygen. The CO₂ produced is 5.6 L.",
+"1 mark for using volumes as mole ratios; 1 mark for 11.2 L; 1 mark for the CO₂ volume; 1 mark for stating the constant conditions; 1 mark for the units."
+],
+[
+"A 4.0 g sample of impure zinc reacts with excess hydrochloric acid and produces 1.12 L of hydrogen at STP. Find the percentage of zinc in the sample. (Zn = 65)",
+"Zn + 2HCl → ZnCl₂ + H₂. n(H₂) = 1.12/22.4 = 0.050 mol, so n(Zn) = 0.050 mol and the pure mass is 0.050 × 65 = 3.25 g. Percentage = 3.25/4.0 × 100 = 81.3%.",
+"1 mark for n(H₂); 1 mark for the 1 : 1 ratio; 1 mark for 3.25 g; 1 mark for 81.3%; 1 mark for the unit."
+],
+[
+"10.0 g of calcium carbonate reacts with 100 mL of 2.0 M hydrochloric acid. Identify the limiting reagent and calculate the mass of CO₂ produced. (Ca = 40, C = 12, O = 16)",
+"CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂. n(CaCO₃) = 10.0/100 = 0.10 mol, giving 0.10 sets. n(HCl) = 2.0 × 0.100 = 0.20 mol, giving 0.20/2 = 0.10 sets. Both are exactly stoichiometric, so neither is limiting. n(CO₂) = 0.10 mol, giving m = 4.4 g.",
+"1 mark for n(CaCO₃); 1 mark for n(HCl); 1 mark for the two quotients; 1 mark for identifying the exact ratio; 1 mark for 4.4 g."
+],
+[
+"A solution is prepared by dissolving 0.10 mol of a solute in 500 g of water. Calculate its molality.",
+"Molality = 0.10/0.500 = 0.20 mol kg⁻¹.",
+"1 mark for the formula; 1 mark for the substitution; 1 mark for 0.20 mol kg⁻¹."
+],
+[
+"Calculate the mass of water produced when 2.0 g of hydrogen reacts with excess oxygen. (H = 1, O = 16)",
+"2H₂ + O₂ → 2H₂O. n(H₂) = 2.0/2 = 1.0 mol, so n(H₂O) = 1.0 mol by the 2 : 2 ratio. Mass = 1.0 × 18 = 18 g.",
+"1 mark for n(H₂); 1 mark for the ratio; 1 mark for 18 g; 1 mark for the unit; 1 mark for the balanced equation."
+],
+[
+"A solution of hydrochloric acid is 36% HCl by mass and has a density of 1.18 g mL⁻¹. Calculate its molarity. (H = 1, Cl = 35.5)",
+"Take exactly 1 L of solution: its mass is 1.18 × 1000 = 1180 g. The mass of HCl is 36% of that, 0.36 × 1180 = 424.8 g. Then n(HCl) = 424.8/36.5 = 11.6 mol in 1 L, so the molarity is 11.6 mol L⁻¹.",
+"2 marks for using the density to get the mass of 1 L; 2 marks for the mass of HCl; 2 marks for 11.6 mol L⁻¹."
+],
+[
+"Two students calculate the mass of water from 4.0 g of hydrogen. One answers 36 g and the other 35.7 g. Explain which is more defensible and why.",
+"The calculation is n(H₂) = 4.0/2.016 = 1.984 mol, giving n(H₂O) = 1.984 mol and m = 1.984 × 18.015 = 35.7 g. The first answer uses the rounded atomic masses H = 2 and O = 16, which treats the molar mass of H₂ as exactly 2. The second is more defensible because it uses the actual atomic masses; the difference of 0.3 g is the error introduced by rounding the atomic mass of hydrogen by 0.8%.",
+"2 marks for recomputing with accurate atomic masses; 2 marks for identifying the rounding as the cause; 2 marks for the reasoning about which is defensible."
+],
+[
+"Read the situation and answer all parts. A 1.00 g sample of an alloy containing aluminium and an inert metal is treated with excess hydrochloric acid: 2Al + 6HCl → 2AlCl₃ + 3H₂. It gives 1.12 L of hydrogen at STP. (Al = 27)\n(a) Calculate the moles of hydrogen evolved.\n(b) Calculate the moles and mass of aluminium in the sample.\n(c) Calculate the percentage of aluminium in the alloy.\n(d) State one assumption in the calculation.",
+"(a) n(H₂) = 1.12/22.4 = 0.050 mol.\n(b) From the 3 : 2 ratio, n(Al) = 0.050 × 2/3 = 0.0333 mol, so m = 0.0333 × 27 = 0.90 g.\n(c) Percentage = 0.90/1.00 × 100 = 90%.\n(d) The calculation assumes that only aluminium reacts with the acid and that the hydrogen is collected dry and measured at exactly STP.",
+"3 marks for (a); 3 marks for (b) with both answers; 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. Sulphuric acid is manufactured from sulphur by contact-process chemistry that can be summarised as S → H₂SO₄ in mole terms.\n(a) Calculate the moles of sulphur in 64 g of sulphur.\n(b) Calculate the mass of sulphuric acid that 64 g of sulphur could theoretically give.\n(c) A plant obtains 180 g of acid from 64 g of sulphur. Calculate the percentage yield.\n(d) Explain why the actual yield is always below the theoretical value.",
+"(a) n(S) = 64/32 = 2.0 mol.\n(b) Since one mole of sulphur gives one mole of H₂SO₄, 2.0 mol gives 2.0 × 98 = 196 g.\n(c) Percentage yield = 180/196 × 100 = 91.8%.\n(d) Side reactions, incomplete conversion at each stage, losses during transfers and purification all reduce the amount recovered; the theoretical yield assumes every step is complete and none is lost.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

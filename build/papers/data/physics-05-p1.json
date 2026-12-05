@@ -1,0 +1,152 @@
+[
+[
+"Define work done by a constant force.",
+"W = Fd cos θ, the product of the force, the displacement and the cosine of the angle between them.",
+"1 mark."
+],
+[
+"What is the SI unit of work?",
+"The joule, 1 J = 1 N m.",
+"1 mark."
+],
+[
+"When is the work done by a force zero?",
+"When the force is perpendicular to the displacement, since cos 90° = 0.",
+"1 mark."
+],
+[
+"Write the expression for kinetic energy in terms of momentum.",
+"Kinetic energy can be written as K = p²/2m, which follows from p = mv and K = ½mv². It shows that for a given momentum the lighter body carries the larger kinetic energy.",
+"1 mark."
+],
+[
+"State the work–energy theorem.",
+"The net work done on a body equals the change in its kinetic energy.",
+"1 mark."
+],
+[
+"Define a conservative force.",
+"A force for which the work done between two points is independent of the path, so the work around any closed loop is zero.",
+"1 mark."
+],
+[
+"What is the potential energy of a spring compressed by x?",
+"U = ½kx², where k is the spring constant.",
+"1 mark."
+],
+[
+"Define power and give its unit.",
+"The rate of doing work, P = W/t, measured in watts (J s⁻¹).",
+"1 mark."
+],
+[
+"A force of 10 N moves a body 4 m along its direction. Find the work done.",
+"W = 10 × 4 = 40 J.",
+"1 mark."
+],
+[
+"State whether kinetic energy is conserved in an inelastic collision.",
+"No. Momentum is conserved, but some kinetic energy becomes heat, sound or deformation.",
+"1 mark."
+],
+[
+"Explain why the work done by the centripetal force is zero.",
+"The centripetal force is always perpendicular to the velocity, so the angle between force and displacement is 90° at every instant and cos 90° = 0. That is why the speed stays constant in uniform circular motion.",
+"1 mark for the perpendicularity; 1 mark for the consequence."
+],
+[
+"A 2 kg body moving at 3 m s⁻¹ is brought to rest by a force over 1.5 m. Find the force.",
+"ΔK = 0 − 9 = −9 J, so the work done is −9 J = −F(1.5), giving F = 6 N opposing the motion.",
+"1 mark for the energy change; 1 mark for the force."
+],
+[
+"Distinguish between conservative and non-conservative forces with one example each.",
+"The work done by a conservative force is path-independent and can be described by a potential energy; gravity is an example. A non-conservative force dissipates energy and its work depends on the path; friction is an example.",
+"1 mark for each definition with example."
+],
+[
+"A motor lifts 200 kg of water to a height of 10 m in 20 s. Find its output power. Take g = 9.8 m s⁻².",
+"Work = 200 × 9.8 × 10 = 19 600 J, so P = 19 600/20 = 980 W.",
+"1 mark for the work; 1 mark for the power."
+],
+[
+"State the difference between an elastic and a perfectly inelastic collision.",
+"In an elastic collision both momentum and kinetic energy are conserved and the bodies separate; in a perfectly inelastic collision momentum is conserved, the bodies stick together, and the kinetic energy loss is as large as momentum conservation allows.",
+"1 mark for each case."
+],
+[
+"A 5 kg block slides down a frictionless incline from a height of 3 m. Find its speed at the bottom. Take g = 9.8 m s⁻².",
+"mgh = ½mv² gives v = √(2gh) = √(2 × 9.8 × 3) = 7.67 m s⁻¹.",
+"1 mark for the energy equation; 2 marks for the substitution and answer."
+],
+[
+"A 1500 kg car accelerates from 10 m s⁻¹ to 20 m s⁻¹. Find the work done and the average power if it takes 8 s.",
+"ΔK = ½(1500)(400 − 100) = 2.25 × 10⁵ J, so P = 2.25 × 10⁵/8 = 2.81 × 10⁴ W.",
+"1 mark for the work; 1 mark for the power; 1 mark for the units."
+],
+[
+"A 0.5 kg ball is dropped from 4 m and rebounds to 1 m. Find the coefficient of restitution.",
+"e = √(h′/h) = √(1/4) = 0.5.",
+"1 mark for the formula; 1 mark for the substitution; 1 mark for the answer."
+],
+[
+"A spring of k = 800 N m⁻¹ is compressed by 0.1 m. How much energy is stored, and what speed would it give a 2 kg block?",
+"U = ½(800)(0.01) = 4.0 J. Then ½(2)v² = 4 gives v = 2.0 m s⁻¹.",
+"1 mark for the energy; 2 marks for the speed."
+],
+[
+"A pump raises 1000 kg of water per minute through 15 m with an efficiency of 60%. Find the input power. Take g = 9.8 m s⁻².",
+"Useful work per minute = 1000 × 9.8 × 15 = 1.47 × 10⁵ J, so useful power = 2450 W. Input = 2450/0.6 = 4.08 × 10³ W.",
+"1 mark for the useful power; 2 marks for the input power."
+],
+[
+"A 4 kg body at rest is acted on by a constant force of 12 N for 5 m. Find its final speed.",
+"Work = 12 × 5 = 60 J, so ½(4)v² = 60 gives v² = 30 and v = 5.48 m s⁻¹.",
+"1 mark for the work; 2 marks for the speed."
+],
+[
+"A 10 kg crate is pulled 8 m along a rough floor by a 60 N force at 30° above the horizontal, with μk = 0.2. Find the net work and the final speed from rest. Take g = 9.8 m s⁻².",
+"The horizontal component does work: 60 × 8 × cos 30° = 416 J. The normal reaction is 98 − 30 = 68 N, so friction is 13.6 N and its work is −13.6 × 8 = −109 J. The net work is 307 J, so ½(10)v² = 307 and v = 7.84 m s⁻¹.",
+"2 marks for the applied work; 2 marks for the friction work; 1 mark for the speed."
+],
+[
+"A ball is thrown vertically upward at 20 m s⁻¹. Using energy, find its maximum height and its speed at half that height. Take g = 9.8 m s⁻².",
+"½v² = gh gives h = 400/19.6 = 20.4 m. At half the height, ½v² = ½u² − g(h/2) gives v² = 400 − 200 = 200, so v = 14.1 m s⁻¹.",
+"2 marks for the height; 3 marks for the half-height speed."
+],
+[
+"A 2 kg block moving at 6 m s⁻¹ collides with a 4 kg block at rest and they stick together. Find the final speed, the kinetic energy lost and the fraction lost.",
+"v = 12/6 = 2.0 m s⁻¹. Initial K = 36 J, final K = 12 J, so 24 J is lost. The fraction is m₂/(m₁ + m₂) = 4/6 = 0.67, and 24/36 = 0.67, which checks.",
+"2 marks for the speed; 2 marks for the energy; 1 mark for the fraction check."
+],
+[
+"A 0.1 kg ball at 4 m s⁻¹ strikes a 0.3 kg ball at rest elastically. Find both final velocities and verify kinetic energy.",
+"v₁ = ((0.1 − 0.3)/0.4)(4) = −2.0 m s⁻¹ and v₂ = (2 × 0.1/0.4)(4) = 2.0 m s⁻¹. Initial K = 0.8 J; final K = ½(0.1)(4) + ½(0.3)(4) = 0.2 + 0.6 = 0.8 J, so energy is conserved.",
+"2 marks for the velocities; 2 marks for the energy check; 1 mark for the direction of the first ball."
+],
+[
+"(a) State the work–energy theorem. (b) A 1000 kg car travelling at 30 m s⁻¹ brakes to rest in 50 m. Find the average braking force. (c) Explain why the stopping distance quadruples when the speed doubles.",
+"(a) The net work done on a body equals its change in kinetic energy. (b) ΔK = −½(1000)(900) = −4.5 × 10⁵ J, so F = 4.5 × 10⁵/50 = 9000 N. (c) The kinetic energy to be removed is proportional to v², while the work done by a constant force is proportional to the distance; for the same force, quadrupling the energy requires quadrupling the distance.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by a conservative force. (b) Show that mechanical energy is conserved when only conservative forces act. (c) A 2 kg block slides down a 5 m high frictionless curve and then along a rough horizontal stretch with μ = 0.3. How far does it travel before stopping?",
+"(a) A force is conservative when the work it does between two points is independent of the path. (b) With only conservative forces, W = −ΔU and the work–energy theorem gives W = ΔK, so ΔK + ΔU = 0 and K + U is constant. (c) At the bottom the kinetic energy is mgh = 98 J and the speed is 9.9 m s⁻¹. Friction removes μmg per metre = 5.88 J m⁻¹, so the distance is 98/5.88 = 16.7 m.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Derive the minimum speed at the bottom of a vertical circle. (b) A 0.2 kg ball on a 0.8 m string is whirled in a vertical circle. Find the minimum speed at the bottom and the tension there at that speed.",
+"(a) At the top the string must remain taut, so v_top² = gr. Energy over a height 2r gives v_bottom² = v_top² + 4gr = 5gr. (b) v_bottom = √(5 × 9.8 × 0.8) = 6.26 m s⁻¹, and at the bottom T = mv²/r + mg = 0.2 × 39.2/0.8 + 1.96 = 9.8 + 1.96 = 11.8 N.",
+"3 marks for (a); 1 mark for the speed; 2 marks for the tension."
+],
+[
+"Read the situation and answer all parts. A 5 kg block is released from rest at the top of a 4 m high frictionless ramp, slides to the bottom and then compresses a spring of k = 2000 N m⁻¹. Take g = 9.8 m s⁻². (a) Find the speed at the bottom. (b) Find the maximum compression of the spring. (c) Find the speed of the block when the spring is compressed by half that maximum. (d) Explain whether the answers would change if the ramp had friction.",
+"(a) mgh = ½mv² gives v = √(2 × 9.8 × 4) = 8.85 m s⁻¹. (b) 196 J becomes ½kx², so x = √(2 × 196/2000) = 0.443 m. (c) At half compression the spring holds ½(2000)(0.221)² = 49 J, leaving 147 J of kinetic energy, so v = √(2 × 147/5) = 7.67 m s⁻¹. (d) With friction, both the speed at the bottom and the compression would be smaller, because some mechanical energy would be lost as heat on the ramp; the fractions lost depend on the path length.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 0.15 kg ball is dropped from 2.0 m and rebounds to 1.2 m. Contact with the ground lasts 0.02 s. Take g = 9.8 m s⁻². (a) Find the speeds just before and after impact. (b) Find the coefficient of restitution. (c) Find the average force from the ground. (d) Explain where the lost energy has gone.",
+"(a) Before: v = √(2 × 9.8 × 2.0) = 6.26 m s⁻¹. After: v = √(2 × 9.8 × 1.2) = 4.85 m s⁻¹. (b) e = √(1.2/2.0) = 0.775. (c) Taking up as positive, Δp = 0.15(4.85 + 6.26) = 1.67 kg m s⁻¹, so F = 83.3 N upward. (d) The lost mechanical energy, about 1.2 J, has become internal energy in the ball and the floor, along with some sound.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>Chapter | AxiomV Learn</title>
+<meta name="description" content="Original AxiomV Class 11 lesson with worked examples, derivations and self-assessment.">
+<link rel="stylesheet" href="assets/site.css">
+<script src="data/chapters.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson content</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Axiom<span>V</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="learn.html">All chapters</a>
+      <a href="papers.html">Practice papers</a>
+      <a href="progress.html">My progress</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap"><nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav></div>
+
+<section class="hero"><div class="wrap">
+  <div class="eyebrow" id="eyebrow">AxiomV Learn</div>
+  <h1 id="title">Loading chapter…</h1>
+  <p id="focus"></p>
+  <div class="meta" id="meta"></div>
+  <div class="btn-row no-print">
+    <button class="btn small" type="button" id="print-btn">Print / save as PDF</button>
+    <a class="btn small secondary" id="papers-link" href="papers.html">Practice papers for this chapter</a>
+  </div>
+</div></section>
+
+<div class="wrap layout">
+  <aside class="toc no-print" aria-label="On this page">
+    <h2>On this page</h2>
+    <nav id="toc"></nav>
+    <h2 style="margin-top:16px">Chapter progress</h2>
+    <p class="small muted" id="progress-line" aria-live="polite">—</p>
+    <div class="bar"><div class="fill" id="progress-fill"></div></div>
+  </aside>
+
+  <main id="main">
+    <div id="lesson-body"></div>
+    <section class="panel" id="my-progress">
+      <h2>Topic checklist</h2>
+      <p class="muted small">Tick a topic once you can explain it and solve a related question without notes. Ticks are stored in this browser only and also update <a href="progress.html">My progress</a>.</p>
+      <div id="checks"></div>
+      <p class="small muted" id="saved" aria-live="polite"></p>
+    </section>
+    <nav class="panel no-print" id="pager" aria-label="Chapter navigation"></nav>
+    <section class="panel" id="sources">
+      <h2>Syllabus basis and limits</h2>
+      <p class="small muted" id="sources-text"></p>
+    </section>
+  </main>
+</div>
+
+<footer class="site"><div class="wrap">
+  <p><strong>AxiomV</strong> · Independent Class 11 learning initiative · Free, no account required.</p>
+  <p>AxiomV is not affiliated with, endorsed by or connected to NCERT, CBSE, CISCE or any government body. All lessons, questions and solutions are original AxiomV content written for this site. Verify examination requirements against the <a href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener noreferrer">official CBSE curriculum</a> and your own teacher's guidance.</p>
+</div></footer>
+
+<script src="assets/ax.js"></script>
+<script>
+(function () {
+  "use strict";
+  var id = Ax.qs("id");
+  var meta = Ax.chapter(id);
+  var Esc = Ax.escape;
+
+  function fail(msg, hint) {
+    document.getElementById("title").textContent = "Chapter not available";
+    document.getElementById("focus").textContent = msg;
+    document.getElementById("lesson-body").innerHTML =
+      '<section class="panel"><h2>What to do next</h2><p>' + Esc(hint) +
+      '</p><p><a class="btn" href="learn.html">Back to the chapter directory</a></p></section>';
+    document.getElementById("toc").innerHTML = "";
+    document.getElementById("meta").innerHTML = "";
+    document.getElementById("checks").innerHTML = "";
+    document.getElementById("pager").innerHTML = "";
+  }
+
+  if (!id) { fail("No chapter was requested.", "Open a chapter from the directory."); return; }
+  if (!meta) { fail("“" + id + "” is not a chapter in this directory.", "The identifier may be mistyped. Choose a chapter from the directory."); return; }
+
+  document.title = meta.title + " | AxiomV " + Ax.subjectName(meta.subject);
+  document.getElementById("title").textContent = meta.title;
+  document.getElementById("eyebrow").textContent = "Class 11 · " + Ax.subjectName(meta.subject) + " · Chapter " + meta.num;
+  document.getElementById("focus").textContent = meta.focus || "";
+  document.getElementById("crumbs").innerHTML =
+    '<a href="index.html">Home</a> › <a href="learn.html">Chapters</a> › ' +
+    '<a href="learn.html#' + meta.subject + '">' + Ax.subjectName(meta.subject) + '</a> › ' +
+    '<span aria-current="page">' + Esc(meta.title) + '</span>';
+  document.getElementById("papers-link").href = "papers.html?chapter=" + encodeURIComponent(meta.id);
+  document.getElementById("sources-text").textContent =
+    "Topic map and lesson scope were written against the CBSE 2026–27 Class XI " + Ax.subjectName(meta.subject) +
+    " syllabus and the current NCERT textbook organisation. AxiomV lessons are original explanations, not reproductions of the textbook. " +
+    "Examination requirements can change between sessions; confirm the current wording in the official CBSE document and with your teacher." ;
+
+  function renderBlocks(blocks) {
+    return blocks.map(function (b) {
+      if (b.p) return "<p>" + b.p + "</p>";
+      if (b.h) return "<h3>" + b.h + "</h3>";
+      if (b.h4) return "<h4>" + b.h4 + "</h4>";
+      if (b.html) return b.html;
+      if (b.ul) return "<ul>" + b.ul.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+      if (b.ol) return '<ol class="steps">' + b.ol.map(function (x) { return '<li class="step">' + x + "</li>"; }).join("") + "</ol>";
+      if (b.formula) return '<div class="formula">' + b.formula + "</div>";
+      if (b.callout) return '<div class="callout ' + (b.callout.tone || "") + '"><p>' + b.callout.html + "</p></div>";
+      if (b.table) return '<div class="table-wrap"><table><thead><tr>' +
+        b.table.head.map(function (h) { return "<th>" + h + "</th>"; }).join("") + "</tr></thead><tbody>" +
+        b.table.rows.map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + c + "</td>"; }).join("") + "</tr>"; }).join("") +
+        "</tbody></table></div>";
+      if (b.figure) return '<figure class="figure">' + b.figure.svg +
+        (b.figure.caption ? "<figcaption>" + b.figure.caption + "</figcaption>" : "") + "</figure>";
+      if (b.example) {
+        var e = b.example;
+        return '<div class="example"><span class="tag">' + (e.label || "Worked example") + "</span>" +
+          (e.given ? "<p>" + e.given + "</p>" : "") +
+          '<ol class="steps">' + e.steps.map(function (s) { return '<li class="step">' + s + "</li>"; }).join("") + "</ol>" +
+          '<span class="answer">' + e.answer + "</span>" +
+          (e.check ? '<p class="small muted" style="margin-top:6px">' + e.check + "</p>" : "") + "</div>";
+      }
+      if (b.derivation) {
+        var d = b.derivation;
+        return '<div class="derivation"><h4>' + d.title + "</h4>" +
+          '<ol class="steps">' + d.steps.map(function (s) { return '<li class="step">' + s + "</li>"; }).join("") + "</ol>" +
+          (d.after ? '<p class="small">' + d.after + "</p>" : "") + "</div>";
+      }
+      if (b.quizList) return "";
+      return "";
+    }).join("");
+  }
+
+  Ax.loadScript("data/lessons/" + meta.id + ".js").then(function (ok) {
+    var L = ok && window.AXIOMV_LESSONS && window.AXIOMV_LESSONS[meta.id];
+    if (!L) {
+      fail("The full lesson for this chapter is not written yet.",
+        "This chapter currently has a topic roadmap only. AxiomV publishes a lesson only when it is written and reviewed; it is not marked complete early. You can still use the roadmap and checklist to organise study from your textbook.");
+      document.getElementById("pager").innerHTML = '<a class="btn" href="chapter.html?id=' + meta.id + '">Open the topic roadmap instead</a>';
+      return;
+    }
+
+    /* Cover block */
+    var cover =
+      '<section class="panel">' +
+        '<div class="pill">Chapter ' + meta.num + ' · ' + Ax.subjectName(meta.subject) + '</div>' +
+        (L.intro ? "<h2>What this chapter is about</h2>" + L.intro : "") +
+        (L.why ? "<h3>Why it matters</h3>" + L.why : "") +
+        (L.prereq && L.prereq.length ? "<h3>Before you start</h3><ul>" + L.prereq.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" : "") +
+        (L.objectives && L.objectives.length ? "<h3>By the end you should be able to</h3><ul>" + L.objectives.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>" : "") +
+        (L.syllabusNote ? '<div class="callout warn"><p><b>Syllabus note.</b> ' + L.syllabusNote + "</p></div>" : "") +
+      "</section>";
+
+    var body = cover + L.sections.map(function (s, i) {
+      return '<section class="panel" id="' + s.id + '"><h2>' + (i + 1) + ". " + s.title + "</h2>" + renderBlocks(s.blocks) + "</section>";
+    }).join("");
+
+    /* Formula sheet */
+    if (L.formulas && L.formulas.length) {
+      body += '<section class="panel" id="formula-sheet"><h2>Formula sheet</h2><div class="table-wrap"><table><thead><tr><th>Relation</th><th>What each symbol means</th></tr></thead><tbody>' +
+        L.formulas.map(function (f) { return "<tr><td>" + f.expr + "</td><td>" + f.meaning + "</td></tr>"; }).join("") +
+        "</tbody></table></div></section>";
+    }
+    if (L.mistakes && L.mistakes.length) {
+      body += '<section class="panel" id="mistakes"><h2>Common mistakes</h2><ul>' +
+        L.mistakes.map(function (m) { return "<li>" + m + "</li>"; }).join("") + "</ul></section>";
+    }
+    if (L.summary && L.summary.length) {
+      body += '<section class="panel" id="summary"><h2>Chapter summary</h2><ul>' +
+        L.summary.map(function (m) { return "<li>" + m + "</li>"; }).join("") + "</ul></section>";
+    }
+
+    /* Quiz with real answers */
+    if (L.quiz && L.quiz.length) {
+      body += '<section class="panel" id="self-check"><h2>Self-assessment</h2><p class="muted small">Choose one option. The explanation appears after you answer.</p>';
+      L.quiz.forEach(function (q, qi) {
+        body += '<div class="quiz" data-q="' + qi + '"><b>' + (qi + 1) + ". " + q.q + '</b><div class="opts">' +
+          q.options.map(function (o, oi) {
+            return '<button class="opt" type="button" data-i="' + oi + '">' + String.fromCharCode(65 + oi) + ". " + o + "</button>";
+          }).join("") + '</div><div class="feedback" role="status"></div></div>';
+      });
+      body += "</section>";
+    }
+
+    document.getElementById("lesson-body").innerHTML = body;
+
+    /* Header chips */
+    var chips = [
+      '<span class="chip info">' + (L.readMinutes || 20) + " min read</span>",
+      '<span class="chip">' + (L.sections.length) + " sections</span>",
+      '<span class="chip ok">Lesson published</span>'
+    ];
+    document.getElementById("meta").innerHTML = chips.join("");
+
+    /* TOC */
+    var tocItems = [{ id: "top-of-lesson", label: "Introduction" }];
+    L.sections.forEach(function (s, i) { tocItems.push({ id: s.id, label: (i + 1) + ". " + s.title }); });
+    if (L.formulas && L.formulas.length) tocItems.push({ id: "formula-sheet", label: "Formula sheet" });
+    if (L.mistakes && L.mistakes.length) tocItems.push({ id: "mistakes", label: "Common mistakes" });
+    if (L.summary && L.summary.length) tocItems.push({ id: "summary", label: "Chapter summary" });
+    if (L.quiz && L.quiz.length) tocItems.push({ id: "self-check", label: "Self-assessment" });
+    tocItems.push({ id: "my-progress", label: "Topic checklist" });
+    document.getElementById("toc").innerHTML = tocItems.map(function (t) {
+      return '<a href="#' + t.id + '">' + Esc(t.label) + "</a>";
+    }).join("");
+    Ax.scrollspy("#toc", "a");
+
+    /* Quiz behaviour: selecting shows correctness and the explanation. */
+    document.querySelectorAll(".quiz").forEach(function (qEl) {
+      var q = L.quiz[+qEl.dataset.q];
+      qEl.querySelectorAll(".opt").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var i = +btn.dataset.i, right = i === q.correct;
+          qEl.querySelectorAll(".opt").forEach(function (b) {
+            b.setAttribute("aria-pressed", "false");
+            b.classList.remove("correct", "wrong");
+          });
+          btn.setAttribute("aria-pressed", "true");
+          btn.classList.add(right ? "correct" : "wrong");
+          if (!right) {
+            var c = qEl.querySelector('.opt[data-i="' + q.correct + '"]');
+            if (c) c.classList.add("correct");
+          }
+          var fb = qEl.querySelector(".feedback");
+          fb.classList.toggle("bad", !right);
+          fb.textContent = (right ? "Correct. " : "Not quite — the correct answer is " + String.fromCharCode(65 + q.correct) + ". ") + q.why;
+        });
+      });
+    });
+
+    /* Topic checklist, keyed to the chapter topic map */
+    var checks = document.getElementById("checks");
+    (meta.lessons || []).forEach(function (topic, i) {
+      var key = Ax.topicKey(meta.id, i);
+      var label = document.createElement("label");
+      label.className = "check";
+      var box = document.createElement("input");
+      box.type = "checkbox";
+      box.checked = Ax.isDone(key);
+      var span = document.createElement("span");
+      span.textContent = topic;
+      if (box.checked) span.classList.add("done");
+      box.addEventListener("change", function () {
+        var ok = Ax.setDone(key, box.checked);
+        span.classList.toggle("done", box.checked);
+        document.getElementById("saved").textContent = ok
+          ? "Saved in this browser."
+          : "This browser blocked local storage, so the tick cannot be saved. Private-mode or blocked-storage settings cause this.";
+        paint();
+      });
+      label.append(box, span);
+      checks.append(label);
+    });
+
+    function paint() {
+      var t = Ax.totals(), m = t.per[meta.id] || { done: 0, total: (meta.lessons || []).length };
+      document.getElementById("progress-line").textContent = m.done + " of " + m.total + " topics ticked in this chapter";
+      document.getElementById("progress-fill").style.width = (m.total ? (m.done / m.total) * 100 : 0) + "%";
+    }
+    paint();
+
+    /* Prev / next within the subject */
+    var siblings = Ax.chapters().filter(function (c) { return c.subject === meta.subject; });
+    var at = siblings.map(function (c) { return c.id; }).indexOf(meta.id);
+    var prev = siblings[at - 1], next = siblings[at + 1];
+    function linkFor(c, dir) {
+      if (!c) return '<span class="small muted">' + (dir === "prev" ? "This is the first chapter in the subject." : "This is the last chapter in the subject.") + "</span>";
+      var href = c.status === "notes" && c.path ? "lesson.html?id=" + c.id : "chapter.html?id=" + c.id;
+      return '<a class="btn secondary small" href="' + href + '">' + (dir === "prev" ? "← " : "") + "Ch " + c.num + " · " + Esc(c.title) + (dir === "next" ? " →" : "") + "</a>";
+    }
+    document.getElementById("pager").innerHTML =
+      '<div class="btn-row" style="justify-content:space-between;margin-top:0">' + linkFor(prev, "prev") + linkFor(next, "next") + "</div>";
+
+    document.getElementById("print-btn").addEventListener("click", function () { window.print(); });
+  });
+})();
+</script>
+</body>
+</html>

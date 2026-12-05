@@ -1,0 +1,152 @@
+[
+[
+"Write pressure at depth h.",
+"p = p₀ + ρgh.",
+"1 mark."
+],
+[
+"State Pascal's law application.",
+"Hydraulic lift / brakes.",
+"1 mark."
+],
+[
+"Write Archimedes' buoyant force.",
+"F_b = ρV_displaced g.",
+"1 mark."
+],
+[
+"Give the viscous drag formula for a small sphere moving slowly through a fluid.",
+"Stokes' law: F = 6πηrv, valid when the flow around the sphere is streamline (low Reynolds number).",
+"1 mark."
+],
+[
+"Write terminal velocity formula.",
+"v_t = 2r²(ρ − σ)g/(9η).",
+"1 mark."
+],
+[
+"Write equation of continuity.",
+"A₁v₁ = A₂v₂.",
+"1 mark."
+],
+[
+"Write Bernoulli's equation.",
+"p + ½ρv² + ρgh = constant.",
+"1 mark."
+],
+[
+"Give the efflux speed from a tank hole at depth h.",
+"By Torricelli's law, v = √(2gh), independent of the liquid's density and the hole size (for a small hole).",
+"1 mark."
+],
+[
+"Write surface tension.",
+"Surface tension is the force per unit length along a liquid surface, T = F/l.",
+"1 mark."
+],
+[
+"Write excess pressure in a drop.",
+"Excess pressure inside a liquid drop with one surface: Δp = 2T/r.",
+"1 mark."
+],
+[
+"Pressure at 25 m depth in water. Take p₀ = 1.0 × 10⁵, ρ = 1000.",
+"p = 1.0 × 10⁵ + 1000 × 9.8 × 25 = 1.0 × 10⁵ + 2.45 × 10⁵ = 3.45 × 10⁵ Pa.",
+"1 mark for ρgh; 1 mark for sum."
+],
+[
+"Hydraulic lift areas 0.03 m² and 0.9 m²; input 150 N. Output?",
+"F₂ = 150 × 0.9/0.03 = 4500 N.",
+"1 mark for ratio; 1 mark for value."
+],
+[
+"Volume 8 × 10⁻⁴ m³ immersed in water — buoyant force?",
+"F_b = 1000 × 8 × 10⁻⁴ × 9.8 = 7.84 N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Sphere radius 0.8 mm, terminal speed 5 cm s⁻¹, η = 0.4 Pa·s — drag?",
+"F = 6π × 0.4 × 0.8 × 10⁻³ × 0.05 ≈ 3.0 × 10⁻⁴ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Pipe area 6 cm² at 2.5 m s⁻¹ narrows to 1.5 cm² — speed?",
+"v₂ = 6 × 2.5/1.5 = 10 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive p = p₀ + ρgh.",
+"Force balance on fluid element: Δp = ρgh; integrate from surface p = p₀.",
+"1 mark for balance; 2 marks for result."
+],
+[
+"Derive continuity A₁v₁ = A₂v₂.",
+"Equal volume flow per second through each section for incompressible fluid.",
+"1 mark for volume argument; 2 marks for result."
+],
+[
+"Soap bubble radius 1.5 mm, T = 0.03 — excess pressure?",
+"Δp = 4 × 0.03/(1.5 × 10⁻³) = 80 Pa.",
+"1 mark for factor 4; 1 mark for value."
+],
+[
+"State the viscous drag on a small sphere (Stokes' law).",
+"For a small sphere moving slowly through a viscous fluid: F = 6πηrv, valid in the streamline (low Reynolds number) regime.",
+"1 mark for substitutions; 2 marks for value."
+],
+[
+"Efflux from hole 1.8 m below surface — speed?",
+"v = √(2 × 9.8 × 1.8) = 5.94 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive Pascal law for a hydraulic press F2 = F1*A2/A1.",
+"Pressure transmitted undiminished: F1/A1 = F2/A2 -> F2 = F1*A2/A1.",
+"1 mark for undiminished pressure; 2 marks for force ratio."
+],
+[
+"A submarine hatch 0.6 m² at 200 m depth (seawater ρ = 1030). Force on hatch (gauge)?",
+"p = 1030 × 9.8 × 200 = 2.02 × 10⁶ Pa; F = pA = 1.21 × 10⁶ N.",
+"2 marks for pressure; 2 marks for force."
+],
+[
+"Steel ball radius 1 mm, ρ = 7800, falls in oil σ = 900, η = 0.7 — terminal velocity.",
+"v_t = 2 × (10⁻³)² × 6900 × 9.8/(9 × 0.7) ≈ 2.16 × 10⁻² m s⁻¹ ≈ 2.2 cm s⁻¹.",
+"2 marks for substitutions; 1 mark for value."
+],
+[
+"Water rises 6.0 cm in a capillary. Find radius. Take T = 0.072.",
+"r = 2T/(hρg) = 0.144/(0.06 × 1000 × 9.8) ≈ 2.45 × 10⁻⁴ m = 0.245 mm.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"Bernoulli: p₁ = 2.0 × 10⁵, v₁ = 4.0, v₂ = 8.0, same height, ρ = 1000 — p₂?",
+"p₂ = 2.0 × 10⁵ + 500(16 − 64) = 2.0 × 10⁵ − 2.4 × 10⁴ = 1.76 × 10⁵ Pa.",
+"2 marks for setup; 2 marks for value."
+],
+[
+"A 3 m³ helium balloon (ρ = 0.18) in air (ρ = 1.2). Net upward force ignoring envelope?",
+"F = (1.2 − 0.18) × 3 × 9.8 = 1.02 × 29.4 = 30.0 N upward.",
+"1 mark for density difference; 2 marks for force."
+],
+[
+"Mercury (θ = 140°, T = 0.46, ρ = 13600) in 0.5 mm capillary — change?",
+"h = 2 × 0.46 × cos140°/(0.5 × 10⁻³ × 13600 × 9.8) ≈ −2.1 cm — depressed.",
+"1 mark for sign; 2 marks for value."
+],
+[
+"Copper cube (density 8900) side 5 cm floats? — will it float in water?",
+"No — density 8900 > 1000, so it sinks.",
+"1 mark for comparison; 1 mark for conclusion."
+],
+[
+"Read the situation and answer all parts. A water storage tank has its free surface 15 m above a house. A tap at the house is connected by a pipe. Take g = 9.8. (a) Maximum pressure at the tap if closed. (b) If the tap is open and water exits at 12 m below the surface, efflux speed. (c) If the pipe narrows from 2.0 cm² to 0.5 cm², speed change. (d) Explain why the actual efflux speed is less than Torricelli's prediction.",
+"(a) p = p₀ + ρgh = 1.0 × 10⁵ + 1000 × 9.8 × 15 = 2.47 × 10⁵ Pa (absolute); gauge 1.47 × 10⁵ Pa. (b) v = √(2 × 9.8 × 12) = 15.3 m s⁻¹. (c) v₂ = 2.0 × v₁/0.5 = 4v₁ — speed quadruples. (d) Viscosity and turbulence dissipate energy, and the hole/contraction losses reduce the ideal speed; Torricelli assumes non-viscous, streamline flow.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A capillary tube of radius 0.3 mm dipped in water (T = 0.072, θ = 0, ρ = 1000). (a) Rise height. (b) If the tube length above the liquid surface is only 2.5 cm, what happens? (c) What angle of contact would make the rise exactly 2.5 cm? (d) If the same tube is used with a liquid of half the surface tension and same θ, how does the rise change?",
+"(a) h = 2 × 0.072/(0.3 × 10⁻³ × 1000 × 9.8) ≈ 0.049 m = 4.9 cm. (b) Meniscus adjusts curvature (θ increases) so rise equals 2.5 cm; no overflow. (c) cosθ′ = h rρg/(2T) = 0.025 × 0.3 × 10⁻³ × 1000 × 9.8/(2 × 0.072) ≈ 0.510, θ′ ≈ 59°. (d) h ∝ T, so halving T halves the rise to about 2.45 cm.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"Write linear expansion Delta L formula.",
+"Delta L = alpha L0 Delta T.",
+"1 mark."
+],
+[
+"Give the approximate volume expansion coefficient of a liquid.",
+"beta ≈ 3 alpha for an isotropic solid; for a liquid use beta = (1/V)(dV/dT), typically measured directly.",
+"1 mark."
+],
+[
+"Write specific heat Q formula.",
+"Q = m c Delta T.",
+"1 mark."
+],
+[
+"Write latent heat Q formula.",
+"Latent heat: Q = mL, the heat per unit mass absorbed or released during a change of state at constant temperature.",
+"1 mark."
+],
+[
+"Write conduction H formula.",
+"H = k A (theta1 - theta2)/d.",
+"1 mark."
+],
+[
+"Write Stefan law P.",
+"P = sigma T^4 per unit area (blackbody).",
+"1 mark."
+],
+[
+"Write Wien law.",
+"lambda_max T = b.",
+"1 mark."
+],
+[
+"Write Newton cooling.",
+"d theta/dt = -k(theta - theta_0).",
+"1 mark."
+],
+[
+"Give the approximate volume expansion coefficient of a solid.",
+"gamma ≈ 3 alpha, since each of the three linear dimensions expands by alpha Delta T.",
+"1 mark."
+],
+[
+"What does emissivity e = 1 mean?",
+"Ideal blackbody.",
+"1 mark."
+],
+[
+"Steel (alpha = 1.2 × 10⁻⁵) 8 m rail heated 10 °C to 38 °C — expansion?",
+"Delta T = 28; Delta L = 1.2 × 10⁻⁵ × 8 × 28 = 2.69 × 10⁻³ m ≈ 2.7 mm.",
+"1 mark Delta T; 2 marks value."
+],
+[
+"0.5 kg water (c = 4186) cooled 80 °C to 25 °C — heat released?",
+"Q = 0.5 × 4186 × 55 = 115115 J ≈ 115 kJ.",
+"1 mark substitutions; 1 mark value."
+],
+[
+"0.2 kg water at 100 °C boiled to steam at 100 °C. L_v = 2.26 × 10⁶ — heat?",
+"Q = 0.2 × 2.26 × 10⁶ = 4.52 × 10⁵ J.",
+"1 mark formula; 1 mark value."
+],
+[
+"Slab k = 0.4, A = 3 m², d = 0.15 m, Delta theta = 40 K — H?",
+"H = 0.4 × 3 × 40/0.15 = 320 W.",
+"1 mark formula; 1 mark value."
+],
+[
+"Body cools 90 °C to 70 °C in 7 min, surroundings 25 °C — k?",
+"Avg excess = 55 °C; k = 20/(7 × 55) ≈ 0.0519 min⁻¹.",
+"2 marks avg; 2 marks k."
+],
+[
+"Derive why maximum density of water at 4 °C matters.",
+"Below 4 °C water expands on cooling, so coldest water stays on top and freezes first; aquatic life survives below.",
+"1 mark behaviour; 2 marks consequence."
+],
+[
+"Derive C_p > C_v for ideal gas.",
+"Constant pressure: heat does expansion work too, so more heat per degree than constant volume.",
+"1 mark work argument; 2 marks inequality."
+],
+[
+"Derive H inversely proportional to d.",
+"Conduction path longer -> more resistance -> lower H at same Delta theta.",
+"1 mark resistance; 2 marks inverse relation."
+],
+[
+"Derive radiated power ratio at T and 2T.",
+"P ratio = (2T)^4/T^4 = 16.",
+"1 mark T^4; 2 marks factor 16."
+],
+[
+"Blackbody at 3000 K — lambda_max? b = 2.9 × 10⁻³.",
+"lambda_max = 2.9 × 10⁻³/3000 ≈ 9.7 × 10⁻⁷ m = 970 nm (near infrared).",
+"1 mark formula; 2 marks value."
+],
+[
+"Derive why coolant should have high specific heat.",
+"For a given power and mass flow, Delta T = P/(m_dot c); high c means smaller temperature rise and more heat carried per degree.",
+"1 mark relation; 2 marks conclusion."
+],
+[
+"A 1 kW heater heats 1 kg water 20 °C to 100 °C. c = 4186, no loss — time?",
+"Q = 1 × 4186 × 80 = 334880 J; t = 334880/1000 = 335 s ≈ 5.6 min.",
+"2 marks Q; 2 marks t."
+],
+[
+"0.15 kg steam at 100 °C condensed and cooled to 30 °C — heat released? L_v = 2.26 × 10⁶, c = 4186.",
+"Q = m L_v + m c Delta T = 0.15 × 2.26 × 10⁶ + 0.15 × 4186 × 70 = 339000 + 43953 = 382953 J ≈ 3.83 × 10⁵ J.",
+"2 marks terms; 2 marks Q."
+],
+[
+"Glass window 2.5 m², k = 1.0, d = 3 mm, inside 22 °C outside −8 °C — H?",
+"H = 1.0 × 2.5 × 30/0.003 = 25000 W = 25 kW.",
+"2 marks substitutions; 1 mark H."
+],
+[
+"Two slabs series: R1 = 0.02 K/W, R2 = 0.08 K/W, Delta theta total 40 K — H?",
+"H = Delta theta/(R1 + R2) = 40/0.10 = 400 W.",
+"2 marks add R; 2 marks H."
+],
+[
+"A metal sphere surface 0.05 m² at 800 K, e = 0.6 — radiated power? Take sigma = 5.67 × 10⁻⁸.",
+"P = 0.6 × 5.67 × 10⁻⁸ × 0.05 × (800)⁴ ≈ 0.6 × 5.67 × 10⁻⁸ × 0.05 × 4.096 × 10¹¹ ≈ 699 W ≈ 700 W.",
+"3 marks substitutions; 2 marks P."
+],
+[
+"Water capillary T = 0.072, theta = 0, r = 0.3 mm — h? rho = 1000, g = 9.8.",
+"h = 0.144/(0.3 × 10⁻³ × 1000 × 9.8) ≈ 0.049 m = 4.9 cm.",
+"2 marks substitutions; 1 mark h."
+],
+[
+"Mercury theta = 140°, T = 0.46, rho = 13600, r = 0.3 mm — h?",
+"h = 2 × 0.46 × cos 140°/(0.3 × 10⁻³ × 13600 × 9.8) ≈ −3.5 cm (depressed).",
+"2 marks value; 1 mark sign."
+],
+[
+"Read situation and answer all parts. A copper calorimeter mass 0.2 kg (c = 385) holds 0.5 kg water at 22 °C. A 0.4 kg brass sphere (c = 380) at 200 °C is dropped in. No heat loss. Take c_water = 4186. (a) Final T. (b) Heat gained by water. (c) Heat lost by sphere. (d) If some steam escaped during heating of sphere before dropping, effect on measured final T?",
+"(a) Cold capacity = 0.2 × 385 + 0.5 × 4186 = 77 + 2093 = 2170 J/K. Hot = 0.4 × 380 = 152 J/K. 152(200 − T) = 2170(T − 22) → 30400 − 152T = 2170T − 47740 → T = 78140/2322 ≈ 33.7 °C. (b) Q_water = 0.5 × 4186 × (33.7 − 22) ≈ 24490 J. (c) Q_sphere = 152 × (200 − 33.7) ≈ 25280 J — close to calorimeter+water gain (calorimeter also absorbed: 77 × 11.7 ≈ 900 J; total cold ≈ 25390 J, matches within rounding). (d) If sphere lost energy as steam/oxidation or cooled in air before dropping, it would arrive cooler than assumed, so measured final T lower than expected for its initial temperature.",
+"3 marks (a); 3 marks (b); 3 marks (c); 3 marks (d)."
+],
+[
+"Read situation and answer all parts. A wall of firebrick k = 1.0, area 12 m², thickness 0.3 m separates furnace at 800 °C from room at 25 °C. (a) Heat loss rate. (b) Energy per hour. (c) If a 0.05 m insulating layer (k = 0.05) added to room side, compare total resistance. (d) Why steady-state assumption matters for H formula.",
+"(a) H = 1.0 × 12 × 775/0.3 = 31000 W = 31 kW. (b) E = 31000 × 3600 = 1.116 × 10⁸ J ≈ 112 MJ per hour. (c) Wall R = 0.3/(1.0 × 12) = 0.025 K/W; insulation R = 0.05/(0.05 × 12) = 0.0833 K/W — insulation ~3.3× wall resistance, cuts heat flow to ~1/4.3 of original. (d) H = kA Delta theta/d applies only when temperatures at all points fixed in time; during warm-up H varies.",
+"3 marks (a); 3 marks (b); 3 marks (c); 3 marks (d)."
+]
+]

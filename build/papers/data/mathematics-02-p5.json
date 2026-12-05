@@ -1,0 +1,152 @@
+[
+[
+"If A = {1, 2, 3, 4}, how many elements does A × A have?",
+"16, since n(A × A) = 4 × 4.",
+"1 mark."
+],
+[
+"Find the range of f(x) = 7.",
+"{7}. The function is constant, so every input gives the same output 7 and the range contains that single value.",
+"1 mark."
+],
+[
+"Evaluate [−2.5] and [2.5].",
+"[−2.5] = −3 and [2.5] = 2, so their sum is −1, though the question asks only the two values.",
+"1 mark for both."
+],
+[
+"State the domain of f(x) = 1/√x.",
+"(0, ∞): the root needs x ≥ 0 and the denominator needs x ≠ 0.",
+"1 mark."
+],
+[
+"If f(x) = x² and g(x) = 3x, find (g ∘ f)(2).",
+"f(2) = 4 and g(4) = 12.",
+"1 mark."
+],
+[
+"Define a one-one function in one sentence.",
+"A function in which different inputs always give different outputs.",
+"1 mark."
+],
+[
+"What is the value of f(−1) when f(x) = x³ − x?",
+"0, because f(−1) = (−1)³ − (−1) = −1 + 1 = 0. The point (−1, 0) lies on the graph and is one of its x-intercepts.",
+"1 mark."
+],
+[
+"Is the relation {(1, 2), (1, 3)} a function? Why?",
+"No, because the input 1 has two images, 2 and 3.",
+"1 mark."
+],
+[
+"Write the range of f(x) = 2ˣ.",
+"(0, ∞). As the exponent grows the value grows without bound, and as it falls the value approaches 0 without ever reaching it, so 0 is excluded.",
+"1 mark."
+],
+[
+"Find the domain of f(x) = √(x − 2) + √(2 − x).",
+"Both roots must be defined, so x ≥ 2 and x ≤ 2, giving the single value x = 2. The domain is {2}.",
+"1 mark for the two conditions; 1 mark for {2}."
+],
+[
+"Explain how to read the range of a function from its graph.",
+"Look at the vertical extent of the graph: the range is the set of y-values the curve actually reaches. Gaps in the y-direction are excluded, and asymptotes mark values approached but never attained.",
+"1 mark for the vertical reading; 1 mark for the treatment of gaps and asymptotes."
+],
+[
+"Find the domain of f(x) = (x − 1)/(x² − 5x + 6).",
+"Factorising the denominator gives (x − 2)(x − 3), so the domain is R − {2, 3}.",
+"1 mark for factorising; 1 mark for the domain."
+],
+[
+"If f(x) = 2x and g(x) = x − 5, find (f ∘ g)(x) and (g ∘ f)(x).",
+"(f ∘ g)(x) = 2(x − 5) = 2x − 10 and (g ∘ f)(x) = 2x − 5. They differ, confirming that composition is not commutative.",
+"1 mark for each; 1 mark for the comment."
+],
+[
+"Show that the relation R = {(1, 1), (2, 2), (3, 3)} on {1, 2, 3} is an equivalence relation.",
+"Reflexive: all three diagonal pairs are present. Symmetric: every pair is its own reverse. Transitive: the only possible compositions are a R a with a R a, giving a R a, which is present.",
+"1 mark for each property."
+],
+[
+"Find the value of x for which |2x − 6| = 4.",
+"2x − 6 = 4 gives x = 5, and 2x − 6 = −4 gives x = 1. Both check: |4| = 4 and |−4| = 4.",
+"1 mark for each solution; 1 mark for the check."
+],
+[
+"Let f(x) = 3x − 1. Find f⁻¹ and verify both compositions return the identity.",
+"Set y = 3x − 1, so x = (y + 1)/3 and f⁻¹(x) = (x + 1)/3. Then f(f⁻¹(x)) = 3(x + 1)/3 − 1 = x and f⁻¹(f(x)) = (3x − 1 + 1)/3 = x.",
+"1 mark for the inverse; 1 mark for each verification."
+],
+[
+"Find the range of f(x) = x² + 6x + 5.",
+"Completing the square gives (x + 3)² − 4, so the minimum is −4 and the range is [−4, ∞).",
+"1 mark for completing the square; 1 mark for the vertex; 1 mark for the range."
+],
+[
+"Show that f : R → R, f(x) = x⁵ + 1 is bijective.",
+"One-one: a⁵ + 1 = b⁵ + 1 gives a⁵ = b⁵, and since the fifth power is strictly increasing, a = b. Onto: for b ∈ R take a = (b − 1)^(1/5), which is real, and f(a) = b. So f is bijective.",
+"1 mark for one-one; 2 marks for onto; 1 mark for bijective."
+],
+[
+"Find the domain of f(x) = √(9 − x²)/(x − 1).",
+"The root needs 9 − x² ≥ 0, so −3 ≤ x ≤ 3. The denominator excludes x = 1. The domain is [−3, 1) ∪ (1, 3].",
+"1 mark for the root's interval; 1 mark for excluding 1; 1 mark for the correct brackets."
+],
+[
+"Determine whether the function f(x) = 1/x on R − {0} is one-one and onto as a function to R − {0}.",
+"One-one: 1/a = 1/b gives a = b. Onto: for any b ≠ 0 take a = 1/b, which is non-zero and satisfies f(a) = b. Hence f is a bijection of R − {0} onto itself, and it is its own inverse.",
+"1 mark for one-one; 2 marks for onto; 1 mark for the self-inverse remark."
+],
+[
+"Find the range of f(x) = x/(x + 1).",
+"Let y = x/(x + 1). Then y(x + 1) = x, so x(y − 1) = −y and x = y/(1 − y). This is real for every y ≠ 1, so the range is R − {1}.",
+"1 mark for solving; 1 mark for the exclusion; 1 mark for the range."
+],
+[
+"Let f(x) = √(x + 4) and g(x) = x² − 4. Find f ∘ g and g ∘ f with their domains, and show they are different.",
+"(f ∘ g)(x) = √(x² − 4 + 4) = √(x²) = |x|, with domain R. (g ∘ f)(x) = (√(x + 4))² − 4 = x, but the inner root needs x ≥ −4, so its domain is [−4, ∞). The rules differ — |x| against x — and so do the domains.",
+"1 mark for each composite; 1 mark for each domain; 1 mark for the comparison."
+],
+[
+"Define a relation R on R by a R b when a² + b² = 25. Find the domain and range, and show R is symmetric but not reflexive.",
+"The first entries satisfy a² ≤ 25, so the domain is [−5, 5]; the range is the same by symmetry of the equation. Symmetric: the equation is unchanged when a and b are swapped. Not reflexive: a² + a² = 25 fails for most reals, for instance 0 R 0 would need 0 = 25.",
+"2 marks for the domain and range; 1 mark for symmetry; 2 marks for the reflexivity counterexample."
+],
+[
+"Find the domain and range of f(x) = √(x² − 4x + 3).",
+"Factorising the quadratic gives (x − 1)(x − 3), which is non-negative for x ≤ 1 or x ≥ 3. On that domain the inside takes all values in [0, ∞), so the range is [0, ∞).",
+"2 marks for the domain; 2 marks for the range; 1 mark for the reasoning."
+],
+[
+"A function f satisfies f(x + 1) = 2f(x) and f(0) = 3. Find f(1), f(2), f(3) and conjecture a formula, then verify it satisfies both conditions.",
+"f(1) = 2(3) = 6, f(2) = 12, f(3) = 24. The pattern suggests f(x) = 3·2ˣ. Check: f(0) = 3·1 = 3, and f(x + 1) = 3·2^(x+1) = 2(3·2ˣ) = 2f(x). Both conditions hold, and the values agree with the recursion.",
+"1 mark for each of the three values; 2 marks for the conjecture; 2 marks for the verification."
+],
+[
+"Let f(x) = 2x + 3 for x < 1 and f(x) = x² − 2 for x ≥ 1. (a) Find f(0), f(1) and f(−2). (b) Find the range. (c) Decide whether f is one-one and justify.",
+"(a) f(0) = 3, f(1) = −1 and f(−2) = −1. (b) For x < 1 the values are (−∞, 5); for x ≥ 1 they are [−1, ∞). The union is R. (c) f is not one-one: f(−2) = −1 = f(1) while −2 ≠ 1.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Show that f(x) = (2x + 5)/(x − 2) is one-one on its domain and find its range.",
+"Domain R − {2}. If (2a + 5)(b − 2) = (2b + 5)(a − 2) then 2ab − 4a + 5b − 10 = 2ab − 4b + 5a − 10, giving −9a + 9b = 0, so a = b. For the range, y(x − 2) = 2x + 5 gives x(y − 2) = 2y + 5, so x = (2y + 5)/(y − 2), which exists for every y ≠ 2. The range is R − {2}.",
+"2 marks for one-one; 2 marks for solving for x; 2 marks for the range."
+],
+[
+"Explain why every bijection between finite sets of different sizes is impossible, and compute the number of bijections between two 4-element sets.",
+"A bijection is one-one and onto. One-one forces the co-domain to be at least as large as the domain, and onto forces it to be at most as large, so the sizes must be equal. For equal 4-element sets, the first input has 4 choices of image, the second 3, then 2 and 1, giving 4! = 24 bijections.",
+"2 marks for the size argument; 2 marks for the counting; 2 marks for the conclusion."
+],
+[
+"Read the situation and answer all parts. A cylindrical tank is filled so that the water height after t minutes is h(t) = 2t + 1 cm, and the volume is V(h) = 400h cm³ for this tank. (a) Write V as a function of t. (b) Find the volume at t = 0 and t = 5 minutes. (c) State the domain for a filling that runs for 10 minutes. (d) Explain the physical meaning of the composite and why the order cannot be reversed.",
+"(a) V(t) = 400(2t + 1) = 800t + 400. (b) V(0) = 400 cm³ and V(5) = 4400 cm³. (c) [0, 10], since the filling stops at 10 minutes. (d) The composite answers 'how much water is in the tank after t minutes'. Reversing the order would mean feeding a volume into the height rule, which is not defined that way and would not describe the same physical process.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A student's marks are mapped to a grade by the rule g(m) = A for m ≥ 90, B for 75 ≤ m < 90, C for 60 ≤ m < 75 and D below 60. (a) Find g(93), g(75) and g(59). (b) State the domain and range of g. (c) Explain why g is a function but not one-one. (d) Explain how a student could be given a one-one version of the same information.",
+"(a) g(93) = A, g(75) = B (the boundary belongs to B because of the ≤ there) and g(59) = D. (b) The domain is [0, 100] if marks are bounded, and the range is {A, B, C, D}. (c) Each mark gives exactly one grade, so g is a function; but many marks share each grade, so it is not one-one. (d) A one-one version would have to report the mark itself rather than the grade, since only then does each output come from a single input.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

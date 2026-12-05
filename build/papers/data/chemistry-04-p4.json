@@ -30,8 +30,8 @@
     "1 mark for the expression."
   ],
   [
-    "Using the elementary molecular-orbital description, classify O2+ as paramagnetic or diamagnetic.",
-    "It is paramagnetic in the standard Class XI MO description.",
+    "Using the elementary molecular-orbital description, classify N2 as paramagnetic or diamagnetic.",
+    "N₂ is diamagnetic in its ground state because all occupied molecular orbitals contain paired electrons.",
     "1 mark for the correct magnetic behaviour."
   ],
   [
@@ -120,8 +120,8 @@
     "2 marks for hybridisation; 2 marks for geometry; 1 mark for model description."
   ],
   [
-    "Apply molecular orbital theory to determine the bond order and magnetic behaviour of the oxygen molecular cation, O2+.",
-    "The standard MO filling gives O₂⁺ 2.5 bond order and paramagnetic behaviour. The bond order is obtained from ½(N_b − N_a); magnetic behaviour follows from whether any occupied molecular orbital contains unpaired electrons.",
+    "Apply molecular orbital theory to determine the bond order and magnetic behaviour of nitrogen, N2.",
+    "The standard MO filling for N₂ gives eight bonding electrons and two antibonding electrons. Bond order = ½(8 − 2) = 3. All occupied orbitals are paired, so N₂ is diamagnetic.",
     "2 marks for correct MO filling/conclusion; 1 mark for bond order; 1 mark for magnetic result; 1 mark for reasoning."
   ],
   [
@@ -130,8 +130,8 @@
     "2 marks for bonding distinction; 2 marks for solid/molten conductivity; 2 marks for appropriate comparison."
   ],
   [
-    "Compare the MO bond order and magnetic behaviour of O2+ with those of H2.",
-    "For O₂⁺, the standard bond order is 2.5 and it is paramagnetic. H₂ has two electrons in the bonding σ1s orbital and none in σ*1s, so its bond order is 1 and it is diamagnetic. The difference follows from the different occupation of bonding and antibonding orbitals.",
+    "Compare the MO bond order and magnetic behaviour of N2 with those of H2.",
+    "N₂ has bond order 3 and is diamagnetic. H₂ has bond order 1 and is also diamagnetic because its two electrons are paired in σ1s. Both are diamagnetic, but N₂ has the higher bond order and a stronger, shorter bond.",
     "2 marks for ${v.di}; 2 marks for H₂; 2 marks for comparison."
   ],
   [
@@ -145,8 +145,8 @@
     "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
   ],
   [
-    "CASE STUDY 2 — Molecular orbitals. A student studies O2+ and H2. (a) State the MO bond-order formula. (b) Give the bond order of O2+. (c) State its magnetic behaviour. (d) Give the bond order of H2. (e) State the magnetic behaviour of H2. (f) Explain what a zero MO bond order predicts in the simple model.",
-    "(a) BO = ½(N_b − N_a). (b) O₂⁺ has bond order 2.5. (c) It is paramagnetic. (d) H₂ has bond order 1. (e) H₂ is diamagnetic because both electrons are paired in σ1s. (f) Zero bond order means bonding and antibonding contributions cancel in the simple MO model, so no stable ordinary bond is predicted by that model.",
+    "CASE STUDY 2 — Molecular orbitals. A student studies N2 and H2. (a) State the MO bond-order formula. (b) Give the bond order of N2. (c) State its magnetic behaviour. (d) Give the bond order of H2. (e) State the magnetic behaviour of H2. (f) Explain what a zero MO bond order predicts in the simple model.",
+    "(a) BO = ½(N_b − N_a). (b) N₂ has bond order 3. (c) It is diamagnetic because all occupied molecular orbitals are paired. (d) H₂ has bond order 1. (e) H₂ is diamagnetic because both electrons are paired in σ1s. (f) Zero bond order means bonding and antibonding contributions cancel in the simple MO model, so no stable ordinary bond is predicted by that model.",
     "Award 2 marks for each part (a)–(f), with credit for formula, both bond orders, both magnetic conclusions and the meaning of zero bond order."
   ]
 ]

@@ -1,0 +1,152 @@
+[
+[
+"Name the three types of stress.",
+"Tensile, compressive and shear stress.",
+"1 mark."
+],
+[
+"What is the elastic limit?",
+"The greatest stress up to which the body fully recovers its shape when unloaded.",
+"1 mark."
+],
+[
+"Write the unit of bulk modulus.",
+"Pascal (Pa), same as pressure.",
+"1 mark."
+],
+[
+"What does a large Young's modulus mean?",
+"The material is stiff — it stretches little under a given load.",
+"1 mark."
+],
+[
+"Write shear strain for small deformation.",
+"Shear angle in radians, Δx/L.",
+"1 mark."
+],
+[
+"Do liquids resist volume change?",
+"Yes — they have a large bulk modulus, though less than solids.",
+"1 mark."
+],
+[
+"Write energy density in terms of Y and strain.",
+"½Y(strain)².",
+"1 mark."
+],
+[
+"What happens beyond the yield point?",
+"Permanent (plastic) deformation occurs.",
+"1 mark."
+],
+[
+"Write Poisson's ratio symbol.",
+"Poisson's ratio is written with the Greek letter sigma, σ, defined as minus the ratio of lateral strain to longitudinal strain.",
+"1 mark."
+],
+[
+"Which has larger bulk modulus: water or air?",
+"Water — air is far more compressible.",
+"1 mark."
+],
+[
+"A wire of length 4.0 m, area 4.0 mm², stretches 1.0 mm under 8 kg. Find stress and Y. g = 9.8.",
+"Stress = 78.4/(4.0 × 10⁻⁶) = 1.96 × 10⁷ Pa. Y = FL/(AΔL) = (78.4 × 4.0)/(4.0 × 10⁻⁶ × 10⁻³) = 7.84 × 10¹⁰ Pa.",
+"1 mark for stress; 2 marks for Y."
+],
+[
+"Find the extension of a 3.0 m aluminium wire, area 1.5 mm², under 6 kg load. Take Y = 7 × 10¹⁰ Pa.",
+"ΔL = (6 × 9.8 × 3.0)/(1.5 × 10⁻⁶ × 7 × 10¹⁰) = 1.68 × 10⁻³ m = 1.68 mm.",
+"1 mark for substitutions; 2 marks for value."
+],
+[
+"A 10 litre water sample is compressed by 4 × 10⁶ Pa. B = 2.2 × 10⁹ Pa. Find ΔV.",
+"ΔV = −pV/B = −(4 × 10⁶ × 10⁻²)/(2.2 × 10⁹) = −1.8 × 10⁻⁵ m³ = −18 cm³.",
+"1 mark for conversions; 2 marks for value."
+],
+[
+"Explain why steel is preferred over rubber for a bridge support cable.",
+"Steel's much larger Y means far less stretch under the same load, so sag and deformation stay small.",
+"1 mark for Y contrast; 1 mark for consequence."
+],
+[
+"A wire under load has stress 4.0 × 10⁷ Pa and Y = 2.0 × 10¹¹ Pa. Find energy density.",
+"Energy density = stress²/2Y = (1.6 × 10¹⁵)/(4.0 × 10¹¹) = 4.0 × 10³ J m⁻³.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Derive compressibility k = 1/B and state its meaning.",
+"Compressibility is fractional volume decrease per unit pressure; k = −(1/V)(ΔV/p) = 1/B.",
+"1 mark for definition; 2 marks for meaning."
+],
+[
+"A wire of area 2.0 mm² and length 3.0 m is stretched by 0.60 mm under 12 kg. Find Y and energy stored. g = 9.8.",
+"Y = (12 × 9.8 × 3.0)/(2.0 × 10⁻⁶ × 0.60 × 10⁻³) = 2.94 × 10¹¹ Pa. U = ½ × 117.6 × 0.60 × 10⁻³ = 0.035 J.",
+"2 marks for Y; 2 marks for U."
+],
+[
+"A material has Poisson's ratio 0.25. Under longitudinal strain 4 × 10⁻⁴, find lateral strain.",
+"Lateral strain = −0.25 × 4 × 10⁻⁴ = −1 × 10⁻⁴ — diameter decreases by 0.01%.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Explain qualitatively why a crane cable must have high breaking stress rather than just high Y.",
+"Y controls stretch; breaking stress controls the maximum load before snapping. A cable must not break under the working load with a safety margin.",
+"2 marks for distinction; 2 marks for reason."
+],
+[
+"A rubber cord of length 2.0 m stretches 20 cm under load. Is Hooke's law likely valid over this stretch?",
+"Strain = 0.10 = 10%, far beyond typical proportional-limit strains (~10⁻³), so Hooke's law is not expected to hold throughout.",
+"1 mark for strain size; 2 marks for judgement."
+],
+[
+"A wire is loaded and unloaded repeatedly within the elastic limit. What happens to its length after each unloading?",
+"It returns to its original length each time — elastic deformation is fully recoverable within the limit.",
+"1 mark for answer; 1 mark for reason."
+],
+[
+"A column of concrete area 0.5 m² supports 2.0 × 10⁵ kg. Find compressive stress and compare with concrete's typical breaking stress ~2 × 10⁷ Pa.",
+"Stress = (2.0 × 10⁵ × 9.8)/0.5 = 3.92 × 10⁶ Pa, below 2 × 10⁷ Pa — safe against crushing with margin ~5.",
+"2 marks for stress; 2 marks for comparison."
+],
+[
+"Derive energy U = ½FΔL for a wire obeying Hooke's law.",
+"Force rises linearly 0 → F as extension 0 → ΔL, so average force F/2; work = ½FΔL = stored energy.",
+"2 marks for linear force argument; 2 marks for result."
+],
+[
+"A wire stretches ΔL under load F. If both load and length are doubled (same A, Y), find new extension.",
+"ΔL ∝ FL, so (2F)(2L) gives 4ΔL — four times.",
+"2 marks for scaling; 2 marks for factor."
+],
+[
+"Two rods, steel and lead, equal dimensions, equal compressive loads. Lead compresses more — explain.",
+"Lead's Y (~1.6 × 10¹⁰ Pa) is below steel's (~2 × 10¹¹ Pa), so ΔL = FL/(AY) is larger for lead.",
+"2 marks for Y contrast; 2 marks for conclusion."
+],
+[
+"A steel wire 6.0 m long, area 2.5 mm², carries 25 kg. Take Y = 2.0 × 10¹¹ Pa. Find extension, strain, stress and energy.",
+"Stress = 245/(2.5 × 10⁻⁶) = 9.8 × 10⁷ Pa; strain = 4.9 × 10⁻⁴; ΔL = 2.94 × 10⁻³ m = 2.9 mm; U = ½ × 245 × 2.94 × 10⁻³ = 0.36 J.",
+"2 marks for stress/strain; 2 marks for ΔL; 1 mark for U."
+],
+[
+"A liquid of volume 3 × 10⁻³ m³ under pressure 1.5 × 10⁷ Pa shows ΔV = −2 × 10⁻⁶ m³. Find B.",
+"B = −p/(ΔV/V) = −1.5 × 10⁷/(−2 × 10⁻⁶/3 × 10⁻³) = 2.25 × 10¹⁰ Pa.",
+"1 mark for strain; 2 marks for B."
+],
+[
+"A wire of radius r and length L stretches ΔL under load F. If radius is doubled (same L, F, Y), what happens to ΔL?",
+"A becomes 4A, so ΔL becomes ΔL/4 — one quarter.",
+"1 mark for area scaling; 2 marks for result."
+],
+[
+"Read the situation and answer all parts. A steel wire of length 4.0 m and diameter 2.0 mm carries an 8 kg load. Take Y = 2.0 × 10¹¹ Pa, g = 9.8 m s⁻². (a) Stress. (b) Strain. (c) Extension. (d) Energy stored. (e) If the same load is carried by a copper wire of identical dimensions, compare the extension.",
+"(a) A = π(1.0 × 10⁻³)² = 3.14 × 10⁻⁶ m²; stress = 78.4/3.14 × 10⁻⁶ = 2.5 × 10⁷ Pa. (b) strain = 2.5 × 10⁷/2.0 × 10¹¹ = 1.25 × 10⁻⁴. (c) ΔL = 1.25 × 10⁻⁴ × 4.0 = 5.0 × 10⁻⁴ m = 0.50 mm. (d) U = ½ × 78.4 × 5.0 × 10⁻⁴ = 0.020 J. (e) ΔL_cu/ΔL_st = Y_st/Y_cu = 2.0/1.1 ≈ 1.82, so copper stretches 1.82 times more, about 0.91 mm.",
+"3 marks each for (a)–(d); 3 marks for (e)."
+],
+[
+"Read the situation and answer all parts. A solid rubber ball of volume 2.0 × 10⁻³ m³ is placed in a press exerting pressure 8 × 10⁵ Pa. Take B_rubber ≈ 2 × 10⁹ (estimate). (a) Fractional volume change. (b) New volume. (c) If instead it were steel (B = 1.6 × 10¹¹ Pa), compare volume changes. (d) Explain why rubber balls deform noticeably under squeeze while steel balls do not.",
+"(a) ΔV/V = −8 × 10⁵/2 × 10⁹ = −4 × 10⁻⁴. (b) V′ = 2.0 × 10⁻³ × (1 − 4 × 10⁻⁴) ≈ 1.9992 × 10⁻³ m³. (c) Steel: ΔV/V = −8 × 10⁵/1.6 × 10¹¹ = −5 × 10⁻⁶, 80 times smaller than rubber. (d) Rubber's bulk modulus is ~80 times smaller than steel's, so the same pressure produces ~80 times larger fractional volume change — rubber squeezes visibly, steel does not.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

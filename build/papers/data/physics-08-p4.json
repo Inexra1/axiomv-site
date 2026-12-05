@@ -1,0 +1,152 @@
+[
+[
+"What is tensile stress?",
+"Forces pulling a body apart; stress = F/A on the cross-section.",
+"1 mark."
+],
+[
+"What is the proportional limit?",
+"The greatest stress up to which stress is proportional to strain (Hooke's law holds).",
+"1 mark."
+],
+[
+"Write the unit of strain.",
+"None — strain is dimensionless.",
+"1 mark."
+],
+[
+"What does a small Young's modulus indicate?",
+"A compliant, easily stretched material (e.g. rubber).",
+"1 mark."
+],
+[
+"Write the definition of bulk modulus.",
+"B = −p/(ΔV/V).",
+"1 mark."
+],
+[
+"What does compressibility measure?",
+"Fractional volume decrease per unit increase in pressure.",
+"1 mark."
+],
+[
+"Why does a fluid have no shear modulus?",
+"It flows under static shear instead of resisting it.",
+"1 mark."
+],
+[
+"What does Poisson's ratio compare?",
+"Lateral strain with longitudinal strain.",
+"1 mark."
+],
+[
+"Write elastic energy in a wire.",
+"The elastic energy stored in a stretched wire is U = ½FΔL, equal to the work done by the stretching force (average force F/2 times extension ΔL).",
+"1 mark."
+],
+[
+"Name the failure point on the stress–strain curve.",
+"The breaking point (fracture stress).",
+"1 mark."
+],
+[
+"A wire of area 5.0 mm² under 10 kg load — stress?",
+"Stress = 98/(5.0 × 10⁻⁶) = 1.96 × 10⁷ Pa.",
+"1 mark for F; 1 mark for value."
+],
+[
+"Same wire, Y = 1.0 × 10¹¹ Pa, length 2.5 m — extension?",
+"ΔL = FL/(AY) = (98 × 2.5)/(5.0 × 10⁻⁶ × 1.0 × 10¹¹) = 4.9 × 10⁻⁴ m = 0.49 mm.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A gas at pressure 2 × 10⁵ Pa is compressed to half volume. Is this consistent with a constant bulk modulus?",
+"For constant B, p = −B ΔV/V — halving volume needs ΔV/V = −0.5 and p = 0.5B; with B_air ~10⁵ Pa this would need 5 × 10⁴ Pa for small changes, but large compression is nonlinear; the constant-B approximation applies to small volume changes.",
+"1 mark for small-change caveat; 2 marks for explanation."
+],
+[
+"A steel and an aluminium wire of equal dimensions carry equal loads. Compare extensions.",
+"ΔL ∝ 1/Y: Y_st ≈ 2.0 × 10¹¹, Y_al ≈ 7 × 10¹⁰, so aluminium stretches ~2.9 times more.",
+"2 marks for ratio; 2 marks for factor."
+],
+[
+"A wire under strain 5 × 10⁻⁴ with Y = 2 × 10¹¹ Pa — energy density?",
+"Energy density = ½Y(strain)² = ½ × 2 × 10¹¹ × 25 × 10⁻⁸ = 2.5 × 10³ J m⁻³.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Derive Y = stress/strain → ΔL = FL/(AY).",
+"Y = (F/A)/(ΔL/L); solve for ΔL: ΔL = FL/(AY).",
+"1 mark for definitions; 2 marks for rearrangement."
+],
+[
+"A wire of area 3.0 mm² stretches 1.2 mm under 10 kg over 2.5 m. Find Y.",
+"Y = (10 × 9.8 × 2.5)/(3.0 × 10⁻⁶ × 1.2 × 10⁻³) = 6.8 × 10¹⁰ Pa.",
+"1 mark for substitutions; 2 marks for Y."
+],
+[
+"A spherical volume of water 1 litre under 3 × 10⁷ Pa. Take B = 2.2 × 10⁹ Pa. Find ΔV in cm³.",
+"ΔV = −pV/B = −(3 × 10⁷ × 10⁻³)/(2.2 × 10⁹) = −1.36 × 10⁻⁵ m³ = −13.6 cm³.",
+"1 mark for unit conversion; 2 marks for value."
+],
+[
+"Derive elastic energy density = stress²/2Y.",
+"½ × stress × strain and strain = stress/Y gives stress²/2Y.",
+"1 mark for substitution; 2 marks for result."
+],
+[
+"A steel wire stores energy density 3 × 10³ J m⁻³ at strain 3 × 10⁻⁴. Find stress.",
+"stress = Y × strain; energy density = ½ × stress × strain → stress = 2 × energy density/strain = 6 × 10³/3 × 10⁻⁴ = 2 × 10⁷ Pa.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"A wire is stretched well beyond its elastic limit and then the load is removed. Does it regain its original length?",
+"No — beyond the elastic limit the deformation is plastic, so a permanent extension remains after unloading.",
+"1 mark for answer; 1 mark for reason."
+],
+[
+"A wire of length L, area A, Young's modulus Y stretches ΔL under F. A second wire of same material: length 3L, area A/3, load F/3. Compare extension.",
+"ΔL′ = (F/3)(3L)/((A/3)Y) = FL/(AY) = ΔL — same extension.",
+"2 marks for substitutions; 2 marks for conclusion."
+],
+[
+"Derive bulk modulus B = −pV/ΔV form and state its unit.",
+"B = −p/(ΔV/V) = −pV/ΔV; unit Pa since p is Pa and ΔV/V dimensionless.",
+"1 mark for form; 2 marks for unit."
+],
+[
+"Why does a diving board return to shape after the diver leaves?",
+"Within its elastic limit, the board's deformation is fully reversible — interatomic forces restore it.",
+"2 marks for elasticity; 2 marks for limit condition."
+],
+[
+"Compare fractional diameter change for steel (σ = 0.30) and copper (σ = 0.34) under equal longitudinal strain.",
+"Ratio = 0.34/0.30 ≈ 1.13 — copper thins about 13% more.",
+"2 marks for proportionality; 2 marks for ratio."
+],
+[
+"A wire 3.0 m, area 2.0 mm², stretches 1.8 mm under 20 kg. Find Y, stress, strain, energy. g = 9.8.",
+"Stress = 196/2.0 × 10⁻⁶ = 9.8 × 10⁷ Pa; strain = 6.0 × 10⁻⁴; Y = 9.8 × 10⁷/6.0 × 10⁻⁴ = 1.63 × 10¹¹ Pa; U = ½ × 196 × 1.8 × 10⁻³ = 0.176 J.",
+"2 marks for stress/strain; 2 marks for Y; 1 mark for U."
+],
+[
+"A copper sphere volume 5 × 10⁻⁴ m³ under pressure 4 × 10⁷ Pa. Take B = 1.4 × 10¹¹ Pa. Find ΔV and new volume.",
+"ΔV = −(4 × 10⁷ × 5 × 10⁻⁴)/1.4 × 10¹¹ = −1.43 × 10⁻⁷ m³ = −0.143 cm³; new volume ≈ 499.86 cm³.",
+"1 mark for ΔV; 2 marks for new volume."
+],
+[
+"A wire of radius r stretches ΔL under F. If both F and r are doubled (same L, Y), find new extension.",
+"ΔL ∝ F/A ∝ F/r²; new: (2F)/(4r²) → ΔL/2 — half.",
+"1 mark for F/r² scaling; 2 marks for result."
+],
+[
+"Read the situation and answer all parts. A brass wire of length 3.5 m and diameter 1.5 mm carries a 6 kg load. Take Y = 1.0 × 10¹¹ Pa, g = 9.8 m s⁻². (a) Stress. (b) Extension. (c) Stored energy. (d) If diameter is doubled at the same load, what happens to extension?",
+"(a) A = π(0.75 × 10⁻³)² = 1.77 × 10⁻⁶ m²; stress = 58.8/1.77 × 10⁻⁶ = 3.32 × 10⁷ Pa. (b) ΔL = (58.8 × 3.5)/(1.77 × 10⁻⁶ × 1.0 × 10¹¹) = 1.16 × 10⁻³ m = 1.16 mm. (c) U = ½ × 58.8 × 1.16 × 10⁻³ = 0.034 J. (d) A becomes 4A, so ΔL becomes ΔL/4 ≈ 0.29 mm.",
+"3 marks each for (a)–(c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A steel block of volume 3.0 × 10⁻³ m³ is placed in a hydraulic press at pressure 6 × 10⁷ Pa. Take B_steel = 1.6 × 10¹¹ Pa. (a) Fractional volume change. (b) Volume change in cm³. (c) If the same pressure were applied to water (B = 2.2 × 10⁹ Pa), compare fractional changes. (d) State which is more compressible and why this matters for hydraulic presses.",
+"(a) ΔV/V = −6 × 10⁷/1.6 × 10¹¹ = −3.75 × 10⁻⁴. (b) ΔV = −3.75 × 10⁻⁴ × 3.0 × 10⁻³ = −1.1 × 10⁻⁶ m³ = −1.1 cm³. (c) Water: ΔV/V = −6 × 10⁷/2.2 × 10⁹ = −2.7 × 10⁻², about 72 times larger than steel. (d) Water is far more compressible; hydraulic presses use liquids because their small volume change transmits pressure undiminished, while steel's near-incompressibility makes it suitable for the press structure itself.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

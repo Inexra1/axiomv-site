@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Verify links, chapter data, marks totals and solutions
         run: node scripts/check-site.mjs
 
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - name: Rebuild from build/curriculum and build/papers
         run: node build/lesson-builder.mjs
       - name: Fail if generated files are stale
@@ -46,7 +46,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       # jsdom is the only test dependency. Capture npm's output: runner job
       # logs are not always retrievable, but check annotations are.
       - name: Install jsdom

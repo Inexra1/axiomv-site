@@ -1,0 +1,9 @@
+{
+  "name": "axiomv-daily-quote",
+  "main": "daily-quote.js",
+  "compatibility_date": "2026-12-05",
+  "ai": { "binding": "AI" },
+  "kv_namespaces": [
+    { "binding": "QUOTES", "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID" }
+  ]
+}

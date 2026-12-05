@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<meta name="description" content="Free Class 11 NCERT Physics, Chemistry and Mathematics chapter directory from AxiomV. No registration required.">
+<title>AxiomV Learn | Class 11 NCERT</title>
+<style>
+:root{--navy:#071426;--ink:#10213a;--muted:#5c6d82;--blue:#1676d2;--violet:#7657f6;--green:#13876b;--bg:#f5f8fd;--line:#dfe8f3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 32px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{text-decoration:none;font-weight:850;font-size:23px;color:var(--navy)}.brand span{color:var(--blue)}
+.back{font-size:14px;font-weight:650;color:var(--blue);text-decoration:none}
+.hero{padding:48px 0 34px;background:linear-gradient(120deg,#fff,#edf4ff)}
+.eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(32px,5vw,48px);margin:8px 0}
+.hero p{max-width:700px;color:var(--muted);margin:0}
+.tools{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+input{flex:1;min-width:220px;padding:13px 15px;border:1px solid #cbd8e8;border-radius:11px;font:inherit;background:#fff}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;margin:28px 0 20px}
+.tab{border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.tab[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.summary{color:var(--muted);font-size:13px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.subject{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.subject h2{font-size:21px;margin:0 0 4px}.subject.physics{border-top:4px solid var(--blue)}.subject.chemistry{border-top:4px solid var(--green)}.subject.maths{border-top:4px solid var(--violet)}
+.subnote{font-size:13px;color:var(--muted);margin:0 0 15px}
+.chapters{display:grid;gap:8px}
+.chapter{display:flex;align-items:center;gap:12px;padding:10px 11px;background:#f7f9fc;border:1px solid #edf1f6;border-radius:10px}
+.num{flex:0 0 29px;width:29px;height:29px;display:grid;place-items:center;border-radius:8px;background:#e8f1fc;color:#174e83;font-size:12px;font-weight:800}
+.chapter strong{display:block;font-size:14px}.chapter small{display:block;color:var(--muted);font-size:12px}
+footer{margin-top:44px;padding:25px 0;background:#fff;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.empty{display:none;padding:24px;background:#fff;border:1px dashed #cbd8e8;border-radius:14px;color:var(--muted);text-align:center}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.hero{padding:36px 0 26px}.nav{height:60px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="index.html">Axiom<span>V</span></a><a class="back" href="index.html">← Back to home</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">AxiomV Learn · Free for everyone</div>
+<h1>Build your Class 11 foundation.</h1>
+<p>Choose a chapter to open its current learning resource. A roadmap is not the same as full notes; the directory shows the status of each subject and chapter. No account is required. Topic maps follow the CBSE 2026–27 Class XI syllabi; they are not full notes. <a href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener noreferrer">Official CBSE curriculum</a>.</p>
+<div class="tools"><input id="search" type="search" placeholder="Search a subject or chapter…" aria-label="Search subjects and chapters"><a class="tab" href="progress.html" style="text-decoration:none">My progress</a><a class="tab" href="papers.html" style="text-decoration:none">Paper planner (blueprint only)</a></div>
+</div></section>
+<div class="wrap">
+<div class="tabs" role="group" aria-label="Filter by subject">
+<button class="tab" data-filter="all" aria-pressed="true">All subjects</button>
+<button class="tab" data-filter="physics" aria-pressed="false">Physics</button>
+<button class="tab" data-filter="chemistry" aria-pressed="false">Chemistry</button>
+<button class="tab" data-filter="mathematics" aria-pressed="false">Mathematics</button>
+</div>
+<p class="summary" id="count" aria-live="polite"></p>
+<div class="grid" id="subjects">
+<section class="subject physics" data-subject="physics">
+<h2>Physics</h2><p class="subnote">Concepts, derivations, diagrams and numerical practice.</p>
+<div class="chapters">
+<a class="chapter" href="physics/units-and-measurements.html" style="text-decoration:none;color:inherit"><span class="num">01</span><div><strong>Units and Measurements</strong><small>Open chapter · Notes, formulas and practice</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-02" style="text-decoration:none;color:inherit"><span class="num">02</span><div><strong>Motion in a Straight Line</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-03" style="text-decoration:none;color:inherit"><span class="num">03</span><div><strong>Motion in a Plane</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-04" style="text-decoration:none;color:inherit"><span class="num">04</span><div><strong>Laws of Motion</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-05" style="text-decoration:none;color:inherit"><span class="num">05</span><div><strong>Work, Energy and Power</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-06" style="text-decoration:none;color:inherit"><span class="num">06</span><div><strong>System of Particles and Rotational Motion</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-07" style="text-decoration:none;color:inherit"><span class="num">07</span><div><strong>Gravitation</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-08" style="text-decoration:none;color:inherit"><span class="num">08</span><div><strong>Mechanical Properties of Solids</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-09" style="text-decoration:none;color:inherit"><span class="num">09</span><div><strong>Mechanical Properties of Fluids</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-10" style="text-decoration:none;color:inherit"><span class="num">10</span><div><strong>Thermal Properties of Matter</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-11" style="text-decoration:none;color:inherit"><span class="num">11</span><div><strong>Thermodynamics</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-12" style="text-decoration:none;color:inherit"><span class="num">12</span><div><strong>Kinetic Theory</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-13" style="text-decoration:none;color:inherit"><span class="num">13</span><div><strong>Oscillations</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=physics-14" style="text-decoration:none;color:inherit"><span class="num">14</span><div><strong>Waves</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+</div></section>
+<section class="subject chemistry" data-subject="chemistry">
+<h2>Chemistry</h2><p class="subnote">Physical, inorganic and organic chemistry, organised by chapter.</p>
+<div class="chapters">
+<a class="chapter" href="chapter.html?id=chemistry-01" style="text-decoration:none;color:inherit"><span class="num">01</span><div><strong>Some Basic Concepts of Chemistry</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-02" style="text-decoration:none;color:inherit"><span class="num">02</span><div><strong>Structure of Atom</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-03" style="text-decoration:none;color:inherit"><span class="num">03</span><div><strong>Classification of Elements and Periodicity in Properties</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-04" style="text-decoration:none;color:inherit"><span class="num">04</span><div><strong>Chemical Bonding and Molecular Structure</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-05" style="text-decoration:none;color:inherit"><span class="num">05</span><div><strong>Chemical Thermodynamics</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-06" style="text-decoration:none;color:inherit"><span class="num">06</span><div><strong>Equilibrium</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-07" style="text-decoration:none;color:inherit"><span class="num">07</span><div><strong>Redox Reactions</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-08" style="text-decoration:none;color:inherit"><span class="num">08</span><div><strong>Organic Chemistry: Some Basic Principles and Techniques</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=chemistry-09" style="text-decoration:none;color:inherit"><span class="num">09</span><div><strong>Hydrocarbons</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+</div></section>
+<section class="subject maths" data-subject="mathematics">
+<h2>Mathematics</h2><p class="subnote">Clear methods, worked examples and structured problem practice.</p>
+<div class="chapters">
+<a class="chapter" href="chapter.html?id=mathematics-01" style="text-decoration:none;color:inherit"><span class="num">01</span><div><strong>Sets</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-02" style="text-decoration:none;color:inherit"><span class="num">02</span><div><strong>Relations and Functions</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-03" style="text-decoration:none;color:inherit"><span class="num">03</span><div><strong>Trigonometric Functions</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-04" style="text-decoration:none;color:inherit"><span class="num">04</span><div><strong>Complex Numbers and Quadratic Equations</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-05" style="text-decoration:none;color:inherit"><span class="num">05</span><div><strong>Linear Inequalities</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-06" style="text-decoration:none;color:inherit"><span class="num">06</span><div><strong>Permutations and Combinations</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-07" style="text-decoration:none;color:inherit"><span class="num">07</span><div><strong>Binomial Theorem</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-08" style="text-decoration:none;color:inherit"><span class="num">08</span><div><strong>Sequences and Series</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-09" style="text-decoration:none;color:inherit"><span class="num">09</span><div><strong>Straight Lines</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-10" style="text-decoration:none;color:inherit"><span class="num">10</span><div><strong>Conic Sections</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-11" style="text-decoration:none;color:inherit"><span class="num">11</span><div><strong>Introduction to Three Dimensional Geometry</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-12" style="text-decoration:none;color:inherit"><span class="num">12</span><div><strong>Limits and Derivatives</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-13" style="text-decoration:none;color:inherit"><span class="num">13</span><div><strong>Statistics</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+<a class="chapter" href="chapter.html?id=mathematics-14" style="text-decoration:none;color:inherit"><span class="num">14</span><div><strong>Probability</strong><small>Open roadmap · Topics and local progress checklist</small></div></a>
+</div></section>
+</div>
+<div class="empty" id="empty">No matching subject or chapter. Try another search.</div>
+</div>
+</main>
+<footer><div class="wrap">AxiomV · Free learning, no account required. Chapter lists should be checked against the latest official syllabus before final content publication.</div></footer>
+<script src="data/chapters.js"></script>
+<script>
+(function(){
+ const cards=[...document.querySelectorAll('.subject')], search=document.getElementById('search'), tabs=[...document.querySelectorAll('.tab[data-filter]')], count=document.getElementById('count'), empty=document.getElementById('empty'), chapters=window.AXIOMV_CHAPTERS||[];
+ let filter='all';
+ cards.forEach(card=>{
+  const list=chapters.filter(c=>c.subject===card.dataset.subject);
+  const note=document.createElement('p');note.className='subnote';
+  note.textContent=list.filter(c=>c.status==='notes').length+' of '+list.length+' chapters have dedicated lesson pages; the rest are roadmaps.';
+  card.querySelector('.subnote').insertAdjacentElement('afterend',note);
+  if(card.dataset.subject==='chemistry'){const formative=document.createElement('p');formative.className='subnote';formative.textContent='CBSE 2026–27 also lists selected s-/p-block and gaseous-state material for formative assessment only; see the official syllabus.';note.insertAdjacentElement('afterend',formative);}
+  card.querySelectorAll('.chapter').forEach(link=>{
+   const c=list.find(x=>x.title===link.querySelector('strong')?.textContent.trim());
+   if(c){link.dataset.search=[c.title,c.focus,...c.lessons,...c.keywords].join(' ').toLowerCase();const small=link.querySelector('small');if(small)small.textContent=c.status==='notes'?'Open lesson · Notes and practice':'Open roadmap · Full notes not yet published';}
+  });
+ });
+ function render(){
+  const q=search.value.trim().toLowerCase();let subjects=0,total=0;
+  cards.forEach(card=>{
+   const title=card.querySelector('h2').textContent.toLowerCase(),subjectMatch=filter==='all'||card.dataset.subject===filter;
+   const links=[...card.querySelectorAll('.chapter')];
+   links.forEach(a=>{const hit=!q||title.includes(q)||a.dataset.search?.includes(q)||a.textContent.toLowerCase().includes(q);a.hidden=!hit;if(subjectMatch&&hit)total++;});
+   const show=subjectMatch&&(!q||title.includes(q)||links.some(a=>!a.hidden));card.hidden=!show;if(show)subjects++;
+  });
+  count.textContent=subjects+' subject'+(subjects===1?'':'s')+' · '+total+' matching chapter'+(total===1?'':'s');empty.style.display=total?'none':'block';
+ }
+ tabs.forEach(t=>t.addEventListener('click',()=>{filter=t.dataset.filter;tabs.forEach(x=>x.setAttribute('aria-pressed',String(x===t)));render();}));
+ search.addEventListener('input',render);render();
+})();
+</script>
+</body></html>

@@ -4,10 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AxiomV | Your Knowledge. Your Foundation. Your Future.</title>
-<meta name="description" content="AxiomV is an independent, free Class 11 learning initiative for Physics, Chemistry and Mathematics, with separate NCERT, CBSE and ISC tracks.">
+<meta name="description" content="AxiomV is an independent, free Class 11 learning resource for Physics, Chemistry and Mathematics, organised around NCERT and the current CBSE syllabus.">
 <meta name="theme-color" content="#071426">
+<meta name="axiomv-quote-api" content="">
 <meta property="og:title" content="AxiomV | Build the foundation everything else stands on.">
-<meta property="og:description" content="Free, foundation-first Class 11 Physics, Chemistry and Maths for NCERT, CBSE and ISC students.">
+<meta property="og:description" content="Free, foundation-first Class 11 Physics, Chemistry and Mathematics learning resources.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071426'/%3E%3Cpath d='M14 47 L32 14 L50 47' fill='none' stroke='%23168BFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21 34 L32 52 L43 34' fill='none' stroke='%237657F6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
@@ -99,7 +100,8 @@ footer a{color:var(--blue-a)}
       Axiom<span>V</span>
     </a>
     <nav aria-label="Main navigation">
-      <a href="#tracks">Learning tracks</a>
+      <a href="learn.html">Start learning</a>
+      <a href="progress.html">My progress</a>
       <a href="#vision">What we're building</a>
       <a href="#about">About</a>
       <a class="btn btn-primary" href="#vision">Our vision</a>
@@ -113,12 +115,13 @@ footer a{color:var(--blue-a)}
       <div class="hero-copy">
         <div class="eyebrow">Independent · Free · Foundation-first</div>
         <h1>Build the foundation <span class="hl">everything else stands on.</span></h1>
-        <p>AxiomV is a new Class 11 learning initiative for Physics, Chemistry and Mathematics, with clearly separated resources for NCERT, CBSE and ISC students.</p>
+        <p>AxiomV is a free Class 11 learning initiative for Physics, Chemistry and Mathematics, beginning with NCERT-aligned resources and CBSE 2026–27 syllabus mapping.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="#tracks">Explore AxiomV</a>
+          <a class="btn btn-primary" href="learn.html">Explore free learning</a>
           <a class="btn btn-secondary" href="#about">Read our promise</a>
+          <a class="btn btn-secondary" href="papers.html">Practice paper planner</a>
         </div>
-        <p class="note">Launch website. Full notes, papers and learning tools are in development.</p>
+        <p class="note">Launch website. Chapter-wise learning resources are being written and reviewed in stages. Roadmaps are not full notes.</p>
       </div>
       <aside class="card-dark" aria-label="The AxiomV approach">
         <div class="small">The AxiomV approach</div>
@@ -134,13 +137,13 @@ footer a{color:var(--blue-a)}
     <div class="container">
       <div class="head">
         <div class="label">Your curriculum, clearly organised</div>
-        <h2>Three subjects. Separate learning tracks.</h2>
-        <p>Every resource will clearly identify its board, subject and chapter. Shared topics are never used to mix syllabuses.</p>
+        <h2>Three subjects. One clear learning foundation.</h2>
+        <p>Resources identify their subject, chapter and syllabus basis. CBSE syllabus references are kept distinct from NCERT textbook coverage.</p>
       </div>
       <div class="grid">
         <article class="card track"><h3>NCERT Track</h3><p>Foundation-first explanations and original exercise guidance, chapter by chapter, for the Class 11 NCERT textbooks.</p><span class="status">Resources in development</span></article>
-        <article class="card track"><h3>CBSE Track</h3><p>Class 11 Physics, Chemistry and Mathematics organised around the CBSE syllabus.</p><span class="status">Resources in development</span></article>
-        <article class="card track"><h3>ISC Track</h3><p>A separately reviewed collection built against the CISCE syllabus, never copied from another board's material.</p><span class="status">Resources in development</span></article>
+        <article class="card track"><h3>CBSE Track</h3><p>A topic-by-topic mapping to the current CBSE curriculum, kept distinct from NCERT textbook section coverage.</p><span class="status">Resources in development</span></article>
+        <article class="card track"><h3>Future syllabus coverage</h3><p>Additional board-specific coverage will be added only after its official curriculum is independently checked and mapped.</p><span class="status">Not yet available</span></article>
       </div>
     </div>
   </section>
@@ -150,7 +153,7 @@ footer a{color:var(--blue-a)}
       <div class="quote">
         <div class="qlabel" id="thought-title">A Thought for Today</div>
         <blockquote id="daily-quote">"Build your understanding one idea at a time; a strong foundation makes every future challenge easier to face."</blockquote>
-        <div class="qmeta"><span id="ist-date"></span> · AxiomV founding quote · Daily AI edition coming soon</div>
+        <div class="qmeta"><span id="ist-date"></span> · AxiomV founding quote · One fresh thought each day · AI quote service optional</div>
         <div class="qactions">
           <button class="btn" id="copy-quote" type="button">Copy thought</button>
           <button class="btn" id="share-quote" type="button">Share</button>
@@ -169,8 +172,8 @@ footer a{color:var(--blue-a)}
       </div>
       <div class="grid">
         <article class="card"><div class="icon" aria-hidden="true">A</div><h3>AxiomV Learn</h3><p>Original topic-wise notes, definitions, derivations, solved examples, diagrams, formula sheets and revision notes.</p></article>
-        <article class="card"><div class="icon" aria-hidden="true">V</div><h3>The V-Series</h3><p>Five 100-mark papers per chapter: Foundations, Applications, Numericals, Advanced and Mastery, with answer keys and full solutions.</p></article>
-        <article class="card"><div class="icon" aria-hidden="true">AI</div><h3>AxiomV AI Tutor</h3><p>A step-by-step study companion for hints, explanations and extra practice, always clearly labelled as AI.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">V</div><h3>The V-Series (planned)</h3><p>Five reviewed 100-mark papers per chapter are a future goal. No chapter paper set is marked complete until every question, answer key and solution has been checked.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">↗</div><h3>Free learning dashboard</h3><p>Browse Class 11 Physics, Chemistry and Mathematics chapter directories. Study resources will remain open without registration.</p><p style="margin-top:16px"><a class="btn btn-primary" href="learn.html">Open AxiomV Learn</a></p></article>
       </div>
     </div>
   </section>
@@ -210,6 +213,16 @@ document.getElementById("ist-date").textContent = new Intl.DateTimeFormat("en-IN
 }).format(new Date());
 
 var quote = document.getElementById("daily-quote").textContent.replace(/\s+/g, " ").trim();
+var quoteApi = document.querySelector('meta[name="axiomv-quote-api"]').content.trim();
+if (quoteApi) {
+  fetch(quoteApi, {headers: {"Accept":"application/json"}}).then(function (r) { if (!r.ok) throw new Error("Quote unavailable"); return r.json(); }).then(function (data) {
+    if (data && typeof data.quote === "string" && data.quote.length <= 220) {
+      quote = data.quote;
+      document.getElementById("daily-quote").textContent = "“" + quote + "”";
+      document.querySelector(".qmeta").textContent = document.getElementById("ist-date").textContent + " · AxiomV daily thought";
+    }
+  }).catch(function () { /* Keep the built-in quote if the optional service is unavailable. */ });
+}
 var feedback = document.getElementById("feedback");
 function show(msg) {
   feedback.textContent = msg;

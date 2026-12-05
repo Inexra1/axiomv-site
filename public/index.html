@@ -6,6 +6,7 @@
 <title>AxiomV | Your Knowledge. Your Foundation. Your Future.</title>
 <meta name="description" content="AxiomV is an independent, free Class 11 learning initiative for Physics, Chemistry and Mathematics, with separate NCERT, CBSE and ISC tracks.">
 <meta name="theme-color" content="#071426">
+<meta name="axiomv-quote-api" content="">
 <meta property="og:title" content="AxiomV | Build the foundation everything else stands on.">
 <meta property="og:description" content="Free, foundation-first Class 11 Physics, Chemistry and Maths for NCERT, CBSE and ISC students.">
 <meta property="og:type" content="website">
@@ -100,6 +101,7 @@ footer a{color:var(--blue-a)}
     </a>
     <nav aria-label="Main navigation">
       <a href="learn.html">Start learning</a>
+      <a href="progress.html">My progress</a>
       <a href="#vision">What we're building</a>
       <a href="#about">About</a>
       <a class="btn btn-primary" href="#vision">Our vision</a>
@@ -117,6 +119,7 @@ footer a{color:var(--blue-a)}
         <div class="actions">
           <a class="btn btn-primary" href="learn.html">Explore free learning</a>
           <a class="btn btn-secondary" href="#about">Read our promise</a>
+          <a class="btn btn-secondary" href="papers.html">Practice paper planner</a>
         </div>
         <p class="note">Launch website. Free chapter-wise learning resources are being added in stages.</p>
       </div>
@@ -150,7 +153,7 @@ footer a{color:var(--blue-a)}
       <div class="quote">
         <div class="qlabel" id="thought-title">A Thought for Today</div>
         <blockquote id="daily-quote">"Build your understanding one idea at a time; a strong foundation makes every future challenge easier to face."</blockquote>
-        <div class="qmeta"><span id="ist-date"></span> · AxiomV founding quote · One new AI-generated quote each day</div>
+        <div class="qmeta"><span id="ist-date"></span> · AxiomV founding quote · One fresh thought each day · AI quote service optional</div>
         <div class="qactions">
           <button class="btn" id="copy-quote" type="button">Copy thought</button>
           <button class="btn" id="share-quote" type="button">Share</button>
@@ -210,6 +213,16 @@ document.getElementById("ist-date").textContent = new Intl.DateTimeFormat("en-IN
 }).format(new Date());
 
 var quote = document.getElementById("daily-quote").textContent.replace(/\s+/g, " ").trim();
+var quoteApi = document.querySelector('meta[name="axiomv-quote-api"]').content.trim();
+if (quoteApi) {
+  fetch(quoteApi, {headers: {"Accept":"application/json"}}).then(function (r) { if (!r.ok) throw new Error("Quote unavailable"); return r.json(); }).then(function (data) {
+    if (data && typeof data.quote === "string" && data.quote.length <= 220) {
+      quote = data.quote;
+      document.getElementById("daily-quote").textContent = "“" + quote + "”";
+      document.querySelector(".qmeta").textContent = document.getElementById("ist-date").textContent + " · AxiomV daily thought";
+    }
+  }).catch(function () { /* Keep the built-in quote if the optional service is unavailable. */ });
+}
 var feedback = document.getElementById("feedback");
 function show(msg) {
   feedback.textContent = msg;

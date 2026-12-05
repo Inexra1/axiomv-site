@@ -2,23 +2,23 @@
 
 ## What this branch does
 
-It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, fourteen fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
+It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, fifteen fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
 
 It also removes the false claims the audit found: the "ISC track" that had no ISC content, the "V-Series with answer keys" that had no papers, and a progress counter that could show 148%.
 
 ## The honest bottom line
 
-> **14 of 37 chapters are fully written. 23 remain roadmaps.**
+> **15 of 37 chapters are fully written. 22 remain roadmaps.**
 
 Everywhere in the site this is stated plainly, generated from `public/data/chapters.js` rather than typed by hand. A chapter is never labelled *Lesson published* until the lesson exists, and the *5 papers* chip never appears until all five papers and their answer keys have been written and machine-checked.
 
 | | Physics | Chemistry | Mathematics | Total |
 |---|---|---|---|---|
 | Chapters mapped | 14 | 9 | 14 | **37** |
-| Full lessons | 9 | 3 | 2 | **14** |
-| Five-paper sets | 9 | 3 | 2 | **14** |
-| Lessons still to write | 5 | 6 | 12 | **23** |
-| Papers still to write | 25 | 30 | 60 | **115** |
+| Full lessons | 9 | 4 | 2 | **15** |
+| Five-paper sets | 9 | 4 | 2 | **15** |
+| Lessons still to write | 5 | 5 | 12 | **22** |
+| Papers still to write | 25 | 25 | 60 | **110** |
 
 ---
 
@@ -26,7 +26,7 @@ Everywhere in the site this is stated plainly, generated from `public/data/chapt
 
 Each of these has a complete lesson (approximately 4,000–7,200 words) and five distinct 100-mark papers.
 
-Fourteen chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power, System of Particles and Rotational Motion, Gravitation, Mechanical Properties of Solids, Mechanical Properties of Fluids. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom, Classification of Elements and Periodicity in Properties. In Mathematics: Sets, Relations and Functions.
+Fifteen chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power, System of Particles and Rotational Motion, Gravitation, Mechanical Properties of Solids, Mechanical Properties of Fluids. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom, Classification of Elements and Periodicity in Properties, Chemical Bonding and Molecular Structure. In Mathematics: Sets, Relations and Functions.
 
 ### Physics 1 — Units and Measurements
 8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, **4 original diagrams**, **2 derivations**, 5 self-assessment questions with worked explanations.
@@ -63,6 +63,11 @@ Covers: pressure due to a fluid column and Pascal's law (hydraulic lift and brak
 Covers: Dobereiner's triads, Newlands' octaves, Mendeleev's table and its limitations, modern periodic law and the 7-period/18-group table, systematic temporary IUPAC nomenclature for atomic numbers above 100, position from electronic configuration, s-/p-/d-/f-blocks, atomic and ionic radii, ionisation enthalpy and its exceptions, electron-gain enthalpy, electronegativity and valency.
 **Syllabus judgement recorded in the lesson:** follows the official CBSE 2026–27 Unit 3 scope. Temporary systematic names are distinguished from permanent names now approved by IUPAC; broad periodic trends are taught with the Be/B, N/O and Cl/F exceptions clearly explained.
 
+### Chemistry 4 — Chemical Bonding and Molecular Structure
+9 teaching sections, 9 worked examples, **4 original diagrams**, **2 explanatory derivations**, 8 formula/revision entries, 11 common mistakes, and 5 self-assessment questions.
+Covers: Kossel-Lewis approach, ionic and covalent bonding, Lewis structures, formal charge, resonance, bond parameters, VSEPR molecular shapes, valence bond theory, sigma and pi overlap, traditional hybridisation models, molecular orbital theory and bond order in homonuclear diatomic molecules, paramagnetism of O₂, and intermolecular/intramolecular hydrogen bonding.
+**Syllabus judgement recorded in the lesson:** follows CBSE 2026–27 Chemistry Unit 4. The molecular-orbital treatment is qualitative, and sp³d/sp³d² hybridisation is explicitly labelled as the traditional Class XI model.
+
 ### Mathematics 1 — Sets
 8 sections, 8 worked examples, 5 tables, 11 formulas, **4 original Venn diagrams**, **2 proofs** (De Morgan by double containment; why a set has 2ⁿ subsets).
 Covers: representation, the types of sets, subsets and 2ⁿ, intervals (all nine standard forms), universal sets and Venn diagrams, union/intersection/difference with their algebraic properties, complements, De Morgan's laws proved by double containment, and two- and three-set counting with the inclusion–exclusion reasoning explained rather than asserted.
@@ -75,7 +80,7 @@ Power set is included but **labelled as an extension**, since the current syllab
 `papers.html` renders five complete papers per published chapter.
 
 * **Pattern:** A 10×1, B 5×2, C 6×3, D 4×5, E 3×6, F 2×12 = **100 marks, 30 questions**. Verified arithmetically on every build, not asserted.
-* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 2,100 questions.
+* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 2,250 questions.
 * **Answer key on a separate tab** — the question view contains zero solutions, so a paper can actually be attempted.
 * **Marking scheme** on every question: how the marks are allocated, not just the answer.
 * **Worked solutions** show given → formula → substitution → calculation → unit → answer, with a reasonableness check where one is meaningful.
@@ -109,8 +114,8 @@ Lessons are authored in a small markup (`##`, `-`, `=`, `>`, `|`, ```` ```ex ```
 ### Checks that now run (all passing)
 ```
 node scripts/check-site.mjs
-  pages 13 · chapters 37 (P 14 / C 9 / M 14) · published 14 lessons
-  papers 70 · 2100 questions · 2100 solutions · lesson words 75,432 · diagrams 42
+  pages 13 · chapters 37 (P 14 / C 9 / M 14) · published 15 lessons
+  papers 75 · 2250 questions · 2250 solutions · lesson words 81,541 · diagrams 46
 ```
 1. every local `href`/`src` resolves
 2. no duplicate `id` (which silently breaks anchors and labels)
@@ -163,10 +168,10 @@ node scripts/check-site.mjs
 
 Stated plainly, because the alternative is the thing this branch was built to fix.
 
-* **23 chapters** have no full lesson; their mapped syllabus topics remain roadmaps.
-* **115 papers** do not exist.
-* **Six Chemistry chapters** still need full lessons and paper sets: Chemical Bonding and Molecular Structure, Chemical Thermodynamics, Equilibrium, Redox Reactions, Organic Chemistry: Some Basic Principles and Techniques, and Hydrocarbons.
-* **The 14 published lessons contain 42 original SVG diagrams.** The 23 unwritten chapters still need their own lesson illustrations.
+* **22 chapters** have no full lesson; their mapped syllabus topics remain roadmaps.
+* **110 papers** do not exist.
+* **Five Chemistry chapters** still need full lessons and paper sets: Chemical Thermodynamics, Equilibrium, Redox Reactions, Organic Chemistry: Some Basic Principles and Techniques, and Hydrocarbons.
+* **The 15 published lessons contain 46 original SVG diagrams.** The 22 unwritten chapters still need their own lesson illustrations.
 * **Diagrams were checked visually, not by an accessible-technology audit.** Each has a `viewBox`, a `<title>`, a `<desc>` and a caption, and the checker enforces the first two, but no screen reader was run against them.
 * **No screen-reader testing** on real assistive technology; no Safari/iOS test (Chromium 92 was the only build installable in this environment).
 * **`main` is still unrelated in history** to this branch. Deployment requires a deliberate reconciliation decision by a maintainer; nothing here deploys or force-pushes.

@@ -1,0 +1,152 @@
+[
+  [
+    "Calculate the total number of valence electrons represented in HCN.",
+    "Add the valence electrons of every atom and adjust for the charge. The total for HCN is 10.",
+    "1 mark for the correct electron count."
+  ],
+  [
+    "Write the formal-charge relation used when checking a proposed Lewis structure.",
+    "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
+    "1 mark for the correct expression."
+  ],
+  [
+    "What type of overlap occurs directly along the line joining two nuclei in a covalent bond?",
+    "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
+    "1 mark for head-on overlap along the axis."
+  ],
+  [
+    "Name the molecular shape of XeF₄.",
+    "The molecular shape of XeF₄ is square planar.",
+    "1 mark for the correct molecular shape."
+  ],
+  [
+    "Specify the number of pi bonds in a carbon–carbon triple linkage.",
+    "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
+    "1 mark for two pi bonds."
+  ],
+  [
+    "State how bonding and antibonding electrons determine the MO bond-order value.",
+    "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
+    "1 mark for the expression."
+  ],
+  [
+    "Is ground-state C₂ paramagnetic or diamagnetic in the elementary MO description?",
+    "It is diamagnetic in the standard Class XI MO description.",
+    "1 mark for the correct magnetic behaviour."
+  ],
+  [
+    "How should the resonance hybrid of O₃ be understood when two Lewis contributors are drawn?",
+    "It is the actual delocalised electronic structure represented by the contributing Lewis structures; the molecule or ion does not switch between separate contributors.",
+    "1 mark for the resonance-hybrid idea."
+  ],
+  [
+    "Which traditional hybridisation label is used for the central atom in XeF₄?",
+    "The traditional Class XI hybridisation label is sp³d².",
+    "1 mark for the appropriate hybridisation label."
+  ],
+  [
+    "Which polar bond acts as the hydrogen-bond donor, and what accepts the interaction?",
+    "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
+    "1 mark for donor and acceptor."
+  ],
+  [
+    "Explain the electron transfer and charge balance in CaF₂.",
+    " Calcium loses two electrons to form Ca²⁺; two fluorine atoms each gain one electron to form two F⁻ ions. The resulting oppositely charged ions attract electrostatically in the ionic lattice.",
+    "1 mark for the ions formed; 1 mark for charge balance or attraction."
+  ],
+  [
+    "Use VSEPR theory to explain why XeF₄ has a square planar molecular shape.",
+    "The central atom has 6 electron domains, including 2 lone-pair domain(s). The domains arrange to reduce repulsion; when lone pairs are omitted from the atom-position drawing, the molecular shape is square planar.",
+    "1 mark for electron-domain count; 1 mark for correct shape reasoning."
+  ],
+  [
+    "Distinguish end-on orbital overlap from side-on orbital overlap.",
+    "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
+    "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
+  ],
+  [
+    "Explain why HCN has a net molecular dipole, whereas BF₃ has cancelling bond dipoles.",
+    "In HCN, the molecular geometry does not make the individual bond dipoles cancel, so the vector sum is non-zero. In symmetrical BF₃, equal bond dipoles cancel by symmetry, giving zero net dipole.",
+    "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
+  ],
+  [
+    "Explain how hydrogen bonding can occur between NH₃ molecules.",
+    "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. NH₃ can form intermolecular hydrogen bonds between its molecules.",
+    "1 mark for each distinction."
+  ],
+  [
+    "For a nitrate Lewis contributor, calculate the formal charge on N using V = 5, L = 0 and B = 8.",
+    "Formal charge = V − L − ½B = 5 − 0 − ½(8) = +1.",
+    "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
+  ],
+  [
+    "A molecule has 12 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "BO = ½(10 − 4) = 3. The bond order is 3.",
+    "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
+  ],
+  [
+    "Count the sigma and pi components in the N≡N bond of N₂.",
+    "There are 6 electron domains. Their arrangement is octahedral. With 2 lone pairs, the molecular shape is square planar; the traditional label is sp³d².",
+    "1 mark for domains/arrangement; 1 mark for shape; 1 mark for hybridisation."
+  ],
+  [
+    "Count the sigma and pi bonds in N₂ using its usual Lewis structure.",
+    "The usual structure contains 1 σ bond(s) and 2 π bond(s). A double bond contributes one σ and one π; a triple bond contributes one σ and two π.",
+    "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
+  ],
+  [
+    "For CH₄ + Cl₂ → CH₃Cl + HCl, estimate ΔH using average bond enthalpies C—H = 413, Cl—Cl = 243, C—Cl = 338 and H—Cl = 431 kJ mol⁻¹.",
+    "Bonds broken: one C—H and one Cl—Cl = 413 + 243 = 656 kJ mol⁻¹. Bonds formed: one C—Cl and one H—Cl = 338 + 431 = 769 kJ mol⁻¹. ΔH ≈ 656 − 769 = −113 kJ mol⁻¹. The negative estimate indicates an exothermic reaction.",
+    "1 mark for identifying bonds broken; 1 mark for bonds formed; 1 mark for the signed enthalpy estimate."
+  ],
+  [
+    "Compare single, double and triple carbon–carbon bonds by bond order and expected bond length.",
+    "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
+    "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
+  ],
+  [
+    "Draw or describe the resonance contributors for NO₃⁻ and explain why its equivalent bonds are equal.",
+    "The contributing Lewis structures keep the same atomic skeleton but place the multiple bond or formal charge at different equivalent positions. The actual structure is a resonance hybrid with electron density delocalised over the equivalent bonds, so those bonds have equal intermediate character.",
+    "2 marks for valid contributors; 2 marks for delocalisation/hybrid; 1 mark for equal bonds."
+  ],
+  [
+    "Compare the VSEPR shapes of BF₃ and XeF₄, including their electron-domain counts.",
+    "BF₃ has three bonding domains and no lone pair on boron, giving a trigonal-planar shape. XeF₄ has six electron domains, including two lone pairs; its electron-domain arrangement is octahedral and its molecular shape is square planar.",
+    "2 marks for first species; 2 marks for second; 1 mark for lone-pair effect."
+  ],
+  [
+    "Explain the traditional hybridisation model for BF₃ and state the geometry it predicts.",
+    "Boron in BF₃ is described by sp² hybridisation in the traditional Class XI model. Three sp² hybrid orbitals point in a trigonal-planar arrangement with bond angles close to 120°.",
+    "2 marks for hybridisation; 2 marks for geometry; 1 mark for model description."
+  ],
+  [
+    "Using MO theory, explain the bond order and magnetic behaviour of C₂.",
+    "The standard MO filling gives C₂ 2 bond order and diamagnetic behaviour. The bond order is obtained from ½(N_b − N_a); magnetic behaviour follows from whether any occupied molecular orbital contains unpaired electrons.",
+    "2 marks for correct MO filling/conclusion; 1 mark for bond order; 1 mark for magnetic result; 1 mark for reasoning."
+  ],
+  [
+    "A student compares CaF₂ with HCN. Explain the main bonding difference and predict one consequence for electrical conductivity.",
+    " CaF₂ is an ionic solid with oppositely charged ions in a lattice; HCN is represented as a covalent species with shared electron pairs. The ionic solid does not conduct as a solid because ions are fixed, but can conduct when molten or in aqueous solution if ions are mobile. A molecular covalent substance generally lacks mobile ions and does not conduct in the same way.",
+    "2 marks for bonding distinction; 2 marks for solid/molten conductivity; 2 marks for appropriate comparison."
+  ],
+  [
+    "Compare the MO bond order and magnetic behaviour of C₂ with H₂.",
+    "For C₂, the standard bond order is 2 and it is diamagnetic. H₂ has two electrons in the bonding σ1s orbital and none in σ*1s, so its bond order is 1 and it is diamagnetic. The difference follows from the different occupation of bonding and antibonding orbitals.",
+    "2 marks for ${v.di}; 2 marks for H₂; 2 marks for comparison."
+  ],
+  [
+    "Explain how hydrogen bonding between NH₃ molecules affects a physical property, and distinguish it from covalent bonding within each molecule.",
+    "Hydrogen bonding is an intermolecular attraction between a polar X—H donor and a lone-pair acceptor. It can increase boiling point and viscosity because extra energy is needed to separate molecules. It does not involve breaking the covalent X—H bonds within each molecule.",
+    "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
+  ],
+  [
+    "CASE STUDY 1 — Shape and bonding. Compare BF₃ and XeF₄. (a) Count electron domains around each central atom. (b) Give the electron-domain arrangements. (c) State each molecular shape. (d) Give the traditional hybridisation labels. (e) Explain the role of lone pairs. (f) State whether the two molecules are expected to have the same molecular polarity.",
+    "(a) BF₃ has three domains; XeF₄ has six. (b) BF₃ is trigonal planar; XeF₄ has octahedral electron-domain arrangement. (c) BF₃ is trigonal planar; XeF₄ is square planar. (d) BF₃ is sp²; XeF₄ is traditionally labelled sp³d². (e) XeF₄ has two lone pairs opposite one another in the octahedral arrangement; BF₃ has none on boron. (f) Both are symmetrical and have cancelling bond dipoles in the ideal geometry, so both are non-polar.",
+    "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
+  ],
+  [
+    "CASE STUDY 2 — Molecular orbitals. A student studies C₂ and H₂. (a) State the MO bond-order formula. (b) Give the bond order of C₂. (c) State its magnetic behaviour. (d) Give the bond order of H₂. (e) State the magnetic behaviour of H₂. (f) Explain what a zero MO bond order predicts in the simple model.",
+    "(a) BO = ½(N_b − N_a). (b) C₂ has bond order 2. (c) It is diamagnetic. (d) H₂ has bond order 1. (e) H₂ is diamagnetic because both electrons are paired in σ1s. (f) Zero bond order means bonding and antibonding contributions cancel in the simple MO model, so no stable ordinary bond is predicted by that model.",
+    "Award 2 marks for each part (a)–(f), with credit for formula, both bond orders, both magnetic conclusions and the meaning of zero bond order."
+  ]
+]

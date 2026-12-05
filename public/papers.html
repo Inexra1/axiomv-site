@@ -207,7 +207,11 @@
       }
       var key = document.getElementById("paper-tabs");
       key.innerHTML = data.papers.map(function (p, i) {
-        return '<button type="button" role="tab" data-paper="' + (i + 1) + '" aria-selected="' + ((i + 1) === paperNo) + '">Paper ' + (i + 1) + ' <span class="count">· ' + Esc(p.level) + "</span></button>";
+        /* The label is fully wrapped in spans. With bare text between two spans the
+           text became an anonymous flex item that stretched, leaving a gap in the
+           middle of the pill on a narrow screen. */
+        return '<button type="button" role="tab" data-paper="' + (i + 1) + '" aria-selected="' + ((i + 1) === paperNo) + '">' +
+          '<span class="tnum">Paper ' + (i + 1) + '</span> <span class="count">· ' + Esc(p.level) + "</span></button>";
       }).join("");
       key.querySelectorAll("button").forEach(function (b) {
         b.addEventListener("click", function () { paperNo = +b.dataset.paper; view = "paper"; load(); setUrl(true); });

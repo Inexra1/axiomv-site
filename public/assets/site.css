@@ -167,6 +167,7 @@ mark{background:#fff3c4;color:inherit;padding:0 2px;border-radius:3px}
 .tabsbar a,.tabsbar button{min-height:40px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font:inherit;font-size:13.5px;font-weight:700;cursor:pointer;color:#2d4a66;text-decoration:none;display:inline-flex;align-items:center}
 .tabsbar a[aria-current=page],.tabsbar button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
 .tabsbar .count{font-weight:600;opacity:.75}
+.tabsbar .tnum{white-space:nowrap}
 
 /* Cards */
 .grid{display:grid;gap:14px}
@@ -192,6 +193,14 @@ footer.site p+p{margin-top:10px}
 }
 @media(max-width:560px){
   body{font-size:15.5px}
+  /* A wrapped pill with a long label left a gap in the middle of the row,
+     because the text became a single anonymous flex item that stretched.
+     Stack the tabs full-width on a phone instead. */
+  .tabsbar{flex-direction:column;align-items:stretch;gap:6px}
+  .tabsbar a,.tabsbar button{width:100%;justify-content:flex-start;text-align:left}
+  .tabsbar button{display:block;white-space:normal;line-height:1.35}
+  .tabsbar .tnum{display:block;white-space:nowrap}
+  .tabsbar .count{display:block;opacity:.72}
   .panel{padding:17px;border-radius:12px}
   .q{grid-template-columns:26px 1fr;gap:8px}
   .q .qm{float:none;display:inline-block;margin:0 0 4px 0}

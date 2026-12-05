@@ -125,8 +125,8 @@
     "2 marks for correct MO filling/conclusion; 1 mark for bond order; 1 mark for magnetic result; 1 mark for reasoning."
   ],
   [
-    "A student compares KBr with NH₄⁺. Explain the main bonding difference and predict one consequence for electrical conductivity.",
-    " KBr is an ionic solid with oppositely charged ions in a lattice; NH₄⁺ is represented as a covalent species with shared electron pairs. The ionic solid does not conduct as a solid because ions are fixed, but can conduct when molten or in aqueous solution if ions are mobile. A molecular covalent substance generally lacks mobile ions and does not conduct in the same way.",
+    "Compare the bonding in potassium bromide with the bonding within hydrogen chloride molecules, then explain the conductivity difference between solid KBr and gaseous HCl.",
+    "KBr is an ionic solid containing K⁺ and Br⁻ ions in a lattice; HCl molecules contain a polar covalent H—Cl bond. In solid KBr the ions are fixed and cannot carry charge, while gaseous HCl consists of neutral molecules and does not provide mobile ions. When KBr is molten or dissolved, its ions can move and conduct.",
     "2 marks for bonding distinction; 2 marks for solid/molten conductivity; 2 marks for appropriate comparison."
   ],
   [
@@ -135,7 +135,7 @@
     "2 marks for ${v.di}; 2 marks for H₂; 2 marks for comparison."
   ],
   [
-    "Explain how hydrogen bonding between HF molecules affects a physical property, and distinguish it from covalent bonding within each molecule.",
+    "Explain why intermolecular hydrogen bonding between HF molecules affects boiling behaviour, and distinguish it from the H—F covalent bond.",
     "Hydrogen bonding is an intermolecular attraction between a polar X—H donor and a lone-pair acceptor. It can increase boiling point and viscosity because extra energy is needed to separate molecules. It does not involve breaking the covalent X—H bonds within each molecule.",
     "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
   ],

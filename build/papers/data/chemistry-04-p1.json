@@ -5,12 +5,12 @@
     "1 mark for the correct electron count."
   ],
   [
-    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "For an atom in a Lewis diagram, how is its formal charge obtained from valence, lone-pair and bond electrons?",
     "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
     "1 mark for the correct expression."
   ],
   [
-    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "Describe the orientation of the overlap that creates a sigma bond.",
     "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
     "1 mark for head-on overlap along the axis."
   ],
@@ -20,12 +20,12 @@
     "1 mark for the correct molecular shape."
   ],
   [
-    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "A triple covalent bond has how many sideways-overlap components?",
     "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
     "1 mark for two pi bonds."
   ],
   [
-    "State the molecular-orbital expression for bond order.",
+    "Give the calculation rule for the bond order of a molecule using MO theory.",
     "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
     "1 mark for the expression."
   ],
@@ -45,7 +45,7 @@
     "1 mark for the appropriate hybridisation label."
   ],
   [
-    "Identify the two essential participants in a conventional hydrogen bond.",
+    "What must be present for a conventional hydrogen bond to form?",
     "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
     "1 mark for donor and acceptor."
   ],
@@ -60,7 +60,7 @@
     "1 mark for electron-domain count; 1 mark for correct shape reasoning."
   ],
   [
-    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "Compare the way a sigma bond and a pi bond are formed.",
     "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
     "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
   ],
@@ -80,7 +80,7 @@
     "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
   ],
   [
-    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "A diatomic molecule has 10 bonding-MO electrons and 4 antibonding-MO electrons. Find its bond order.",
     "BO = ½(10 − 4) = 3. The bond order is 3.",
     "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
   ],
@@ -100,7 +100,7 @@
     "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
   ],
   [
-    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "Put the three carbon–carbon bond types in order of increasing bond multiplicity and relate this to length.",
     "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
     "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
   ],
@@ -141,7 +141,7 @@
   ],
   [
     "CASE STUDY 1 — Bonding and shape. A laboratory model contains BF₃ and H₂O. (a) State the central-atom electron-domain count for each. (b) Give the electron-domain arrangement for each. (c) State the molecular shape of each. (d) Identify the traditional hybridisation label for each. (e) Explain how lone pairs alter the shape. (f) State whether symmetry alone is sufficient to decide molecular polarity.",
-    "(a) BF₃: 3 domains; H₂O: 4 domains. (b) BF₃: trigonal planar; H₂O: tetrahedral. (c) BF₃: trigonal planar; H₂O: bent. (d) BF₃: sp²; H₂O: sp³. (e) Lone pairs repel more strongly than bonding pairs and change the atom positions, so the molecular shape can differ from electron-domain geometry. (f) No. Polarity depends on both bond dipoles and their vector sum in the actual geometry.",
+    "(a) BF₃ has three domains; H₂O has four. (b) BF₃ is trigonal planar; H₂O has tetrahedral electron-domain arrangement. (c) BF₃ is trigonal planar; H₂O is bent. (d) BF₃ is sp²; H₂O is sp³ in the traditional model. (e) Lone pairs repel more strongly and change the positions of bonded atoms. (f) VSEPR is qualitative and does not calculate exact bond energies or angles.",
     "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
   ],
   [

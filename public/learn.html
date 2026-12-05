@@ -43,7 +43,7 @@ footer{margin-top:44px;padding:25px 0;background:#fff;border-top:1px solid var(-
 <section class="hero"><div class="wrap">
 <div class="eyebrow">AxiomV Learn · Free for everyone</div>
 <h1>Build your Class 11 foundation.</h1>
-<p>Choose a chapter to open its current learning resource. A roadmap is not the same as full notes; the directory shows the status of each subject and chapter. No account is required.</p>
+<p>Choose a chapter to open its current learning resource. A roadmap is not the same as full notes; the directory shows the status of each subject and chapter. No account is required. Topic maps follow the CBSE 2026–27 Class XI syllabi; they are not full notes. <a href="https://cbseacademic.nic.in/curriculum_2027.html" target="_blank" rel="noopener noreferrer">Official CBSE curriculum</a>.</p>
 <div class="tools"><input id="search" type="search" placeholder="Search a subject or chapter…" aria-label="Search subjects and chapters"><a class="tab" href="progress.html" style="text-decoration:none">My progress</a><a class="tab" href="papers.html" style="text-decoration:none">Paper planner (blueprint only)</a></div>
 </div></section>
 <div class="wrap">
@@ -119,6 +119,7 @@ footer{margin-top:44px;padding:25px 0;background:#fff;border-top:1px solid var(-
   const note=document.createElement('p');note.className='subnote';
   note.textContent=list.filter(c=>c.status==='notes').length+' of '+list.length+' chapters have dedicated lesson pages; the rest are roadmaps.';
   card.querySelector('.subnote').insertAdjacentElement('afterend',note);
+  if(card.dataset.subject==='chemistry'){const formative=document.createElement('p');formative.className='subnote';formative.textContent='CBSE 2026–27 also lists selected s-/p-block and gaseous-state material for formative assessment only; see the official syllabus.';note.insertAdjacentElement('afterend',formative);}
   card.querySelectorAll('.chapter').forEach(link=>{
    const c=list.find(x=>x.title===link.querySelector('strong')?.textContent.trim());
    if(c){link.dataset.search=[c.title,c.focus,...c.lessons,...c.keywords].join(' ').toLowerCase();const small=link.querySelector('small');if(small)small.textContent=c.status==='notes'?'Open lesson · Notes and practice':'Open roadmap · Full notes not yet published';}

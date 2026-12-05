@@ -1,0 +1,152 @@
+[
+[
+"Define the inverse of a relation R.",
+"R⁻¹ = {(b, a) : (a, b) ∈ R}, obtained by reversing every pair.",
+"1 mark."
+],
+[
+"What is the domain and range of f(x) = log₃ x?",
+"Domain (0, ∞), range R.",
+"1 mark for each."
+],
+[
+"Find f(0) and f(5) for f(x) = |x − 2|.",
+"f(0) = 2 and f(5) = 3.",
+"1 mark."
+],
+[
+"If f(x) = x² + 2x, find f(−1).",
+"f(−1) = 1 − 2 = −1.",
+"1 mark."
+],
+[
+"How many subsets does A × B have when n(A) = 2 and n(B) = 3?",
+"A × B has 6 elements, so it has 2⁶ = 64 subsets — each one a relation.",
+"1 mark for 6; 1 mark for 64."
+],
+[
+"State the condition for a function to be onto.",
+"Every element of the co-domain must be the image of at least one element of the domain.",
+"1 mark."
+],
+[
+"Evaluate [0.99] and [−0.01].",
+"[0.99] = 0 and [−0.01] = −1, since −1 is the greatest integer not exceeding −0.01.",
+"1 mark."
+],
+[
+"Find the domain of f(x) = √(x² + 1).",
+"R, because x² + 1 > 0 for every real x.",
+"1 mark."
+],
+[
+"If f(x) = 3x, find f(f(1)).",
+"f(1) = 3, so f(f(1)) = f(3) = 9.",
+"1 mark."
+],
+[
+"Is the relation {(1, 1), (2, 2)} on {1, 2} symmetric?",
+"Yes. The only pairs are the diagonal ones, and each is its own reverse.",
+"1 mark."
+],
+[
+"Explain the difference between a one-one function and an onto function.",
+"One-one is a condition on the inputs: different inputs must give different outputs. Onto is a condition on the co-domain: every element of it must be reached. A function can satisfy either without the other — x² on R is neither, x³ on R is both.",
+"1 mark for each definition; 1 mark for an example separating them."
+],
+[
+"Find the range of f(x) = 4 − x².",
+"The square term is at least 0, so 4 − x² ≤ 4, and it falls without bound as |x| grows. The range is (−∞, 4].",
+"1 mark for the bound; 1 mark for the interval."
+],
+[
+"State whether the function f(x) = x³ is one-one on R and justify in one line.",
+"Yes. Cubing is strictly increasing, so a³ = b³ forces a = b.",
+"1 mark for yes; 1 mark for the reason."
+],
+[
+"If f(x) = 2x − 1 and g(x) = x + 3, find (f/g)(x) and its domain.",
+"(f/g)(x) = (2x − 1)/(x + 3), defined for all reals except x = −3.",
+"1 mark for the rule; 1 mark for the domain."
+],
+[
+"Find the value of log₂ 16 − log₂ 2.",
+"log₂ 16 = 4 and log₂ 2 = 1, so the difference is 3.",
+"1 mark."
+],
+[
+"Let f(x) = 1/(x − 4). Find f⁻¹ and verify that f(f⁻¹(x)) = x.",
+"Put y = 1/(x − 4), so x − 4 = 1/y and x = 4 + 1/y. Thus f⁻¹(x) = 4 + 1/x, defined for x ≠ 0. Then f(f⁻¹(x)) = 1/((4 + 1/x) − 4) = 1/(1/x) = x, as required.",
+"1 mark for solving for x; 1 mark for the inverse; 1 mark for the verification."
+],
+[
+"Show that f : R → R, f(x) = 3 − 2x³ is a bijection.",
+"One-one: 3 − 2a³ = 3 − 2b³ gives a³ = b³ and a = b. Onto: for b ∈ R take a = ((3 − b)/2)^(1/3), a real number, and f(a) = b. Being both, f is bijective.",
+"1 mark for one-one; 2 marks for onto with a valid pre-image; 1 mark for the conclusion."
+],
+[
+"Find the domain of f(x) = log(x² − 9).",
+"The argument must be positive: x² − 9 > 0, so x < −3 or x > 3, and the domain is (−∞, −3) ∪ (3, ∞).",
+"1 mark for the inequality; 1 mark for the solution set; 1 mark for the open intervals."
+],
+[
+"A relation R on {1, 2, 3, 4} is a R b when a − b is even. List the classes and verify that they partition the set.",
+"The classes are {1, 3} and {2, 4}: pairs with an even difference have the same parity. Both classes are non-empty, they share no element, and their union is the whole set, so they partition it.",
+"1 mark for each class; 1 mark for the three partition conditions."
+],
+[
+"Let f(x) = √(x − 1) and g(x) = x² + 2. Find (g ∘ f)(x) and its domain.",
+"(g ∘ f)(x) = (√(x − 1))² + 2 = x + 1. The inner root needs x ≥ 1, so even though the simplified formula is defined everywhere, the domain of the composite is [1, ∞).",
+"1 mark for the composite; 1 mark for the simplification; 1 mark for the domain with the caution."
+],
+[
+"Find the range of f(x) = (2x + 1)/(x − 3).",
+"Let y = (2x + 1)/(x − 3). Then y(x − 3) = 2x + 1, so x(y − 2) = 3y + 1 and x = (3y + 1)/(y − 2). This is real for every y ≠ 2, so the range is R − {2}.",
+"1 mark for solving for x; 1 mark for the excluded value; 1 mark for the range."
+],
+[
+"Let f(x) = x² − 4x + 5 for x ≥ 2. Show that f is one-one on this restricted domain and find its inverse.",
+"Write f(x) = (x − 2)² + 1. If f(a) = f(b) with a, b ≥ 2 then (a − 2)² = (b − 2)². Since both a − 2 and b − 2 are non-negative, taking roots gives a − 2 = b − 2, so a = b. For the inverse, solve y = (x − 2)² + 1 to get x = 2 + √(y − 1), so f⁻¹(y) = 2 + √(y − 1) with domain [1, ∞).",
+"2 marks for the completion of the square; 2 marks for the one-one argument; 1 mark for the inverse."
+],
+[
+"A relation R on the set of all people is defined by a R b when a and b were born in the same year. Determine whether R is an equivalence relation and describe its classes.",
+"Reflexive: everyone was born in the same year as themselves. Symmetric: if a and b share a birth year, so do b and a. Transitive: if a and b share a year and b and c share a year, all three share that year. R is an equivalence relation, and the classes are the sets of people born in each particular year.",
+"1 mark for each property with reason; 1 mark for the description of the classes."
+],
+[
+"Find the domain and range of f(x) = 1/√(4 − x²).",
+"The quantity under the root must be positive and the denominator non-zero, so 4 − x² > 0, giving −2 < x < 2. On that domain the denominator ranges over (0, 2], so the reciprocal ranges over [0.5, ∞).",
+"2 marks for the domain; 2 marks for the range; 1 mark for the reasoning."
+],
+[
+"Show, with a counterexample, that the composition of functions is not commutative, using f(x) = x² − 1 and g(x) = 2x + 3.",
+"(f ∘ g)(x) = (2x + 3)² − 1 = 4x² + 12x + 8, while (g ∘ f)(x) = 2(x² − 1) + 3 = 2x² + 1. At x = 0 the first gives 8 and the second gives 1, so the composites differ.",
+"2 marks for each composite; 1 mark for the counterexample."
+],
+[
+"Let f(x) = x² for x < 0 and f(x) = x + 2 for x ≥ 0. (a) Find f(−3), f(0) and f(2). (b) Find the range. (c) Determine whether f is one-one.",
+"(a) f(−3) = 9, f(0) = 2 and f(2) = 4. (b) For x < 0 the values are (0, ∞); for x ≥ 0 they are [2, ∞). The union is [2, ∞) together with (0, ∞), which is (0, ∞). (c) f is not one-one: f(−1) = 1 and f(−2) = 4, while f(2) = 4 as well, so −2 and 2 share the output 4.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Show that f(x) = (3x + 2)/(x − 1) is one-one on its domain and find its range.",
+"Domain is R − {1}. If f(a) = f(b) then (3a + 2)(b − 1) = (3b + 2)(a − 1), so 3ab − 3a + 2b − 2 = 3ab − 3b + 2a − 2, giving −5a + 5b = 0 and a = b. For the range, y(x − 1) = 3x + 2 gives x(y − 3) = y + 2, so x = (y + 2)/(y − 3), which exists for every y ≠ 3. The range is R − {3}.",
+"2 marks for one-one; 2 marks for solving for x; 2 marks for the range."
+],
+[
+"A function f is defined by f(x) = [x] for 0 ≤ x < 3 and f(x) = x for x ≥ 3. (a) Sketch the description by listing values. (b) Find f(2.5), f(3) and f(4.5). (c) State the range. (d) Explain why f is not one-one.",
+"(a) On [0,1) the value is 0, on [1,2) it is 1, on [2,3) it is 2, and from 3 onward the graph is the line y = x. (b) f(2.5) = 2, f(3) = 3, f(4.5) = 4.5. (c) The range is {0, 1, 2} ∪ [3, ∞). (d) Every x in [0, 1) shares the output 0, so many inputs give one output.",
+"2 marks for (a); 2 marks for (b); 1 mark for (c); 1 mark for (d)."
+],
+[
+"Read the situation and answer all parts. A rectangle is inscribed in a semicircle of radius 6 cm with its base on the diameter. If the half-width of the rectangle is x, its height is √(36 − x²). (a) Write the area as a function of x. (b) State the domain of the area function. (c) Find the area when x = 3. (d) Explain, without calculus, why the area is zero at both ends of the domain.",
+"(a) The width is 2x and the height √(36 − x²), so A(x) = 2x√(36 − x²). (b) The half-width cannot exceed the radius and must be positive, so 0 < x < 6. (c) A(3) = 6√27 = 31.2 cm². (d) At x → 0 the width shrinks to nothing; at x → 6 the height shrinks to nothing. In both limits the rectangle degenerates to a segment, so the area must vanish at the endpoints.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A mobile data plan costs ₹150 for the first 2 GB and ₹100 for each additional GB or part of a GB, so C(d) = 150 + 100([d] − 1) for d > 2, where d is measured continuously. (a) Find C(2), C(2.4) and C(4). (b) State the domain and range of C for 0 < d ≤ 4. (c) Explain why C is a step function and where it is discontinuous. (d) A user wants a formula giving the cost directly from the number of whole gigabytes, and proposes C = 150 + 100(d − 2). Explain what that formula assumes and when it is wrong.",
+"(a) C(2) = 150, C(2.4) = 150 + 100(3 − 1) = 350 since the part gigabyte counts as the next whole one, and C(4) = 150 + 100(3) = 450. (b) The domain is (0, 4] and the range is {150, 250, 350, 450}. (c) The cost is constant within each whole-gigabyte interval and jumps by 100 at each integer, so the graph is a staircase with jumps at d = 3 and d = 4. (d) The proposed formula is linear and counts part gigabytes proportionally, which is only correct when d is a whole number; for d = 2.4 it gives 190 instead of the correct 350.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

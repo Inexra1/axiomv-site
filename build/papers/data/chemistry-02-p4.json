@@ -1,0 +1,152 @@
+[
+[
+"What is the angular momentum of an electron in the n = 2 orbit according to Bohr?",
+"mvr = nh/2π = 2h/2π = h/π.",
+"1 mark."
+],
+[
+"What does the principal quantum number n indicate?",
+"The main energy level or shell of the electron, and hence roughly its distance from the nucleus.",
+"1 mark."
+],
+[
+"Calculate the energy of a photon of frequency 1.0 × 10¹⁵ Hz. (h = 6.626 × 10⁻³⁴ J s)",
+"E = 6.626 × 10⁻¹⁹ J, about 4.1 eV.",
+"1 mark."
+],
+[
+"How many electrons can the n = 2 shell hold?",
+"Eight: two in 2s and six in 2p.",
+"1 mark."
+],
+[
+"State the formula for the number of orbitals in a shell.",
+"n² orbitals in the nth shell.",
+"1 mark."
+],
+[
+"Give the ground-state configuration of aluminium (Z = 13).",
+"1s² 2s² 2p⁶ 3s² 3p¹.",
+"1 mark."
+],
+[
+"What is meant by the term 'excited state'?",
+"Any state of an atom in which at least one electron occupies a level above the lowest available one.",
+"1 mark."
+],
+[
+"Why is the electronic configuration of palladium anomalous in the expected pattern?",
+"Palladium is [Kr] 4d¹⁰ with an empty 5s, rather than the expected 4d⁸ 5s², because the filled d subshell is more stable.",
+"1 mark."
+],
+[
+"Which transition gives the longest wavelength in the Pfund series?",
+"The closest gap: n = 6 to n = 5, since energy differences shrink as n grows.",
+"1 mark."
+],
+[
+"State in one line what a wave function represents.",
+"A mathematical function whose square gives the probability density of finding the electron at a point.",
+"1 mark."
+],
+[
+"Explain why the hydrogen atom's spectral lines fall into series.",
+"Every downward transition must end at some particular lower level. All transitions ending at n = 1 form the Lyman series, those ending at n = 2 the Balmer series, and so on, so the lines naturally group by their final level.",
+"1 mark for the idea of a fixed final level; 1 mark for naming at least two series."
+],
+[
+"Calculate the energy required to remove an electron from the n = 3 level of hydrogen.",
+"From E = −13.6/n² eV, E₃ = −1.51 eV, so 1.51 eV is needed, about 2.4 × 10⁻¹⁹ J.",
+"1 mark for the level energy; 1 mark for the ionisation energy in both units."
+],
+[
+"Explain why the 2p orbital cannot hold more than six electrons.",
+"The p subshell has three orbitals, distinguished by m_l = −1, 0, 1. Each orbital holds at most two electrons of opposite spin, giving 3 × 2 = 6.",
+"1 mark for three orbitals; 1 mark for the Pauli limit."
+],
+[
+"A photon and an electron have the same energy of 100 eV. Which has the shorter wavelength? Justify.",
+"The electron. For a given energy the electron's momentum is √(2mK), and its wavelength h/p is larger than the photon's hc/E in absolute size — equivalently, 100 eV photons have wavelengths around 12 nm while 100 eV electrons have wavelengths around 0.12 nm.",
+"1 mark for the answer; 2 marks for the justification."
+],
+[
+"Give two reasons why the Rutherford model could not explain the stability of the atom.",
+"A circulating electron is accelerating and should radiate continuously, losing energy and spiralling into the nucleus. The model also predicted a continuous spectrum, whereas atoms emit discrete lines.",
+"1 mark for each reason."
+],
+[
+"Calculate the wavelength of an electron with kinetic energy 1.0 eV.",
+"K = 1.602 × 10⁻¹⁹ J, so p = √(2mK) = 5.40 × 10⁻²⁵ kg m s⁻¹ and λ = h/p = 1.23 × 10⁻⁹ m, about 1.2 nm.",
+"1 mark for K in joules; 1 mark for p; 1 mark for λ."
+],
+[
+"Write the electronic configurations of Mg, Mg²⁺ and explain the order of removal of electrons.",
+"Mg: [Ne] 3s². Removing two electrons gives Mg²⁺: [Ne]. The 3s electrons are the outermost and highest in energy, so they are removed first.",
+"1 mark for each configuration; 1 mark for the explanation."
+],
+[
+"Calculate the energy released when an electron falls from n = 4 to n = 1 in hydrogen.",
+"E₄ = −0.85 eV and E₁ = −13.6 eV, so the energy released is 12.75 eV, which is 2.04 × 10⁻¹⁸ J.",
+"1 mark for each level; 1 mark for the difference in both units."
+],
+[
+"Explain why the 3s, 3p and 3d orbitals have different energies in a multi-electron atom but the same energy in hydrogen.",
+"In hydrogen there is only one electron, so the only thing that matters is n; orbitals with the same n therefore have the same energy. In a multi-electron atom the inner electrons shield the outer ones, and orbitals with lower l penetrate closer to the nucleus and are less shielded, so 3s, 3p and 3d separate in energy.",
+"1 mark for hydrogen's degeneracy; 1 mark for shielding; 1 mark for penetration."
+],
+[
+"State the Aufbau principle and give one exception to its straightforward application.",
+"Electrons fill the lowest available energy orbital first. Chromium is the classic exception: instead of 3d⁴ 4s² it adopts 3d⁵ 4s¹ because the half-filled d subshell is more stable.",
+"1 mark for the principle; 2 marks for the exception."
+],
+[
+"Find the wavelength of the third line of the Balmer series (n = 5 to n = 2). (R_H = 1.097 × 10⁷ m⁻¹)",
+"1/λ = R_H(1/4 − 1/25) = 1.097 × 10⁷ × 21/100 = 2.304 × 10⁶ m⁻¹, so λ = 434 nm.",
+"1 mark for the substitution; 1 mark for the wave number; 1 mark for 434 nm."
+],
+[
+"Derive the expression for the radius of the nth Bohr orbit and evaluate it for n = 1.",
+"Electrostatic attraction provides the centripetal force: mv²/r = ke²/r², so mv² = ke²/r. Quantising angular momentum, mvr = nh/2π. Dividing the first relation into the second gives r = n²h²/(4π²mke²). For n = 1 this gives 0.529 × 10⁻¹⁰ m, the Bohr radius.",
+"2 marks for the force balance; 1 mark for quantisation; 2 marks for the final expression and value."
+],
+[
+"Explain the difference between the emission and absorption spectra of the same element and state how they relate.",
+"The emission spectrum consists of bright lines at the frequencies emitted when electrons fall to lower levels. The absorption spectrum consists of dark lines at the same frequencies, produced when electrons rise between the same pairs of levels, so the two line positions match exactly.",
+"2 marks for each spectrum; 1 mark for their correspondence."
+],
+[
+"Calculate the energy of the photon emitted in the transition n = 5 to n = 2 and state its colour. (R_H = 1.097 × 10⁷ m⁻¹)",
+"1/λ = R_H(1/4 − 1/25) = 2.304 × 10⁶ m⁻¹, so λ = 434 nm. The photon energy is hc/λ = 4.58 × 10⁻¹⁹ J = 2.86 eV, and 434 nm appears as blue-violet light.",
+"2 marks for the wavelength; 2 marks for the energy; 1 mark for the colour."
+],
+[
+"A student writes the configuration of Fe³⁺ as [Ar] 3d³ 4s². Identify the error and correct it.",
+"The 3d electrons are not lower in energy than 4s once the subshells are occupied, and the general rule for forming ions of the transition metals is to remove the 4s electrons before the 3d ones. Removing three electrons from Fe ([Ar] 3d⁶ 4s²) gives Fe³⁺: [Ar] 3d⁵ — no 4s electrons remain, and a half-filled d subshell results.",
+"2 marks for identifying the error; 2 marks for the correct configuration; 1 mark for the reason."
+],
+[
+"Using the Rydberg formula, find the shortest wavelength in the Lyman series and state the region of the spectrum.",
+"(a) The shortest wavelength corresponds to the largest gap, n = ∞ to n = 1: 1/λ = R_H(1 − 0) = 1.097 × 10⁷ m⁻¹, so λ = 91.2 nm. (b) That lies in the ultraviolet. (c) Any finite starting level gives a smaller gap and therefore a longer wavelength, so 91.2 nm is the limit of the series.",
+"2 marks for the wave number; 1 mark for the wavelength; 1 mark for the region; 2 marks for the reasoning."
+],
+[
+"(a) Write the configuration of phosphorus (Z = 15). (b) State how many unpaired electrons it has. (c) Explain the basis of the answer to (b). (d) Predict whether phosphorus is paramagnetic.",
+"(a) Ne: 1s² 2s² 2p⁶ 3s² 3p³, that is [Ne] 3s² 3p³. (b) Three unpaired electrons. (c) The three 3p electrons occupy the three p orbitals singly with parallel spins, in accordance with Hund's rule. (d) It is paramagnetic, because unpaired electrons give a net magnetic moment.",
+"1 mark for (a); 1 mark for (b); 2 marks for (c); 1 mark for (d) with the reason."
+],
+[
+"(a) State two experimental observations that classical physics could not explain. (b) Name the models or theories introduced to explain them. (c) State one limitation of the Bohr model.",
+"(a) The photoelectric effect and the discrete line spectra of atoms — also black-body radiation. (b) The photon concept (Planck and Einstein) explained the photoelectric effect, and Bohr's quantised orbits explained the hydrogen spectrum. (c) The Bohr model works only for hydrogen-like species and cannot explain multi-electron spectra or line intensities.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A hydrogen atom is in the n = 2 state. (a) State the energy of that state. (b) Find the longest wavelength photon it can absorb to reach a higher level and name the transition. (c) Explain why it cannot absorb a photon of 100 nm and be ionised with no kinetic energy. (d) Calculate the minimum energy required to ionise it.",
+"(a) −3.40 eV. (b) The smallest gap is to n = 3, so the absorbed photon carries 3.40 − 1.51 = 1.89 eV, with wavelength 1240/1.89 = 656 nm, the n = 2 to n = 3 transition. (c) A 100 nm photon carries 12.4 eV, far more than the 3.40 eV needed, so the atom would be ionised with the excess appearing as kinetic energy — it cannot be absorbed exactly. (d) 3.40 eV, that is 5.45 × 10⁻¹⁹ J.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. An experiment shines light of increasing frequency on a metal surface and measures the stopping potential. The data give a straight line whose slope is 4.14 × 10⁻¹⁵ V s and whose intercept on the frequency axis is 5.0 × 10¹⁴ Hz. (a) State what the slope represents and its value in SI units. (b) Calculate the work function. (c) Calculate the stopping potential at 1.0 × 10¹⁵ Hz. (d) Explain why the graph is a straight line.",
+"(a) The slope is h/e, which should equal Planck's constant divided by the electronic charge, 6.626 × 10⁻³⁴/1.602 × 10⁻¹⁹ = 4.14 × 10⁻¹⁵ J s C⁻¹, which is the same number in volts per hertz. (b) The intercept gives the threshold frequency, so φ = hν₀ = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.31 × 10⁻¹⁹ J = 2.07 eV. (c) At 1.0 × 10¹⁵ Hz the photon energy is 4.14 eV, so the stopping potential is 4.14 − 2.07 = 2.07 V. (d) Because K_max = hν − φ is linear in ν, and the stopping potential is K_max/e, so the graph is a straight line of slope h/e.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

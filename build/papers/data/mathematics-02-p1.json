@@ -1,0 +1,152 @@
+[
+[
+"If A = {1, 2} and B = {3, 4}, write A × B in roster form.",
+"A × B = {(1, 3), (1, 4), (2, 3), (2, 4)} — first entries from A, second from B.",
+"1 mark for the four pairs."
+],
+[
+"How many elements does A × B have if n(A) = 4 and n(B) = 6?",
+"n(A × B) = 4 × 6 = 24.",
+"1 mark."
+],
+[
+"Define a relation from A to B.",
+"Any subset of A × B.",
+"1 mark."
+],
+[
+"State the definition of a function from A to B.",
+"A relation in which each element of A has exactly one image in B.",
+"1 mark."
+],
+[
+"Find [3.9] and [−2.1].",
+"[3.9] = 3 and [−2.1] = −3, since −3 is the greatest integer not exceeding −2.1.",
+"1 mark for both values."
+],
+[
+"What is the domain of f(x) = 1/(x + 5)?",
+"All reals except −5: R − {−5}.",
+"1 mark."
+],
+[
+"Write the range of the modulus function f(x) = |x|.",
+"[0, ∞).",
+"1 mark."
+],
+[
+"Evaluate sgn(−7) and sgn(0).",
+"sgn(−7) = −1 and sgn(0) = 0.",
+"1 mark."
+],
+[
+"If f(x) = 2x + 1, find f(3) and f(−1).",
+"f(3) = 7 and f(−1) = −1.",
+"1 mark for both."
+],
+[
+"A relation R on A = {1, 2, 3} is {(1, 1), (2, 2)}. Is it reflexive?",
+"No. It does not contain (3, 3), so the element 3 is not related to itself.",
+"1 mark."
+],
+[
+"Explain the difference between the co-domain and the range of a function.",
+"The co-domain is the set declared as the target when the function is defined, whereas the range is the set of values actually attained. The range is always a subset of the co-domain and may be a proper subset.",
+"1 mark for the co-domain as declared; 1 mark for the range as attained, with the subset relation."
+],
+[
+"Write in set-builder form the relation R = {(1, 4), (2, 5), (3, 6)} on the set A = {1, 2, 3, 4, 5, 6}.",
+"Each second entry is three more than the first, so R = {(a, b) : b = a + 3, a ∈ {1, 2, 3}}.",
+"1 mark for recognising the rule; 1 mark for the set-builder notation."
+],
+[
+"Find the domain of f(x) = √(2x − 6).",
+"The root requires 2x − 6 ≥ 0, so x ≥ 3 and the domain is [3, ∞).",
+"1 mark for the inequality; 1 mark for the interval."
+],
+[
+"Is the relation {(1, 2), (2, 3), (3, 1)} on {1, 2, 3} a function? Justify.",
+"Yes. Each of the three elements of the set appears exactly once as a first entry, so every input has a single output.",
+"1 mark for yes; 1 mark for the reason."
+],
+[
+"Find (f + g)(x) and its domain when f(x) = √x and g(x) = √(9 − x).",
+"(f + g)(x) = √x + √(9 − x). The domain is [0, ∞) ∩ (−∞, 9] = [0, 9].",
+"1 mark for the sum; 1 mark for [0, 9]."
+],
+[
+"If A has 3 elements and B has 2, how many relations are there from A to B, and how many of them are functions?",
+"A × B has 6 elements, so there are 2⁶ = 64 relations. A function chooses one of the 2 images for each of the 3 inputs, giving 2³ = 8 functions.",
+"1 mark for 64; 1 mark for the reasoning; 1 mark for 8."
+],
+[
+"Find the range of f(x) = x² − 4x + 7.",
+"Completing the square gives (x − 2)² + 3, so the minimum is 3 at x = 2 and the range is [3, ∞).",
+"1 mark for completing the square; 1 mark for the vertex; 1 mark for the range."
+],
+[
+"Let f(x) = 3x − 2 and g(x) = x². Find (f ∘ g)(x) and (g ∘ f)(x).",
+"(f ∘ g)(x) = 3x² − 2 and (g ∘ f)(x) = (3x − 2)² = 9x² − 12x + 4. They differ, so composition is not commutative.",
+"1 mark for each composite; 1 mark for the comment."
+],
+[
+"Show that f : R → R, f(x) = 4x + 9 is one-one.",
+"Suppose f(a) = f(b). Then 4a + 9 = 4b + 9, so 4a = 4b and a = b. Hence f is one-one.",
+"1 mark for assuming equal images; 1 mark for the algebra; 1 mark for the conclusion."
+],
+[
+"Find the domain of f(x) = (x + 1)/(x² − 9).",
+"The denominator is zero when x² = 9, that is x = 3 or x = −3, so the domain is R − {−3, 3}.",
+"1 mark for factorising; 1 mark for the domain."
+],
+[
+"A function f is defined on R by f(x) = |x − 3|. Find its range, and solve f(x) = 5.",
+"The modulus is never negative, so the range is [0, ∞). Solving |x − 3| = 5 gives x − 3 = 5 or x − 3 = −5, so x = 8 or x = −2.",
+"1 mark for the range; 2 marks for the two cases; 2 marks for both solutions."
+],
+[
+"Let A = {1, 2, 3, 4}. Define R on A by a R b when a + b is even. List R and state whether it is reflexive, symmetric and transitive.",
+"The sums that are even come from pairs of the same parity, so R = {(1,1),(1,3),(3,1),(3,3),(2,2),(2,4),(4,2),(4,4)}. Every element is paired with itself, so R is reflexive. The condition a + b even is unchanged when a and b are swapped, so R is symmetric. If a + b and b + c are both even then a and c have the same parity, so a + c is even and R is transitive. Hence R is an equivalence relation.",
+"1 mark for the list; 1 mark each for the three properties with reasons; 1 mark for the conclusion."
+],
+[
+"Find the domain and range of f(x) = √(x − 2) + 3.",
+"The root needs x ≥ 2, so the domain is [2, ∞). At x = 2 the value is 3, and as x grows the root grows without bound, so the range is [3, ∞).",
+"1 mark for the domain; 1 mark for the range; 1 mark for the reasoning."
+],
+[
+"Show that f : R → R, f(x) = x³ + 2 is bijective.",
+"One-one: if a³ + 2 = b³ + 2 then a³ = b³, and since the cube function is strictly increasing, a = b. Onto: given b ∈ R, take a = (b − 2)^(1/3), which is real, and f(a) = b. Being both, f is bijective.",
+"1 mark for one-one; 2 marks for onto with the pre-image; 1 mark for the conclusion."
+],
+[
+"A function f satisfies f(x) = 2x for x ≥ 0 and f(x) = x − 1 for x < 0. Find f(3), f(0), f(−2) and the range of f.",
+"f(3) = 6, f(0) = 0 using the first rule, and f(−2) = −3 using the second. For x ≥ 0 the values are [0, ∞); for x < 0 the values are all reals below −1. The range is therefore (−∞, −1) ∪ [0, ∞).",
+"1 mark for each value; 1 mark for the two pieces of the range; 1 mark for the union."
+],
+[
+"Read the situation and answer all parts. A school has sets S = {1, 2, 3} of sections and T = {A, B} of streams. (a) How many elements are in S × T? (b) How many relations are there from S to T? (c) How many of those relations are functions? (d) Give one relation that is not a function and explain why.",
+"(a) n(S × T) = 3 × 2 = 6. (b) Every subset of the 6 pairs is a relation, so there are 2⁶ = 64. (c) A function picks one stream for each of the 3 sections: 2³ = 8. (d) For example {(1, A), (1, B), (2, A)} sends section 1 to two streams, so it is not a function — an input must have a single image.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A taxi charges ₹50 for the first kilometre and ₹12 for each additional kilometre or part of a kilometre. Let f(x) be the fare for x kilometres, where x > 0. (a) Find f(1), f(1.5) and f(4). (b) Explain why the fare is a step function rather than a straight line. (c) Write a formula for f(x) in terms of the least integer greater than or equal to x. (d) State the range of f for 0 < x ≤ 3.",
+"(a) f(1) = 50, f(1.5) = 50 + 12 = 62 because the half kilometre is charged as a full part, and f(4) = 50 + 3(12) = 86. (b) The charge jumps by 12 at each whole kilometre and stays constant in between, so the graph is a staircase, not a line. (c) The number of charged parts beyond the first kilometre is ⌈x⌉ − 1, so f(x) = 50 + 12(⌈x⌉ − 1). (d) For 0 < x ≤ 3 the values ⌈x⌉ takes are 1, 2, 3, giving fares 50, 62 and 74, so the range is {50, 62, 74}.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Let f(x) = 1/(x + 2). Find f(−4), f(0) and the value of x for which f(x) = 1.",
+"f(−4) = 1/(−2) = −0.5 and f(0) = 0.5. Setting 1/(x + 2) = 1 gives x + 2 = 1, so x = −1.",
+"1 mark for each value; 1 mark for x = −1."
+],
+[
+"State whether the relation {(2, 4), (3, 9), (4, 16)} from A = {2, 3, 4} to B = {4, 9, 16, 25} is one-one, and whether it is onto.",
+"It is one-one, since the three inputs give three different outputs. It is not onto, since 25 in the co-domain is never attained.",
+"1 mark for one-one with reason; 1 mark for not onto with reason."
+],
+[
+"Find the value of x for which |x − 4| = 0, and interpret it on the graph of y = |x − 4|.",
+"|x − 4| = 0 only when x = 4. That point is the vertex of the V-shaped graph, where the curve touches the x-axis.",
+"1 mark for x = 4; 1 mark for the interpretation."
+]
+]

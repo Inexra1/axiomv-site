@@ -1,0 +1,152 @@
+[
+[
+"How many electrons can the 4f subshell hold?",
+"For l = 3 there are seven orbitals, each holding two electrons, so 14.",
+"1 mark."
+],
+[
+"State the Rydberg formula for hydrogen.",
+"1/λ = R_H(1/n₁² − 1/n₂²) with n₂ > n₁, where R_H = 1.097 × 10⁷ m⁻¹.",
+"1 mark."
+],
+[
+"What is the charge and mass of an electron?",
+"Charge −1.602 × 10⁻¹⁹ C and mass 9.109 × 10⁻³¹ kg.",
+"1 mark for each value."
+],
+[
+"Which series of hydrogen lines lies in the visible region?",
+"The Balmer series, with transitions ending at n = 2.",
+"1 mark."
+],
+[
+"Calculate the energy of a photon of wavelength 500 nm. (h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+"E = hc/λ = 6.626 × 10⁻³⁴ × 3.00 × 10⁸ / 5.00 × 10⁻⁷ = 3.98 × 10⁻¹⁹ J.",
+"1 mark."
+],
+[
+"What does the magnetic quantum number m_l describe?",
+"The orientation of an orbital in space, and hence how many orbitals a subshell has.",
+"1 mark."
+],
+[
+"Write the electronic configuration of the oxide ion, O²⁻ (Z = 8).",
+"O²⁻ has 10 electrons: 1s² 2s² 2p⁶, the neon configuration.",
+"1 mark."
+],
+[
+"What is meant by an absorption spectrum?",
+"A spectrum with dark lines where light of particular frequencies has been absorbed by atoms, each line marking an upward electronic transition.",
+"1 mark."
+],
+[
+"Define an atomic orbital in terms of probability.",
+"A region of space around the nucleus within which the probability of finding the electron is high — for example 90 per cent or more.",
+"1 mark."
+],
+[
+"What is the (n + l) rule used for?",
+"Ordering subshells by energy so that the filling order of electrons can be predicted: the lower (n + l) value fills first, and for equal values the lower n fills first.",
+"1 mark."
+],
+[
+"Explain why the energy of an electron in a hydrogen atom is negative.",
+"The zero of energy is taken when the electron is at rest infinitely far from the nucleus. Bound electrons are more strongly held than that, so energy must be released to bind them, making every bound level lower than the free state and therefore negative.",
+"1 mark for the zero convention; 1 mark for the consequence."
+],
+[
+"Calculate the energy of the electron in the n = 3 level of hydrogen. (E = −13.6/n² eV)",
+"E = −13.6/9 = −1.51 eV.",
+"1 mark for the substitution; 1 mark for the value with sign."
+],
+[
+"State two limitations of Bohr's model.",
+"It cannot explain the spectra of atoms with more than one electron, and it cannot account for the fine structure of the hydrogen spectrum or for the intensities of spectral lines. It also treats the electron as a particle on a definite orbit, which the uncertainty principle rules out.",
+"1 mark for each of two limitations."
+],
+[
+"Why is the 4s orbital lower in energy than the 3d orbital for potassium and calcium?",
+"Because of shielding and penetration: the 4s electron penetrates the inner shells and is less shielded by them than a 3d electron would be, so it feels a larger effective nuclear charge and its energy is lower despite the higher n.",
+"1 mark for penetration; 1 mark for shielding and effective nuclear charge."
+],
+[
+"Distinguish between a line spectrum and a continuous spectrum.",
+"A continuous spectrum contains all frequencies without gaps and is produced by incandescent solids. A line spectrum contains only particular frequencies and is produced by isolated atoms, each line corresponding to a fixed energy difference between levels.",
+"1 mark for each spectrum with its origin."
+],
+[
+"Calculate the frequency of the first line of the Lyman series. (R_H = 1.097 × 10⁷ m⁻¹, c = 3.00 × 10⁸ m s⁻¹)",
+"The first Lyman line is n = 2 to n = 1: 1/λ = R_H(1 − 1/4) = 8.228 × 10⁶ m⁻¹, so λ = 1.216 × 10⁻⁷ m and ν = c/λ = 2.47 × 10¹⁵ Hz.",
+"1 mark for the wave number; 1 mark for the wavelength; 1 mark for the frequency."
+],
+[
+"Calculate the wavelength of a photon of energy 3.0 eV. (h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+"3.0 eV = 4.8 × 10⁻¹⁹ J. Then λ = hc/E = 1.987 × 10⁻²⁵ / 4.8 × 10⁻¹⁹ = 4.1 × 10⁻⁷ m, that is 414 nm.",
+"1 mark for converting the energy; 1 mark for hc; 1 mark for the wavelength."
+],
+[
+"Write the electronic configurations of Fe (Z = 26) and Fe²⁺.",
+"Fe: [Ar] 3d⁶ 4s². Removing two electrons takes them from the 4s orbital first, giving Fe²⁺: [Ar] 3d⁶.",
+"1 mark for Fe; 2 marks for Fe²⁺ with the reason."
+],
+[
+"State the three quantum numbers needed to specify an orbital and the values each may take for a 3p orbital.",
+"n, l and m_l. For 3p: n = 3, l = 1 and m_l = −1, 0 or 1.",
+"2 marks for naming the quantum numbers; 1 mark for the values."
+],
+[
+"Explain what is meant by the dual nature of light and give one piece of evidence for each aspect.",
+"Light behaves both as a wave and as a stream of particles. Interference and diffraction are wave evidence, since only waves produce them; the photoelectric effect is particle evidence, because the energy of the ejected electrons depends on frequency rather than on intensity.",
+"1 mark for the statement; 1 mark for wave evidence; 1 mark for particle evidence."
+],
+[
+"Explain why the 3d subshell is not filled until after the 4s subshell in the first transition series.",
+"The (n + l) rule orders 4s (value 4) before 3d (value 5), and the 4s orbital is also lower in energy in this region because of its penetration. Only after 4s is occupied do the 3d orbitals begin to fill, which is why the first transition series starts at scandium.",
+"1 mark for the rule; 1 mark for penetration; 1 mark for the consequence."
+],
+[
+"Use the Rydberg formula to find the longest and shortest wavelengths of the Balmer series. (R_H = 1.097 × 10⁷ m⁻¹)",
+"The longest wavelength is the smallest energy gap, n = 3 to n = 2: 1/λ = R_H(1/4 − 1/9) = 1.524 × 10⁶ m⁻¹, so λ = 656 nm. The shortest comes from n = ∞ to n = 2: 1/λ = R_H/4 = 2.743 × 10⁶ m⁻¹, so λ = 365 nm. The series therefore lies between 365 nm and 656 nm.",
+"2 marks for the longest; 2 marks for the shortest; 1 mark for the range."
+],
+[
+"Explain, using the photoelectric equation, why increasing the intensity of light below the threshold frequency produces no electrons.",
+"The equation is K_max = hν − φ. Below the threshold, hν < φ, so the difference is negative and no electron can escape, however many photons arrive. Increasing intensity increases the number of photons, not the energy of each one, so the energy per photon remains below the work function.",
+"2 marks for the equation; 2 marks for the role of intensity; 1 mark for the conclusion."
+],
+[
+"Compare the Rutherford and Thomson models of the atom, and state the observation that destroyed the Thomson model.",
+"Thomson pictured electrons embedded in a uniform positive sphere, so the charge was spread throughout the atom. Rutherford concluded from α-scattering that the positive charge and most of the mass are concentrated in a tiny nucleus. Large-angle scattering could not occur if the positive charge were diffuse — that observation destroyed the Thomson model.",
+"2 marks for the Thomson picture; 2 marks for the Rutherford picture; 1 mark for the deciding observation."
+],
+[
+"The work function of caesium is 1.9 eV. Find the threshold frequency and the maximum kinetic energy of electrons emitted by light of wavelength 500 nm.",
+"The threshold satisfies hν₀ = 1.9 eV = 3.04 × 10⁻¹⁹ J, so ν₀ = 4.6 × 10¹⁴ Hz. For 500 nm the photon energy is 3.98 × 10⁻¹⁹ J = 2.48 eV, so K_max = 2.48 − 1.9 = 0.58 eV, that is 9.3 × 10⁻²⁰ J.",
+"2 marks for the threshold frequency; 2 marks for the photon energy; 1 mark for K_max."
+],
+[
+"An electron in hydrogen falls from n = 4 to n = 2. (a) Calculate the emitted photon's energy in eV. (b) Calculate its wavelength. (c) Name the series. (d) State what would happen to the wavelength if the transition were from n = 5 to n = 2.",
+"(a) E = −13.6/16 − (−13.6/4) = −0.85 + 3.40 = 2.55 eV. (b) λ = 1240/2.55 = 486 nm. (c) The Balmer series, since it ends at n = 2. (d) The n = 5 level is closer to n = 2 in energy than n = 4 is, so the gap is smaller and the wavelength longer — about 434 nm.",
+"2 marks for (a); 2 marks for (b); 1 mark for (c); 1 mark for (d)."
+],
+[
+"(a) State the de Broglie hypothesis. (b) Calculate the wavelength of a cricket ball of mass 0.16 kg moving at 40 m s⁻¹. (c) Explain why its wave nature is not observed. (d) Contrast this with an electron of the same speed.",
+"(a) Every moving particle has an associated wavelength λ = h/(mv). (b) λ = 6.626 × 10⁻³⁴/(0.16 × 40) = 1.0 × 10⁻³⁴ m. (c) That wavelength is far smaller than any obstacle or aperture available, so no diffraction or interference can be detected. (d) For an electron of the same speed the wavelength is about 1.8 × 10⁻⁵ m, large enough to diffract through a crystal lattice and be measured.",
+"1 mark for (a); 2 marks for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"(a) Sketch how the probability of finding the 1s electron varies with distance from the nucleus. (b) Explain the difference between an orbit and an orbital. (c) State why the 1s orbital can hold only two electrons.",
+"(a) The probability density is highest at the nucleus and falls off exponentially, so the radial probability has a peak at the Bohr radius. (b) An orbit is a definite circular path with a fixed radius; an orbital is a probability distribution with no definite path. (c) Because the Pauli principle allows only two electrons per orbital, and they must differ in spin.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A gas discharge tube containing hydrogen is observed through a spectroscope. (a) Explain why the observer sees four lines in the visible region rather than a continuous band. (b) State which series these lines belong to. (c) Explain why no visible line arises from a transition to n = 1. (d) A student claims that a hotter tube will shift these lines to new positions. Evaluate the claim.",
+"(a) Each line comes from a particular downward transition between allowed levels, and only those whose photons fall in the visible range are seen, so the eye picks out a few discrete frequencies. (b) The Balmer series, transitions ending at n = 2. (c) Transitions to n = 1 release much more energy, giving photons in the ultraviolet, which the eye cannot see. (d) The claim is false: heating changes how many atoms are excited and hence the brightness of the lines, but the energy levels are properties of the atom, so the line positions do not move.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. In a photoelectric experiment with a sodium surface (work function 2.28 eV), light of wavelength 350 nm is used. (a) Find the photon energy in eV. (b) Find the maximum kinetic energy of the emitted electrons. (c) Find the stopping potential. (d) Explain what changes, and what does not, if the intensity is doubled.",
+"(a) E = 1240/350 = 3.54 eV. (b) K_max = 3.54 − 2.28 = 1.26 eV, that is 2.02 × 10⁻¹⁹ J. (c) The stopping potential is 1.26 V. (d) Doubling the intensity doubles the number of photons and therefore the photocurrent, but each photon still carries 3.54 eV, so K_max and the stopping potential are unchanged.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

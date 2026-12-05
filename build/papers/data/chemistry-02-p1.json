@@ -1,0 +1,152 @@
+[
+[
+"Write the number of protons, neutrons and electrons in ³⁷Cl⁻.",
+"Chlorine-37 has 17 protons; the mass number 37 gives 20 neutrons; the −1 charge adds one electron, giving 18 electrons.",
+"1 mark."
+],
+[
+"State de Broglie's relation.",
+"λ = h/mv, the wavelength associated with a particle of mass m moving at speed v.",
+"1 mark."
+],
+[
+"What is the energy of one photon of frequency 5.0 × 10¹⁴ Hz? (h = 6.626 × 10⁻³⁴ J s)",
+"E = hν = 6.626 × 10⁻³⁴ × 5.0 × 10¹⁴ = 3.3 × 10⁻¹⁹ J.",
+"1 mark."
+],
+[
+"How many orbitals are there in the 3d subshell?",
+"Five, distinguished by m_l = −2, −1, 0, 1, 2.",
+"1 mark."
+],
+[
+"State the Pauli exclusion principle.",
+"No two electrons in an atom can have the same set of all four quantum numbers.",
+"1 mark."
+],
+[
+"What is the frequency of light of wavelength 600 nm? (c = 3.00 × 10⁸ m s⁻¹)",
+"ν = c/λ = 3.00 × 10⁸ / 600 × 10⁻⁹ = 5.0 × 10¹⁴ Hz.",
+"1 mark."
+],
+[
+"Write the ground-state electronic configuration of sodium (Z = 11).",
+"1s² 2s² 2p⁶ 3s¹.",
+"1 mark."
+],
+[
+"What is meant by an orbital?",
+"A region of space around the nucleus where the probability of finding an electron is high; it is specified by three quantum numbers and holds at most two electrons.",
+"1 mark."
+],
+[
+"State Hund's rule.",
+"Orbitals of equal energy are singly occupied with parallel spins before any is doubly occupied.",
+"1 mark."
+],
+[
+"Which quantum number determines the shape of an orbital?",
+"The azimuthal quantum number l.",
+"1 mark."
+],
+[
+"Explain why the 2p subshell holds six electrons.",
+"The p subshell has l = 1, so m_l takes three values (−1, 0, 1) and there are three orbitals. Each orbital holds two electrons by the Pauli principle, giving 3 × 2 = 6.",
+"1 mark for three orbitals; 1 mark for two electrons each."
+],
+[
+"Calculate the wavelength of an electron moving at 2.0 × 10⁶ m s⁻¹. (h = 6.626 × 10⁻³⁴ J s, m = 9.109 × 10⁻³¹ kg)",
+"λ = h/(mv) = 6.626 × 10⁻³⁴ / (9.109 × 10⁻³¹ × 2.0 × 10⁶) = 3.6 × 10⁻¹⁰ m, about 0.36 nm.",
+"1 mark for the substitution; 1 mark for the answer."
+],
+[
+"State the Heisenberg uncertainty principle and give its mathematical form.",
+"It is impossible to determine both the position and the momentum of a microscopic particle simultaneously with arbitrary precision. Δx · Δp ≥ h/4π.",
+"1 mark for the statement; 1 mark for the relation."
+],
+[
+"Write the four quantum numbers for the last electron of magnesium (Z = 12).",
+"Magnesium ends in 3s². The last electron has n = 3, l = 0, m_l = 0 and m_s = −½ (if the first 3s electron is +½).",
+"1 mark for n, l, m_l; 1 mark for m_s."
+],
+[
+"Explain why the 4s orbital fills before the 3d orbital.",
+"The (n + l) rule gives 4s the value 4 + 0 = 4 and 3d the value 3 + 2 = 5. The lower (n + l) value fills first, and for these atoms the 4s orbital also lies lower in energy, so it is occupied before 3d.",
+"1 mark for the n + l values; 1 mark for the energy argument."
+],
+[
+"Calculate the energy required to ionise a hydrogen atom from the n = 2 state. (R_H = 1.097 × 10⁷ m⁻¹, h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+"Ionisation from n = 2 to n = ∞ gives 1/λ = R_H(1/4 − 0) = 2.743 × 10⁶ m⁻¹, so λ = 3.646 × 10⁻⁷ m. Then E = hc/λ = 5.45 × 10⁻¹⁹ J, that is 3.40 eV.",
+"1 mark for the wave number; 1 mark for the wavelength; 1 mark for the energy."
+],
+[
+"A photon of wavelength 400 nm strikes a metal of work function 2.0 eV. Find the maximum kinetic energy of the emitted electron.",
+"E = hc/λ = 4.97 × 10⁻¹⁹ J = 3.10 eV. Then K_max = 3.10 − 2.0 = 1.1 eV, that is 1.8 × 10⁻¹⁹ J.",
+"1 mark for the photon energy in eV; 1 mark for the subtraction; 1 mark for the answer in joules."
+],
+[
+"Write the electronic configuration of chromium (Z = 24) and explain the anomaly.",
+"Cr: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁵ 4s¹, or [Ar] 3d⁵ 4s¹. The half-filled d subshell has extra exchange stability, so one 4s electron moves into 3d rather than giving the expected 3d⁴ 4s².",
+"1 mark for the configuration; 2 marks for the explanation."
+],
+[
+"Give the possible values of m_l for l = 2 and state how many orbitals the d subshell contains.",
+"m_l = −2, −1, 0, 1, 2, so there are five orbitals, and the d subshell therefore holds ten electrons.",
+"1 mark for the values; 1 mark for five; 1 mark for ten."
+],
+[
+"Explain why the emission spectrum of hydrogen consists of discrete lines rather than a continuous band.",
+"The electron can occupy only certain allowed energy levels, so a transition between two levels releases a photon of one fixed energy and therefore one fixed frequency. The spectrum is the set of those frequencies, which is why it is a line spectrum.",
+"1 mark for discrete levels; 1 mark for fixed photon energies; 1 mark for the conclusion."
+],
+[
+"State the de Broglie wavelength of an electron accelerated through a potential difference of 100 V. (m = 9.109 × 10⁻³¹ kg, e = 1.602 × 10⁻¹⁹ C, h = 6.626 × 10⁻³⁴ J s)",
+"Kinetic energy = eV = 1.602 × 10⁻¹⁷ J, so v = √(2K/m) = 5.93 × 10⁶ m s⁻¹. Then λ = h/(mv) = 1.23 × 10⁻¹⁰ m, about 0.123 nm.",
+"1 mark for the kinetic energy; 1 mark for the speed; 1 mark for the wavelength."
+],
+[
+"Using the Rydberg formula, calculate the wavelength of the first line of the Balmer series. (R_H = 1.097 × 10⁷ m⁻¹)",
+"The first Balmer line is the n = 3 to n = 2 transition: 1/λ = R_H(1/4 − 1/9) = 1.097 × 10⁷ × 5/36 = 1.524 × 10⁶ m⁻¹, so λ = 656 nm.",
+"2 marks for the substitution; 2 marks for the wave number; 1 mark for 656 nm."
+],
+[
+"Explain the photoelectric effect and why classical wave theory could not account for it.",
+"Light above a threshold frequency ejects electrons from a metal instantly, with a maximum kinetic energy that depends on frequency and not on intensity. Wave theory predicted that energy would accumulate gradually and that any frequency would eventually work, both of which contradict observation. Einstein explained the observations by treating light as photons of energy hν, each interacting with one electron.",
+"2 marks for the observations; 2 marks for the classical failure; 1 mark for the photon explanation."
+],
+[
+"State the conclusions of the Rutherford α-scattering experiment and what they imply about atomic structure.",
+"Most α-particles passed straight through, a few were deflected through large angles, and about one in 8000 bounced back. This implies that the atom is mostly empty space with a small, dense, positively charged nucleus containing almost all the mass.",
+"2 marks for the observations; 1 mark for the empty-space conclusion; 2 marks for the nucleus."
+],
+[
+"Write the complete set of quantum numbers for each of the six electrons in the 2p subshell, respecting Hund's rule.",
+"The three orbitals are (n = 2, l = 1, m_l = −1), (2, 1, 0) and (2, 1, 1). Hund's rule fills them singly first with parallel spins, giving m_s = +½ for all three, then pairs them with m_s = −½. The six sets are (2,1,−1,+½), (2,1,0,+½), (2,1,1,+½), (2,1,−1,−½), (2,1,0,−½), (2,1,1,−½).",
+"2 marks for the three orbitals; 2 marks for the spin ordering; 1 mark for completeness."
+],
+[
+"The work function of a metal is 2.14 eV and light of wavelength 300 nm falls on it. (a) Find the photon energy in eV. (b) Find the maximum kinetic energy of the photoelectrons. (c) Find the stopping potential. (d) Find the threshold wavelength. (h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+"(a) E = hc/λ = 6.626 × 10⁻¹⁹ J = 4.14 eV. (b) K_max = 4.14 − 2.14 = 2.00 eV, that is 3.20 × 10⁻¹⁹ J. (c) The stopping potential is K_max/e = 2.00 V. (d) The threshold satisfies hc/λ₀ = 2.14 eV, so λ₀ = 1240/2.14 = 579 nm.",
+"1 mark for (a); 2 marks for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"The second line of the Lyman series of hydrogen comes from n = 3 to n = 1. (a) Calculate its wave number. (b) Calculate its wavelength. (c) State the region of the electromagnetic spectrum. (d) Explain why Lyman lines are more energetic than Balmer lines.",
+"(a) 1/λ = R_H(1 − 1/9) = 1.097 × 10⁷ × 8/9 = 9.75 × 10⁶ m⁻¹. (b) λ = 1.03 × 10⁻⁷ m, that is 103 nm. (c) Ultraviolet. (d) Lyman lines end on n = 1, the lowest allowed level, so for a given upper level the energy difference — and hence the photon energy — is larger than for a Balmer line ending on n = 2.",
+"2 marks for (a); 1 mark for (b); 1 mark for (c); 2 marks for (d)."
+],
+[
+"An electron in a hydrogen atom is excited from n = 1 to n = 4. (a) How many spectral lines are possible while it returns to the ground state? (b) Name the series involved. (c) Explain why the energy gaps between adjacent levels shrink as n increases.",
+"(a) The number of possible transitions is 4 × 3/2 = 6. (b) The electron may fall through intermediate levels, so lines of the Lyman, Balmer and Paschen series all appear. (c) The allowed energies are −13.6/n² eV, so the spacing between consecutive levels falls roughly as 1/n³ and the levels crowd together as n grows.",
+"2 marks for (a); 1 mark for (b); 3 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A hydrogen atom absorbs a photon and the electron moves from n = 2 to n = 5. (a) Calculate the energy of the absorbed photon in joules and in eV. (b) Calculate its wavelength. (c) Name the series to which the reverse transition belongs. (d) Explain why the atom absorbs only photons of particular energies. (R_H = 1.097 × 10⁷ m⁻¹, h = 6.626 × 10⁻³⁴ J s, c = 3.00 × 10⁸ m s⁻¹)",
+"(a) 1/λ = R_H(1/4 − 1/25) = 1.097 × 10⁷ × 0.21 = 2.30 × 10⁶ m⁻¹, so λ = 434 nm and E = hc/λ = 4.58 × 10⁻¹⁹ J = 2.86 eV. (b) 434 nm. (c) The reverse transition ends at n = 2, so it belongs to the Balmer series. (d) The electron occupies only discrete levels, so the energy difference between two levels is fixed; a photon is absorbed only when its energy matches one of those differences exactly.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. An electron microscope uses electrons accelerated through 50 kV. (a) Calculate the speed of the electrons, treating them non-relativistically. (b) Calculate their de Broglie wavelength. (c) Compare this with visible light of about 500 nm. (d) Explain why electrons rather than light are used to image very small objects.",
+"(a) eV = 8.01 × 10⁻¹⁵ J, so v = √(2eV/m) = 1.33 × 10⁸ m s⁻¹. (b) λ = h/(mv) = 5.5 × 10⁻¹² m. (c) The wavelength is about 500 nm / 0.0055 nm ≈ 9 × 10⁴ times smaller than that of visible light. (d) A microscope cannot resolve detail much smaller than about half the wavelength it uses, so the far shorter electron wavelength allows far finer resolution.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

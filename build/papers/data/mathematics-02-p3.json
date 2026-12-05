@@ -1,0 +1,152 @@
+[
+[
+"If B = {p, q}, list B × B.",
+"B × B = {(p, p), (p, q), (q, p), (q, q)}.",
+"1 mark for all four pairs."
+],
+[
+"Find the range of the signum function.",
+"{−1, 0, 1}.",
+"1 mark."
+],
+[
+"State the domain and range of f(x) = 2ˣ.",
+"Domain R, range (0, ∞).",
+"1 mark for each."
+],
+[
+"Compute [−3.2] + [3.2].",
+"[−3.2] = −4 and [3.2] = 3, so the sum is −1.",
+"1 mark for the values; the answer follows."
+],
+[
+"What is f(4) if f(x) = |x − 6|?",
+"f(4) = |−2| = 2.",
+"1 mark."
+],
+[
+"Write the domain of f(x) = 1/(x² + 1).",
+"R, since x² + 1 is never zero for real x.",
+"1 mark."
+],
+[
+"If n(A) = 3 and n(B) = 3, how many elements are in A × B?",
+"9.",
+"1 mark."
+],
+[
+"Is every relation a function? Explain in one sentence.",
+"No: a relation may send one input to several outputs, which a function may not do.",
+"1 mark."
+],
+[
+"Find f(−2) if f(x) = x³ + 1.",
+"f(−2) = −8 + 1 = −7.",
+"1 mark."
+],
+[
+"What is the range of f(x) = x² on [−2, 2]?",
+"[0, 4], since the square is smallest at 0 and largest at the endpoints.",
+"1 mark."
+],
+[
+"Explain why A × B and B × A have the same number of elements but are not equal.",
+"Both contain n(A)n(B) ordered pairs. They are not equal because an ordered pair records order: (a, b) belongs to A × B and (b, a) belongs to B × A, and these are the same object only when a = b.",
+"1 mark for equal sizes; 1 mark for the order argument."
+],
+[
+"Find the domain of f(x) = √(5 − x).",
+"5 − x ≥ 0 gives x ≤ 5, so the domain is (−∞, 5].",
+"1 mark for the inequality; 1 mark for the interval."
+],
+[
+"If f(x) = x² + 1 and g(x) = 2x, find (fg)(2).",
+"f(2) = 5 and g(2) = 4, so (fg)(2) = 20.",
+"1 mark for each value; 1 mark for the product."
+],
+[
+"Show that the relation R = {(1, 2), (2, 1), (2, 3), (3, 2)} on {1, 2, 3} is symmetric but not transitive.",
+"Symmetric: the pairs occur in matched pairs, (1, 2) with (2, 1) and (2, 3) with (3, 2), so whenever a R b we also have b R a. Not transitive: (1, 2) and (2, 3) are both in R, but (1, 3) is not, so transitivity fails.",
+"1 mark for the symmetry check; 2 marks for identifying a valid failure of transitivity; 1 mark for the correct conclusion."
+],
+[
+"Find the value of x for which the function f(x) = 3x − 9 takes the value 0.",
+"3x − 9 = 0 gives x = 3, which is also the x-intercept of the graph.",
+"1 mark."
+],
+[
+"Let f(x) = √(x + 3) and g(x) = 2x − 1. Find (f ∘ g)(x) and its domain.",
+"(f ∘ g)(x) = √(2x − 1 + 3) = √(2x + 2). The root needs 2x + 2 ≥ 0, so x ≥ −1 and the domain is [−1, ∞); g itself accepts all reals.",
+"1 mark for the composite; 1 mark for the inequality; 1 mark for the domain."
+],
+[
+"Find the range of f(x) = 2x² + 8x + 11.",
+"Completing the square gives 2(x + 2)² + 3, so the minimum is 3 and the range is [3, ∞).",
+"1 mark for completing the square; 1 mark for the vertex; 1 mark for the range."
+],
+[
+"Determine whether f : R → R, f(x) = x² + 4x is one-one.",
+"It is not one-one. For example f(−2) = −4 and f(0) = 0, so different; try f(−4) = 0 and f(0) = 0, which give the same output for two distinct inputs. Hence f is not one-one.",
+"1 mark for the counterexample values; 1 mark for the conclusion."
+],
+[
+"A relation R on the set of integers is defined by a R b when a − b is divisible by 4. Show that R is an equivalence relation.",
+"Reflexive: a − a = 0 is divisible by 4. Symmetric: if a − b is divisible by 4 then so is b − a = −(a − b). Transitive: if a − b = 4m and b − c = 4n then a − c = 4(m + n), which is divisible by 4.",
+"1 mark for each property with its reason."
+],
+[
+"Find the domain of f(x) = √(x + 2)/(x² − 4).",
+"The root needs x ≥ −2 and the denominator needs x ≠ 2, x ≠ −2. Combining, the domain is (−2, 2) ∪ (2, ∞).",
+"1 mark for the root condition; 1 mark for excluding both roots; 1 mark for the final union."
+],
+[
+"Let f(x) = 1/x and g(x) = x/(x + 1). Find (f ∘ g)(x) and state its domain.",
+"(f ∘ g)(x) = 1/[x/(x + 1)] = (x + 1)/x. Conditions: x ≠ −1 from g and g(x) ≠ 0, that is x ≠ 0. So the domain is R − {−1, 0}.",
+"1 mark for the composite; 1 mark for each excluded value; 1 mark for the domain."
+],
+[
+"A function f : R → R is defined by f(x) = x² − 2x + 3. Find its range and determine whether it is one-one.",
+"Completing the square gives (x − 1)² + 2, so the range is [2, ∞). Since f(0) = 3 = f(2), two distinct inputs share an output, so f is not one-one.",
+"1 mark for completing the square; 2 marks for the range; 2 marks for the counterexample and conclusion."
+],
+[
+"Let A = {1, 2, 3, 4} and define R by a R b when a divides b. List R. State whether R is reflexive, symmetric, transitive and antisymmetric.",
+"R = {(1,1),(1,2),(1,3),(1,4),(2,2),(2,4),(3,3),(4,4)}. Reflexive: every element divides itself. Not symmetric: 1 divides 2 but 2 does not divide 1. Transitive: if a divides b and b divides c then a divides c. Antisymmetric: if a divides b and b divides a then a = b.",
+"2 marks for the list; 1 mark for each property with reason; 1 mark for antisymmetry."
+],
+[
+"Find the domain and range of f(x) = 2 − √(x + 1).",
+"The root needs x ≥ −1, so the domain is [−1, ∞). At x = −1 the value is 2; as x grows the root grows and the value falls without bound, so the range is (−∞, 2].",
+"1 mark for the domain; 2 marks for the range; 2 marks for the reasoning."
+],
+[
+"Show that f(x) = (x + 1)/(x − 2), with domain R − {2}, is one-one.",
+"Suppose f(a) = f(b), so (a + 1)/(a − 2) = (b + 1)/(b − 2). Cross multiplying is legitimate because neither denominator is zero: (a + 1)(b − 2) = (b + 1)(a − 2). Expanding, ab − 2a + b − 2 = ab − 2b + a − 2. Cancelling ab and −2 from both sides leaves −3a + 3b = 0, so a = b. Hence f is one-one, and x = 2 is excluded from the domain throughout.",
+"2 marks for a correct cross multiplication; 2 marks for the expansion and cancellation; 1 mark for reaching a = b."
+],
+[
+"Let f(x) = 2x + 1 for x ≤ 1 and f(x) = x² for x > 1. Find f(1), f(1.5), f(−2) and the range of f, and explain why f is a function.",
+"f(1) = 3, f(1.5) = 2.25 using the first and second rules respectively, and f(−2) = −3. For x ≤ 1 the values are (−∞, 3]; for x > 1 they are (1, ∞). The range is therefore (−∞, 3] ∪ (1, ∞) = R. The rule is a function because the two pieces cover disjoint parts of the domain and each gives exactly one value.",
+"1 mark for each value; 2 marks for the range; 1 mark for the function justification."
+],
+[
+"Given f(x) = x/(x + 2), show that f(f(x)) = x/(3x + 2) wherever it is defined, and state where it is defined.",
+"f(f(x)) = [x/(x+2)] / ([x/(x+2)] + 2) = x / (x + 2(x + 2)) = x/(3x + 2). Conditions: x ≠ −2 from the inner step and 3x + 2 ≠ 0, that is x ≠ −2/3. The domain is R − {−2, −2/3}.",
+"1 mark for the substitution; 2 marks for the simplification; 2 marks for the two exclusions."
+],
+[
+"A function f : {1, 2, 3} → {a, b, c} is given by 1 → a, 2 → c, 3 → a. (a) Decide whether f is one-one. (b) Decide whether f is onto. (c) Find the number of one-one functions from this domain to this co-domain and explain why that count does not make this particular f one-one.",
+"(a) Not one-one: 1 and 3 have the same image a. (b) It is onto, because all three of a, b and c are used — b is the image of 2 and c also appears, so the range equals the co-domain. (c) A one-one function must use three distinct images, and there are 3! = 6 ways to assign them, so six one-one functions exist. That count describes a property of the sets, not of this rule: f repeats an image, so it lies among the other functions, not among those six.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A vending machine accepts ₹5 and ₹10 coins and returns items at ₹25, ₹30 and ₹40. Let A = {5, 10} be the coins and B = {25, 30, 40} the item prices. (a) List A × B. (b) How many relations are there from A to B? (c) A customer inserts two coins. Represent the total as a function of the two coins and list its range. (d) Explain why the set of totals is not the co-domain you would naturally give it.",
+"(a) A × B = {(5,25),(5,30),(5,40),(10,25),(10,30),(10,40)}. (b) 2⁶ = 64 relations. (c) With t(c₁, c₂) = c₁ + c₂ the possible totals are 10, 15 and 20, so the range is {10, 15, 20}. (d) The natural co-domain is a set of rupee amounts, but no combination of two coins reaches 25, 30 or 40, so a co-domain of all possible totals is never fully attained — the range is only {10, 15, 20}.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. The area of a circle is A(r) = πr² and the radius grows with time as r(t) = 3t. (a) Write A as a function of t. (b) Find A at t = 1 and t = 3. (c) Find the domain of A ∘ r. (d) Explain why (A ∘ r)(t) and A(r) are different functions even though they use the same rule.",
+"(a) A(t) = π(3t)² = 9πt². (b) At t = 1, A = 9π ≈ 28.3 square units; at t = 3, A = 81π ≈ 254.5. (c) Time is non-negative, so [0, ∞). (d) A(r) has a radius as its input and A ∘ r has a time; they have different domains and different meanings, and A is defined directly while A ∘ r is built by applying A to a function of t.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

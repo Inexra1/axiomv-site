@@ -1,0 +1,152 @@
+[
+[
+"What is the mass of one mole of sodium chloride? (Na = 23, Cl = 35.5)",
+"58.5 g mol⁻¹, so one mole has a mass of 58.5 g.",
+"1 mark."
+],
+[
+"Define a pure substance.",
+"A substance with a fixed composition and fixed properties that cannot be separated into simpler substances by physical means.",
+"1 mark."
+],
+[
+"Give one difference between a physical and a chemical change.",
+"A physical change alters form or state without changing identity and is usually reversible physically; a chemical change produces new substances and is generally not reversible by physical means.",
+"1 mark."
+],
+[
+"State the law of reciprocal proportions.",
+"If two elements combine separately with a fixed mass of a third, the masses in which they do so are in the same ratio as, or a simple multiple of, the ratio in which they combine with each other.",
+"1 mark."
+],
+[
+"What is the concentration in mol L⁻¹ of a solution containing 0.10 mol in 500 mL?",
+"0.10/0.500 = 0.20 mol L⁻¹.",
+"1 mark."
+],
+[
+"How many significant figures are in 0.00450?",
+"Three: the 4, the 5 and the trailing zero. The leading zeros are not significant.",
+"1 mark."
+],
+[
+"What is the molar mass of ammonium sulphate, (NH₄)₂SO₄? (N = 14, H = 1, S = 32, O = 16)",
+"2(18) + 32 + 64 = 132 g mol⁻¹.",
+"1 mark."
+],
+[
+"What is the difference between an atom and a molecule?",
+"An atom is the smallest unit of an element; a molecule is a group of two or more atoms chemically bonded together.",
+"1 mark."
+],
+[
+"What is the percentage of water in CuSO₄·5H₂O by mass? (Cu = 63.5, S = 32, O = 16, H = 1)",
+"The molar mass is 249.5 g mol⁻¹ and the water mass is 90 g, so the percentage is 36.1%.",
+"1 mark."
+],
+[
+"Why is the atomic mass of chlorine 35.5 rather than a whole number?",
+"Because naturally occurring chlorine is a mixture of isotopes, mainly ³⁵Cl and ³⁷Cl, and 35.5 is the abundance-weighted average.",
+"1 mark."
+],
+[
+"Explain why 1 mol of oxygen gas and 1 mol of ozone do not have the same mass.",
+"One mole of each contains the same number of molecules, 6.022 × 10²³, but the molecules differ. O₂ has a molar mass of 32 g mol⁻¹ while O₃ has 48 g mol⁻¹, so one mole of oxygen weighs 32 g and one mole of ozone weighs 48 g.",
+"1 mark for equal numbers of molecules; 1 mark for the differing molar masses with the values."
+],
+[
+"Calculate the number of moles of atoms in 0.25 mol of sulphuric acid.",
+"Each H₂SO₄ molecule contains seven atoms, so 0.25 mol of molecules contains 0.25 × 7 = 1.75 mol of atoms, which is 1.75 × 6.022 × 10²³ = 1.05 × 10²⁴ atoms.",
+"1 mark for seven atoms per molecule; 1 mark for 1.75 mol of atoms; 1 mark for the particle count."
+],
+[
+"Define molality and explain one situation in which it is more useful than molarity.",
+"Molality is moles of solute per kilogram of solvent. It is more useful for colligative properties and for any measurement made at a temperature different from preparation, because the mass of solvent does not change with temperature while the volume of the solution does.",
+"1 mark for the definition; 1 mark for the temperature-independence reason."
+],
+[
+"A sample of an alloy contains 60% copper and 40% zinc by mass. Calculate the moles of each in 100 g of the alloy. (Cu = 63.5, Zn = 65)",
+"In 100 g there are 60 g of copper and 40 g of zinc, so n(Cu) = 60/63.5 = 0.945 mol and n(Zn) = 40/65 = 0.615 mol.",
+"1 mark for each mole value; 1 mark for the units."
+],
+[
+"Explain why the percentage composition of a compound is independent of how it was prepared.",
+"Because a compound has a fixed chemical formula, and the formula fixes the ratio of atoms and therefore the ratio of masses. This is the law of definite proportions, and it is what distinguishes a compound from a mixture.",
+"1 mark for the fixed formula; 1 mark for linking this to the law of definite proportions."
+],
+[
+"A hydrocarbon contains 92.3% carbon and 7.7% hydrogen by mass. Find its empirical formula. (C = 12, H = 1)",
+"n(C) = 92.3/12 = 7.69 and n(H) = 7.7/1 = 7.7, so dividing by 7.69 gives 1 : 1.00 and the empirical formula is CH.",
+"1 mark for the mole values; 1 mark for the ratio; 1 mark for CH."
+],
+[
+"A compound has the empirical formula NO₂ and a molar mass of 92 g mol⁻¹. Find its molecular formula. (N = 14, O = 16)",
+"The empirical formula mass is 14 + 32 = 46, so n = 92/46 = 2 and the molecular formula is N₂O₄.",
+"1 mark for the empirical mass; 1 mark for n = 2; 1 mark for N₂O₄."
+],
+[
+"Calculate the volume of 0.20 M NaOH needed to neutralise 25.0 mL of 0.10 M H₂SO₄. 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O",
+"n(H₂SO₄) = 0.10 × 0.0250 = 2.50 × 10⁻³ mol, so n(NaOH) = 5.00 × 10⁻³ mol. Volume = n/M = 5.00 × 10⁻³/0.20 = 0.0250 L, that is 25.0 mL.",
+"1 mark for n(H₂SO₄); 1 mark for the 2 : 1 ratio; 1 mark for 25.0 mL."
+],
+[
+"A 2.0 g sample of an impure hydroxide releases 0.010 mol of OH⁻. Calculate its purity expressed as moles of hydroxide per gram of sample.",
+"The sample contains 0.010 mol of hydroxide in 2.0 g, so the purity is 0.010/2.0 = 0.0050 mol g⁻¹. Expressing purity per gram makes samples of different sizes comparable.",
+"1 mark for the ratio; 1 mark for 0.0050 mol g⁻¹; 1 mark for the comparability argument."
+],
+[
+"Calculate the mass of carbon dioxide produced when 25 g of calcium carbonate is completely decomposed, and comment on the mass loss. (Ca = 40, C = 12, O = 16)",
+"n(CaCO₃) = 25/100 = 0.25 mol, so n(CO₂) = 0.25 mol and m = 0.25 × 44 = 11 g. The solid mass falls from 25 g to 14 g of CaO, and the 11 g difference is the escaping CO₂, so mass is conserved overall.",
+"1 mark for n(CaCO₃); 1 mark for 11 g; 1 mark for the mass-conservation comment."
+],
+[
+"Calculate the concentration in mol L⁻¹ of a solution prepared by dissolving 2.0 g of NaOH in 200 mL of solution. (Na = 23, O = 16, H = 1)",
+"n = 2.0/40 = 0.050 mol and V = 0.200 L, so the concentration is 0.050/0.200 = 0.25 mol L⁻¹.",
+"1 mark for the moles; 1 mark for the volume in litres; 1 mark for 0.25 M."
+],
+[
+"A reaction of 0.30 mol of A with 0.20 mol of B follows 3A + 2B → products. Which reactant is limiting?",
+"A gives 0.30/3 = 0.10 sets and B gives 0.20/2 = 0.10 sets. Both give the same number of sets, so the reactants are in the exact stoichiometric ratio and neither is limiting.",
+"1 mark for each quotient; 1 mark for the conclusion; 1 mark for the reasoning that equal quotients mean no excess."
+],
+[
+"A student reports a percentage yield of 108%. State two possible explanations and why both indicate a problem rather than sufficiency.",
+"The product may be wet, so its mass includes water that is not product; or it may contain an impurity from an incomplete separation. Neither can raise the true yield above the theoretical maximum, which follows from the limiting reagent and conservation of mass, so a figure above 100% always signals a measurement or purity problem.",
+"1 mark for each explanation; 1 mark for the conservation-of-mass reasoning."
+],
+[
+"Read the situation and answer all parts. Household vinegar is a 5.0% by mass solution of acetic acid, CH₃COOH, with a density of 1.01 g mL⁻¹. (C = 12, H = 1, O = 16)\n(a) Calculate the molar mass of acetic acid.\n(b) Calculate the mass of acetic acid in 1.0 L of vinegar.\n(c) Calculate the molarity of the vinegar.\n(d) Explain why the molarity is not simply the mass percentage divided by 100.",
+"(a) M = 24 + 4 + 32 = 60 g mol⁻¹.\n(b) The mass of 1.0 L is 1.01 × 1000 = 1010 g, and 5.0% of that is 50.5 g of acetic acid.\n(c) n = 50.5/60 = 0.842 mol in 1.0 L, so the molarity is 0.842 mol L⁻¹.\n(d) Mass percentage is a ratio of masses, while molarity is a ratio of moles to volume; converting requires both the molar mass (to turn grams into moles) and the density (to turn a solution mass into a volume).",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A fertiliser contains ammonium sulphate, (NH₄)₂SO₄, and an inert filler. A 5.00 g sample is warmed with excess sodium hydroxide and releases ammonia, which is absorbed completely and found to be 0.0200 mol. (N = 14, H = 1, S = 32, O = 16)\n(a) Write the balanced equation for the reaction of ammonium sulphate with sodium hydroxide.\n(b) Calculate the moles of ammonium sulphate in the sample.\n(c) Calculate the mass and percentage of ammonium sulphate in the fertiliser.\n(d) Calculate the mass of nitrogen supplied per 100 g of fertiliser.",
+"(a) (NH₄)₂SO₄ + 2NaOH → Na₂SO₄ + 2NH₃ + 2H₂O, releasing two moles of ammonia per mole of sulphate.\n(b) n((NH₄)₂SO₄) = 0.0200/2 = 0.0100 mol.\n(c) M = 132 g mol⁻¹, so the mass is 0.0100 × 132 = 1.32 g and the percentage is 1.32/5.00 × 100 = 26.4%.\n(d) Each mole of the fertiliser supplies 28 g of nitrogen, and 100 g contains 26.4 g of the fertiliser, that is 0.200 mol, so nitrogen supplied = 0.200 × 28 = 5.60 g.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Define the term 'empirical formula' and give the empirical formula of C₆H₁₂O₆.",
+"The empirical formula gives the simplest whole-number ratio of atoms; for C₆H₁₂O₆ it is CH₂O.",
+"1 mark."
+],
+[
+"What is the mass of 0.20 mol of water? (H = 1, O = 16)",
+"0.20 × 18 = 3.6 g.",
+"1 mark."
+],
+[
+"State the law of definite proportions in your own words.",
+"Any pure sample of a given compound contains the same elements combined in the same fixed proportion by mass, whatever its source.",
+"1 mark."
+],
+[
+"What is a mole fraction, and what is the sum of the mole fractions in a solution?",
+"The ratio of the moles of one component to the total moles; the mole fractions of all components sum to one.",
+"1 mark."
+],
+[
+"Calculate the moles of solute in 250 mL of a 0.40 M solution.",
+"n = 0.40 × 0.250 = 0.10 mol.",
+"1 mark."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"Define the mole.",
+"The amount of substance containing 6.022 × 10²³ elementary entities (atoms, molecules, ions or formula units).",
+"1 mark."
+],
+[
+"State Avogadro's number and its unit.",
+"6.022 × 10²³ mol⁻¹, the number of entities in one mole.",
+"1 mark."
+],
+[
+"What is the molar mass of water? (H = 1, O = 16)",
+"2(1) + 16 = 18 g mol⁻¹.",
+"1 mark."
+],
+[
+"Define an empirical formula.",
+"The formula giving the simplest whole-number ratio of atoms of each element in a compound.",
+"1 mark."
+],
+[
+"How many litres does one mole of an ideal gas occupy at STP?",
+"22.4 L at 273 K and 1 atm.",
+"1 mark."
+],
+[
+"State the law of conservation of mass.",
+"The total mass of the reactants equals the total mass of the products in a closed system; matter is neither created nor destroyed.",
+"1 mark."
+],
+[
+"What is a homogeneous mixture? Give one example.",
+"A mixture with uniform composition throughout, so that any sample has the same composition. Example: salt solution, or air.",
+"1 mark."
+],
+[
+"Write the formula for molarity.",
+"Molarity = moles of solute / volume of solution in litres, in mol L⁻¹.",
+"1 mark."
+],
+[
+"How many atoms are there in one molecule of H₂SO₄?",
+"Seven: two hydrogen, one sulphur and four oxygen atoms.",
+"1 mark."
+],
+[
+"Is air a compound or a mixture?",
+"A mixture — a homogeneous mixture of gases whose composition varies slightly with place and conditions.",
+"1 mark."
+],
+[
+"Distinguish between an element and a compound, giving one example of each.",
+"An element consists of only one kind of atom and cannot be broken down chemically: iron or oxygen. A compound contains two or more elements chemically combined in a fixed ratio and can be broken down chemically: water or sodium chloride.",
+"1 mark for the definition of each with an example."
+],
+[
+"Calculate the number of moles in 22 g of carbon dioxide. (C = 12, O = 16)",
+"M(CO₂) = 12 + 32 = 44 g mol⁻¹, so n = 22/44 = 0.50 mol.",
+"1 mark for the molar mass; 1 mark for 0.50 mol."
+],
+[
+"Define molarity and state its SI unit.",
+"Molarity is the number of moles of solute dissolved per litre of solution. Its unit is mol L⁻¹, also written M.",
+"1 mark for the definition; 1 mark for the unit."
+],
+[
+"Why must a chemical equation be balanced?",
+"Because atoms are neither created nor destroyed in a chemical reaction, so the number of atoms of each element must be the same on both sides. An unbalanced equation also misrepresents the mole ratios needed for calculation.",
+"1 mark for conservation of atoms; 1 mark for the consequence for mole ratios."
+],
+[
+"State the law of definite proportions.",
+"A given compound always contains the same elements in the same proportion by mass, regardless of its source or method of preparation.",
+"1 mark for the fixed mass proportion; 1 mark for the independence from source or preparation."
+],
+[
+"Calculate the mass of 0.25 mol of sodium hydroxide. (Na = 23, O = 16, H = 1)",
+"M(NaOH) = 23 + 16 + 1 = 40 g mol⁻¹, so m = 0.25 × 40 = 10 g.",
+"1 mark for the molar mass; 1 mark for the substitution; 1 mark for 10 g."
+],
+[
+"Find the number of molecules in 8.8 g of CO₂. (C = 12, O = 16)",
+"n = 8.8/44 = 0.20 mol, so N = 0.20 × 6.022 × 10²³ = 1.20 × 10²³ molecules.",
+"1 mark for n = 0.20 mol; 1 mark for N = n × N_A; 1 mark for 1.20 × 10²³."
+],
+[
+"Find the percentage by mass of oxygen in water. (H = 1, O = 16)",
+"M(H₂O) = 18 g mol⁻¹ and the oxygen mass is 16 g, so % = 16/18 × 100 = 88.9%.",
+"1 mark for the molar mass; 1 mark for the ratio; 1 mark for 88.9%."
+],
+[
+"Balance the equation Fe + O₂ → Fe₂O₃ and state the mole ratio of iron to oxygen.",
+"4Fe + 3O₂ → 2Fe₂O₃, with four iron and six oxygen atoms on each side. The mole ratio Fe : O₂ is 4 : 3.",
+"1 mark for the correct coefficients; 1 mark for checking both elements; 1 mark for the ratio."
+],
+[
+"What is the molarity of a solution made by dissolving 4.0 g of NaOH in water to 250 mL? (Na = 23, O = 16, H = 1)",
+"n = 4.0/40 = 0.10 mol and V = 0.250 L, so molarity = 0.10/0.250 = 0.40 mol L⁻¹.",
+"1 mark for the moles; 1 mark for converting the volume to litres; 1 mark for 0.40 M."
+],
+[
+"How many moles of oxygen are needed to burn 2 mol of methane completely? CH₄ + 2O₂ → CO₂ + 2H₂O",
+"The equation gives CH₄ : O₂ = 1 : 2, so 2 mol of methane needs 4 mol of oxygen.",
+"1 mark for the ratio; 1 mark for the reasoning; 1 mark for 4 mol."
+],
+[
+"12 g of magnesium reacts completely with oxygen. Find the mass of magnesium oxide formed. (Mg = 24, O = 16)",
+"2Mg + O₂ → 2MgO. n(Mg) = 12/24 = 0.50 mol, so n(MgO) = 0.50 mol by the 2 : 2 ratio. M(MgO) = 40 g mol⁻¹, so m = 0.50 × 40 = 20 g.",
+"1 mark for the balanced equation; 1 mark for n(Mg); 1 mark for the mole ratio; 1 mark for 20 g; 1 mark for the unit."
+],
+[
+"A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. Find its empirical formula. (C = 12, H = 1, O = 16)",
+"In 100 g: n(C) = 40.0/12 = 3.33, n(H) = 6.7/1 = 6.7, n(O) = 53.3/16 = 3.33. Dividing by 3.33 gives 1 : 2.0 : 1, so the empirical formula is CH₂O.",
+"1 mark for each mole value; 1 mark for dividing by the smallest; 1 mark for CH₂O."
+],
+[
+"Calculate the volume occupied by 0.25 mol of an ideal gas at STP.",
+"V = n × 22.4 L = 0.25 × 22.4 = 5.6 L.",
+"1 mark for the relation; 1 mark for the substitution; 1 mark for 5.6 L."
+],
+[
+"20 g of CaCO₃ is heated and decomposes completely. Find the mass of CaO formed and the volume of CO₂ released at STP. (Ca = 40, C = 12, O = 16)",
+"CaCO₃ → CaO + CO₂. n(CaCO₃) = 20/100 = 0.20 mol, so n(CaO) = 0.20 mol and n(CO₂) = 0.20 mol. Mass of CaO = 0.20 × 56 = 11.2 g and volume of CO₂ = 0.20 × 22.4 = 4.48 L.",
+"1 mark for n(CaCO₃); 1 mark for the 1 : 1 : 1 ratio; 1 mark for 11.2 g; 1 mark for 4.48 L; 1 mark for stating STP."
+],
+[
+"Find the molality of a solution containing 9.0 g of glucose in 500 g of water. (C = 12, H = 1, O = 16)",
+"M(C₆H₁₂O₆) = 180 g mol⁻¹, so n = 9.0/180 = 0.050 mol. Molality = 0.050/0.500 = 0.10 mol kg⁻¹.",
+"1 mark for the molar mass; 1 mark for the moles; 1 mark for 0.10 mol kg⁻¹."
+],
+[
+"A 5.0 g sample of an impure carbonate is treated with excess acid and gives 1.12 L of CO₂ at STP. Calculate the percentage of carbonate in the sample, taking the carbonate as CaCO₃. (Ca = 40, C = 12, O = 16)",
+"n(CO₂) = 1.12/22.4 = 0.050 mol. From CaCO₃ + 2HCl → CaCl₂ + H₂O + CO₂, n(CaCO₃) = 0.050 mol, so the pure mass is 0.050 × 100 = 5.0 g. Therefore the percentage of CaCO₃ is 5.0/5.0 × 100 = 100%. The sample was pure.",
+"1 mark for n(CO₂); 1 mark for the 1 : 1 ratio; 1 mark for the mass of CaCO₃; 1 mark for the percentage; 1 mark for interpreting the result."
+],
+[
+"10 g of hydrogen reacts with 10 g of oxygen. Identify the limiting reagent and calculate the mass of water formed. (H = 1, O = 16)",
+"2H₂ + O₂ → 2H₂O. n(H₂) = 10/2 = 5.0 mol, giving 5.0/2 = 2.5 sets; n(O₂) = 10/32 = 0.3125 mol, giving 0.3125 sets. Oxygen is limiting. n(H₂O) = 2 × 0.3125 = 0.625 mol, so m = 0.625 × 18 = 11.25 g. Hydrogen left = 5.0 − 0.625 = 4.375 mol = 8.75 g, and 11.25 + 8.75 = 20 g, conserving mass.",
+"2 marks for the two quotients; 2 marks for identifying oxygen as limiting; 2 marks for 11.25 g with a mass-conservation check."
+],
+[
+"Read the situation and answer all parts. A fertiliser is ammonium nitrate, NH₄NO₃. (N = 14, H = 1, O = 16)\n(a) Calculate its molar mass.\n(b) Find the percentage of nitrogen by mass.\n(c) Explain why the percentage is higher than in ammonium sulphate.\n(d) Calculate the mass of fertiliser needed to supply 28 g of nitrogen.",
+"(a) M = 2(14) + 4(1) + 3(16) = 28 + 4 + 48 = 80 g mol⁻¹.\n(b) % N = 28/80 × 100 = 35.0%.\n(c) Ammonium sulphate, (NH₄)₂SO₄, has M = 132 g mol⁻¹ and supplies 28 g of nitrogen per mole, giving 21.2%. Ammonium nitrate delivers the same 28 g of nitrogen in a much lighter formula unit, so its percentage is higher.\n(d) 28 g of nitrogen is one mole of nitrogen atoms, which needs one mole of NH₄NO₃, that is 80 g.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c) with the comparison; 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. 250 mL of a sodium chloride solution contains 2.925 g of NaCl. (Na = 23, Cl = 35.5)\n(a) Calculate the molarity.\n(b) Calculate the mass of NaCl in 2.0 L of the same solution.\n(c) Explain what happens to the molarity if 100 mL of water is added.\n(d) State one reason a chemist might prefer to quote the concentration in molality instead.",
+"(a) n = 2.925/58.5 = 0.0500 mol and V = 0.250 L, so molarity = 0.0500/0.250 = 0.200 mol L⁻¹.\n(b) 2.0 L at 0.200 mol L⁻¹ contains 0.400 mol, so m = 0.400 × 58.5 = 23.4 g.\n(c) Adding water increases the volume to 350 mL while the moles stay at 0.0500, so the molarity falls to 0.0500/0.350 = 0.143 mol L⁻¹.\n(d) Molality uses the mass of solvent, which does not change with temperature, so it is preferred when the solution is heated or cooled — for example in colligative-property measurements.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c) with the new value; 3 marks for (d)."
+]
+]

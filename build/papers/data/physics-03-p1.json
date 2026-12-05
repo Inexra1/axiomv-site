@@ -1,0 +1,152 @@
+[
+[
+"Define a scalar quantity, with one example.",
+"A quantity fully described by a magnitude and a unit, with no direction. Example: mass, or temperature.",
+"1 mark."
+],
+[
+"Define a vector quantity, with one example.",
+"A quantity that needs both magnitude and direction to be fully specified. Example: displacement, or force.",
+"1 mark."
+],
+[
+"What is a unit vector?",
+"A vector of magnitude exactly one, with no unit, used only to carry direction. Examples: î, ĵ, k̂.",
+"1 mark."
+],
+[
+"State the SI unit of angular speed.",
+"radian per second (rad s⁻¹).",
+"1 mark."
+],
+[
+"What is the acceleration of a projectile at the highest point of its path?",
+"g = 9.8 m s⁻² vertically downward, the same as at every other point.",
+"1 mark."
+],
+[
+"At what angle is the horizontal range of a projectile on level ground maximum?",
+"45°. The maximum range on level ground occurs when sin 2θ is largest, that is at 2θ = 90°, so θ = 45°.",
+"1 mark."
+],
+[
+"What does a zero dot product between two non-zero vectors mean?",
+"The two vectors are perpendicular, because A · B = AB cos 90° = 0.",
+"1 mark."
+],
+[
+"Write the relation between linear speed and angular speed in circular motion.",
+"v = ωr, where r is the radius of the circle.",
+"1 mark."
+],
+[
+"Is the cross product of two vectors commutative?",
+"No. B × A = −(A × B); the order fixes the direction.",
+"1 mark."
+],
+[
+"Define uniform circular motion.",
+"Motion on a circular path at constant speed. The velocity changes direction continuously, so the motion is accelerated.",
+"1 mark."
+],
+[
+"Distinguish between distance and displacement.",
+"Distance is the total path length, a scalar, always non-negative. Displacement is the change in position, a vector, whose magnitude is the straight-line separation of the start and end points. For a closed path the distance is non-zero but the displacement is zero.",
+"1 mark for distance as a scalar path length; 1 mark for displacement as a vector and the closed-path consequence."
+],
+[
+"Find the magnitude and direction of the vector 3î + 4ĵ.",
+"Magnitude = √(9 + 16) = 5. Direction: tan θ = 4/3 = 1.333, so θ = 53.1° above the x-axis.",
+"1 mark for the magnitude 5; 1 mark for 53.1° with the axis stated."
+],
+[
+"A body moves on a circle of radius 0.5 m with a period of 2 s. Find its angular speed.",
+"ω = 2π/T = 2π/2 = 3.14 rad s⁻¹.",
+"1 mark for ω = 2π/T; 1 mark for 3.14 rad s⁻¹ with the unit."
+],
+[
+"Why does a projectile have a parabolic path?",
+"The horizontal position is proportional to t while the vertical position depends on t². Eliminating t gives y as a quadratic function of x, and a quadratic relation between two coordinates is a parabola.",
+"1 mark for the constant horizontal velocity; 1 mark for eliminating t to obtain a quadratic."
+],
+[
+"State two differences between the scalar and vector products.",
+"The scalar product gives a scalar and is commutative; the vector product gives a vector and is anti-commutative. The scalar product involves cos θ and is maximum for parallel vectors, while the vector product involves sin θ and is zero for parallel vectors.",
+"1 mark for the scalar-versus-vector result; 1 mark for the cos/sin or commutativity difference."
+],
+[
+"A force of 40 N acts at 60° to the horizontal. Resolve it into rectangular components.",
+"Fₓ = 40 cos 60° = 20 N. F_y = 40 sin 60° = 34.6 N. Check: √(400 + 1200) = 40 N, recovering the original magnitude.",
+"1 mark for Fₓ = 20 N; 1 mark for F_y = 34.6 N; 1 mark for the check or correct units."
+],
+[
+"A ball is thrown at 20 m s⁻¹ at 30° above the horizontal. Find its time of flight. Take g = 9.8 m s⁻².",
+"u_y = 20 sin 30° = 10 m s⁻¹. Time of flight T = 2u_y/g = 20/9.8 = 2.04 s.",
+"1 mark for u_y = 10 m s⁻¹; 1 mark for T = 2u_y/g; 1 mark for 2.04 s."
+],
+[
+"Find the angle between A = î + ĵ and B = î − ĵ.",
+"A · B = 1 − 1 = 0. Since both vectors are non-zero, cos θ = 0 and θ = 90°. A points at 45° and B at −45°, so they are perpendicular.",
+"1 mark for the dot product; 1 mark for cos θ = 0; 1 mark for θ = 90°."
+],
+[
+"A stone is thrown horizontally at 12 m s⁻¹ from a 20 m cliff. Find the time to land.",
+"Vertically the initial vertical speed is zero, so 20 = ½(9.8)t², giving t² = 4.082 and t = 2.02 s. The horizontal speed does not affect the fall time.",
+"1 mark for the vertical equation with u_y = 0; 1 mark for t² = 4.08; 1 mark for 2.02 s."
+],
+[
+"A particle moves on a circle of radius 2 m at 8 m s⁻¹. Find its centripetal acceleration.",
+"a꜀ = v²/r = 64/2 = 32 m s⁻² directed towards the centre.",
+"1 mark for the formula; 1 mark for the substitution; 1 mark for 32 m s⁻² with the direction."
+],
+[
+"A boat moves at 6 m s⁻¹ in still water across a river flowing at 8 m s⁻¹. Find its speed relative to the bank if it heads straight across.",
+"The velocities are perpendicular, so the ground speed is √(36 + 64) = √100 = 10 m s⁻¹.",
+"1 mark for adding perpendicular velocities by Pythagoras; 1 mark for the substitution; 1 mark for 10 m s⁻¹."
+],
+[
+"A ball is projected at 30 m s⁻¹ at 37° above level ground. Find its maximum height, time of flight and range. Take g = 9.8 m s⁻².",
+"uₓ = 30 cos 37° = 23.96 m s⁻¹ and u_y = 30 sin 37° = 18.06 m s⁻¹. H = u_y²/2g = 326.2/19.6 = 16.6 m. T = 2u_y/g = 36.12/9.8 = 3.69 s. R = uₓT = 23.96 × 3.69 = 88.4 m. Cross-check: R = u² sin 74°/g = 900(0.961)/9.8 = 88.3 m.",
+"1 mark for each velocity component; 1 mark for H; 1 mark for T; 1 mark for R = 88.4 m."
+],
+[
+"Prove that the maximum horizontal range of a projectile on level ground is u²/g.",
+"R = u² sin 2θ/g. For fixed u, R is maximum when sin 2θ is maximum, namely 1, which occurs at 2θ = 90°, so θ = 45°. Substituting gives R_max = u²(1)/g = u²/g.",
+"1 mark for R = u² sin 2θ/g; 2 marks for the maximum of sin 2θ at 2θ = 90°; 2 marks for the substitution giving u²/g."
+],
+[
+"A particle moves in a circle of radius 0.25 m with a frequency of 4 Hz. Find its speed and centripetal acceleration.",
+"ω = 2πν = 2π(4) = 25.13 rad s⁻¹. v = ωr = 25.13 × 0.25 = 6.28 m s⁻¹. a꜀ = ω²r = 631.7 × 0.25 = 158 m s⁻² towards the centre.",
+"1 mark for ω; 1 mark for v; 2 marks for a꜀ = ω²r; 1 mark for 158 m s⁻² towards the centre."
+],
+[
+"A ball thrown at 15 m s⁻¹ at 45° is aimed at a wall 20 m away. How high above the ground does it strike the wall?",
+"uₓ = u_y = 15 cos 45° = 10.61 m s⁻¹. Time to the wall: t = 20/10.61 = 1.886 s. Height: y = 10.61(1.886) − 4.9(1.886)² = 20.0 − 17.4 = 2.6 m.",
+"1 mark for the components; 1 mark for t = 1.886 s; 2 marks for the height substitution; 1 mark for 2.6 m."
+],
+[
+"Derive the trajectory equation of a projectile and show that the path is a parabola.",
+"From x = (u cos θ)t obtain t = x/(u cos θ). Substitute into y = (u sin θ)t − ½gt² to get y = x tan θ − gx²/(2u²cos²θ). This has the form y = Ax − Bx² with A and B constant, which is a parabola opening downward. It holds while air resistance is negligible and the acceleration remains a constant g.",
+"2 marks for eliminating t between the two component equations; 2 marks for the parabolic form with A and B identified; 1 mark for stating the constant-g assumption."
+],
+[
+"A projectile is launched at two different angles with the same speed and has the same range. Prove that the angles add to 90° and compare their times of flight.",
+"Equal ranges require sin 2θ₁ = sin 2θ₂. With both angles between 0° and 90°, 2θ₂ = 180° − 2θ₁, so θ₂ = 90° − θ₁. The times are T₁ = 2u sin θ₁/g and T₂ = 2u cos θ₁/g, whose ratio is tan θ₁, so the steeper throw stays in the air longer. The maximum heights differ in the ratio tan²θ₁.",
+"2 marks for the sine condition and 2θ₂ = 180° − 2θ₁; 2 marks for the times in terms of sin and cos with the ratio; 1 mark for the height comparison."
+],
+[
+"Derive a꜀ = v²/r for a particle in uniform circular motion.",
+"In time Δt the velocity direction turns through Δθ, and the arc gives Δθ = vΔt/r. The velocity vector of fixed length v rotates through Δθ, so its change has magnitude Δv = vΔθ. Then a = Δv/Δt = v(vΔt/r)/Δt = v²/r. In the limit of small Δt the change Δv is perpendicular to v, so the acceleration points to the centre. The speed is constant but the velocity is not, which is why there is an acceleration.",
+"2 marks for Δθ = vΔt/r; 2 marks for Δv = vΔθ; 1 mark for the limit giving v²/r with the direction explained."
+],
+[
+"Read the situation and answer all parts. A cricketer hits a ball at 24 m s⁻¹ at 30° above level ground. Take g = 9.8 m s⁻² and ignore air resistance.\n(a) Find the horizontal and vertical components of the velocity.\n(b) Find the time of flight and the range.\n(c) Find the maximum height and the speed of the ball at the top.\n(d) Explain why a fielder must judge the time of flight, not the range alone.",
+"(a) uₓ = 24 cos 30° = 20.8 m s⁻¹ and u_y = 24 sin 30° = 12.0 m s⁻¹.\n(b) T = 2u_y/g = 24/9.8 = 2.45 s, so R = uₓT = 20.8 × 2.45 = 50.9 m.\n(c) H = u_y²/2g = 144/19.6 = 7.35 m. At the top v_y = 0, so the speed is uₓ = 20.8 m s⁻¹, horizontally.\n(d) The fielder has the flight time available to move, and the horizontal speed is constant, so the range and the flight time both follow from the same two components. A flatter hit can reach the same range in less time, leaving less time to react.",
+"3 marks for (a); 3 marks for (b) with both results; 3 marks for (c) including the speed at the top; 3 marks for (d) using the independence of the components."
+],
+[
+"Read the situation and answer all parts. A particle moves on a horizontal circle of radius 0.8 m, completing 20 revolutions in 10 s.\n(a) Find the period, frequency and angular speed.\n(b) Find the linear speed and the centripetal acceleration.\n(c) State the direction of the acceleration and explain what supplies it if the particle is a stone on a string.\n(d) Explain what happens to the acceleration if the speed doubles at the same radius.",
+"(a) T = 10/20 = 0.50 s, ν = 1/T = 2.0 Hz, ω = 2π/T = 12.57 rad s⁻¹.\n(b) v = ωr = 12.57 × 0.8 = 10.05 m s⁻¹ and a꜀ = v²/r = 101.0/0.8 = 126 m s⁻².\n(c) The acceleration points towards the centre, perpendicular to the velocity; for a stone on a string the tension supplies it.\n(d) At fixed r, a꜀ ∝ v², so doubling v multiplies the acceleration by four, to about 505 m s⁻², and the required tension rises fourfold.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c) with the direction and the tension; 3 marks for (d) with the factor of four."
+]
+]

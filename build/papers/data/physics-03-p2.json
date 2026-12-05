@@ -1,0 +1,152 @@
+[
+[
+"State the triangle law of vector addition.",
+"If two vectors are represented by two sides of a triangle taken in order, their sum is represented by the third side taken in the reverse order.",
+"1 mark."
+],
+[
+"What is the magnitude of the vector −5î?",
+"5 units. The minus sign carries the direction, not the magnitude.",
+"1 mark."
+],
+[
+"Give one physical example of a dot product.",
+"Work, W = F · d, or power, P = F · v.",
+"1 mark."
+],
+[
+"Give one physical example of a cross product.",
+"Torque, τ = r × F, or angular momentum, L = r × p.",
+"1 mark."
+],
+[
+"What is the angle between î and k̂?",
+"90°, because the axes are mutually perpendicular and î · k̂ = 0.",
+"1 mark."
+],
+[
+"Write the expression for the range of a projectile on level ground.",
+"R = u² sin 2θ / g.",
+"1 mark."
+],
+[
+"A projectile is at its maximum height. What is its vertical velocity?",
+"Zero — the full statement of the defining relation for this quantity.",
+"1 mark."
+],
+[
+"Define angular displacement and give its SI unit.",
+"The angle swept out by the radius vector; SI unit radian (rad), which is dimensionless.",
+"1 mark."
+],
+[
+"In uniform circular motion, is the acceleration constant?",
+"No. Its magnitude v²/r is constant but its direction changes continuously, always pointing to the centre.",
+"1 mark."
+],
+[
+"What is the shape of the path of a projectile under gravity alone?",
+"A parabola, when air resistance is neglected.",
+"1 mark."
+],
+[
+"Explain why two vectors can be added in any order.",
+"Placing the tail of B at the head of A, or the tail of A at the head of B, gives the same resultant, which is the diagonal of the parallelogram. In components this is immediate, because ordinary addition of numbers is commutative.",
+"1 mark for the parallelogram or component argument; 1 mark for the conclusion that the order does not matter."
+],
+[
+"A vector has components 6 and 8. Find its magnitude and the angle it makes with the x-axis.",
+"Magnitude = √(36 + 64) = 10. Angle: tan θ = 8/6 = 1.333, so θ = 53.1° from the x-axis.",
+"1 mark for the magnitude 10; 1 mark for 53.1° with the axis named."
+],
+[
+"A wheel of radius 0.3 m turns at 5 rad s⁻¹. Find the linear speed of a point on its rim.",
+"v = ωr = 5 × 0.3 = 1.5 m s⁻¹.",
+"1 mark for v = ωr; 1 mark for 1.5 m s⁻¹."
+],
+[
+"A ball is released from a moving train. Describe its path as seen from the ground.",
+"The ball keeps the train's horizontal velocity and accelerates downward under gravity, so from the ground it follows a parabolic path and lands ahead of the release point.",
+"1 mark for the retained horizontal velocity; 1 mark for the parabolic path and the forward landing point."
+],
+[
+"State two conditions under which the formulas T = 2u sin θ/g and R = u² sin 2θ/g do not apply.",
+"They fail when air resistance is significant and when the launch and landing points are at different heights. They also assume g is constant over the flight.",
+"1 mark for air resistance; 1 mark for unequal heights or the constant-g assumption."
+],
+[
+"Find A × B for A = 2î + ĵ and B = î + 3ĵ, and state its direction.",
+"In two dimensions only the k̂ component survives: (2)(3) − (1)(1) = 6 − 1 = 5, so A × B = 5k̂. The magnitude is 5 and the direction is out of the page by the right-hand rule, since rotating A towards B is anticlockwise.",
+"1 mark for the determinant expression; 1 mark for 5k̂; 1 mark for the out-of-page direction."
+],
+[
+"A projectile has a range of 100 m at 45°. Find its launch speed. Take g = 9.8 m s⁻².",
+"At 45°, R = u²/g, so u² = 100 × 9.8 = 980 and u = 31.3 m s⁻¹.",
+"1 mark for R = u²/g at 45°; 1 mark for u² = 980; 1 mark for 31.3 m s⁻¹."
+],
+[
+"A stone on a string 0.6 m long is whirled at 3 revolutions per second. Find its centripetal acceleration.",
+"ω = 2π(3) = 18.85 rad s⁻¹, so a꜀ = ω²r = 355.3 × 0.6 = 213 m s⁻².",
+"1 mark for ω; 1 mark for a꜀ = ω²r; 1 mark for 213 m s⁻²."
+],
+[
+"Show that a horizontal launch and a vertical drop from the same height land together.",
+"For the dropped body, h = ½gt². For the horizontally launched body the initial vertical velocity is also zero and the horizontal motion has no vertical effect, so the same equation gives the same t = √(2h/g). Horizontal speed changes only x, never t.",
+"1 mark for the same vertical equation in both cases; 1 mark for t = √(2h/g) independent of horizontal speed; 1 mark for the conclusion."
+],
+[
+"A car travels 200 m round a circular bend of radius 50 m at a constant speed of 20 m s⁻¹. Find the time taken and the centripetal acceleration.",
+"Time = distance/speed = 200/20 = 10 s. a꜀ = v²/r = 400/50 = 8.0 m s⁻² towards the centre of the bend.",
+"1 mark for t = 10 s; 1 mark for a꜀ = v²/r; 1 mark for 8.0 m s⁻² with the direction."
+],
+[
+"A body is projected at 40 m s⁻¹ at 60° to the horizontal. Find the maximum height and the range, and state which angle would give a larger range.",
+"u_y = 40 sin 60° = 34.64 m s⁻¹ and uₓ = 40 cos 60° = 20.0 m s⁻¹. H = u_y²/2g = 1200/19.6 = 61.2 m. T = 2(34.64)/9.8 = 7.07 s, so R = 20.0 × 7.07 = 141 m. At 30° the range would be the same, because sin 60° = sin 120°; 45° gives the maximum, R = 1600/9.8 = 163 m.",
+"1 mark for the components; 1 mark for H; 1 mark for T; 1 mark for R; 1 mark for the 45° comparison."
+],
+[
+"Define the cross product and prove that its magnitude equals the area of the parallelogram formed by the two vectors.",
+"By definition A × B = AB sin θ n̂, with n̂ perpendicular to both by the right-hand rule. Take the base as |A| and the perpendicular height of the parallelogram as |B| sin θ. The area is base × height = AB sin θ, which is exactly the magnitude of A × B.",
+"1 mark for the definition with direction; 2 marks for identifying the base and perpendicular height; 2 marks for the area conclusion."
+],
+[
+"A boat crosses a 400 m river at 8 m s⁻¹ relative to the water while the current flows at 6 m s⁻¹. If it heads straight across, find the crossing time, the drift and the ground speed.",
+"The crossing speed is the boat's own 8 m s⁻¹, perpendicular to the bank, so t = 400/8 = 50 s. Drift = 6 × 50 = 300 m downstream. Ground speed = √(64 + 36) = 10 m s⁻¹.",
+"1 mark for t = 50 s; 2 marks for the drift; 2 marks for 10 m s⁻¹."
+],
+[
+"A particle has acceleration 3î + 4ĵ m s⁻² and mass 2 kg. Find the force and the angle it makes with the x-axis.",
+"F = ma = 2(3î + 4ĵ) = 6î + 8ĵ N. Magnitude = √(36 + 64) = 10 N. Angle: tan θ = 8/6 = 1.333, so θ = 53.1° from the x-axis. The force is along the acceleration because mass is a positive scalar.",
+"1 mark for F = ma; 1 mark for 6î + 8ĵ; 1 mark for the magnitude 10 N; 2 marks for 53.1°."
+],
+[
+"A ball is thrown at 20 m s⁻¹ at 30° from a point 1.5 m above the ground. Find the total time in the air and the horizontal distance travelled before it lands.",
+"u_y = 10 m s⁻¹ and uₓ = 17.32 m s⁻¹. The vertical motion must end 1.5 m below the launch level: −1.5 = 10t − 4.9t², so 4.9t² − 10t − 1.5 = 0. Taking the positive root, t = (10 + 11.37)/9.8 = 2.18 s. Horizontal distance = 17.32 × 2.18 = 37.8 m. The negative root is unphysical because time must be positive.",
+"2 marks for the quadratic with the −1.5 m offset; 2 marks for selecting the positive root t = 2.18 s; 1 mark for 37.8 m with a reason for rejecting the negative root."
+],
+[
+"Explain, with reasoning, why a passenger in a car turning left feels pushed to the right, although no outward force acts on them.",
+"In the ground frame the car accelerates towards the centre of the turn, which is to the left. The passenger's inertia keeps them moving in a straight line, so relative to the turning car they appear to move to the right. The door then exerts a leftward force on the passenger, which is the centripetal force making them turn. No outward force exists in the ground frame; centrifugal force is a bookkeeping term used only in the rotating frame of the car.",
+"2 marks for the straight-line inertia argument; 2 marks for identifying the inward force from the door as the centripetal force; 1 mark for the rotating-frame caveat."
+],
+[
+"A projectile is fired at 50 m s⁻¹ at 40° above the horizontal from level ground. Find its range, maximum height, time of flight and the velocity at the highest point. Take g = 9.8 m s⁻².",
+"uₓ = 50 cos 40° = 38.30 m s⁻¹ and u_y = 50 sin 40° = 32.14 m s⁻¹. T = 2(32.14)/9.8 = 6.56 s. H = 1033/19.6 = 52.7 m. R = 38.30 × 6.56 = 251 m. At the top only the horizontal component remains, so the velocity is 38.3 m s⁻¹ horizontally.",
+"1 mark for each velocity component; 1 mark for T; 1 mark for H; 2 marks for R and the velocity at the top."
+],
+[
+"Two forces of 6 N and 8 N act at a point. Find the magnitude of the resultant when the angle between them is 0°, 90° and 180°, and describe the geometry in each case.",
+"Using R² = A² + B² + 2AB cos θ: at 0°, R = 14 N; at 90°, R = √(36 + 64) = 10 N; at 180°, R = 2 N. In the first and third cases the vectors lie along one line and add or cancel; at 90° they form the legs of a right triangle with the resultant as hypotenuse.",
+"2 marks for the three values; 2 marks for the correct use of the cosine rule; 1 mark for the geometry."
+],
+[
+"A satellite moves in a circular orbit of radius 7.0 × 10⁶ m with a period of 1.6 hours. Find its speed and centripetal acceleration.",
+"T = 1.6 × 3600 = 5760 s. v = 2πr/T = 2π(7.0 × 10⁶)/5760 = 7.64 × 10³ m s⁻¹. a꜀ = v²/r = 5.84 × 10⁷ / 7.0 × 10⁶ = 8.34 m s⁻² towards the centre.",
+"1 mark for converting the period; 2 marks for v = 2πr/T; 2 marks for a꜀ = v²/r with the value."
+],
+[
+"A body is projected with 20 m s⁻¹ horizontally and 30 m s⁻¹ vertically from the top of a 25 m cliff. Find the total time in the air and the horizontal distance travelled.",
+"Vertically −25 = 30t − 4.9t², so 4.9t² − 30t − 25 = 0. The positive root is t = (30 + 37.28)/9.8 = 6.87 s. Horizontal distance = 20 × 6.87 = 137 m.",
+"2 marks for the quadratic with the −25 m offset; 2 marks for the positive root t = 6.87 s; 1 mark for 137 m."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"Define the parallelogram law of vector addition.",
+"If two vectors are represented in magnitude and direction by two adjacent sides of a parallelogram, their sum is represented by the diagonal through their common point.",
+"1 mark."
+],
+[
+"What is the SI unit of the dot product of force and displacement?",
+"joule (J), because F · d is work.",
+"1 mark."
+],
+[
+"Write the dimensional formula of angular speed.",
+"[T⁻¹], since radians are dimensionless.",
+"1 mark."
+],
+[
+"What is the relation between frequency and period?",
+"ν = 1/T, with ν in hertz and T in seconds.",
+"1 mark."
+],
+[
+"A projectile is launched at 45°. What fraction of its maximum possible range does it achieve?",
+"All of it: 45° gives the maximum range R = u²/g.",
+"1 mark."
+],
+[
+"State the condition for two vectors to be parallel in terms of their cross product.",
+"A × B = 0, since sin θ = 0 when θ = 0° or 180°.",
+"1 mark."
+],
+[
+"Why is uniform circular motion called accelerated motion?",
+"Because the direction of the velocity changes continuously, and a change of velocity is an acceleration even at constant speed.",
+"1 mark."
+],
+[
+"Write the expression for the maximum height of a projectile.",
+"H = u² sin²θ / (2g), measured above the launch point.",
+"1 mark."
+],
+[
+"Can two vectors of different magnitudes have a zero resultant?",
+"No. A zero resultant requires equal magnitudes and opposite directions.",
+"1 mark."
+],
+[
+"What is the acceleration of a projectile in the horizontal direction?",
+"Zero, because no horizontal force acts once it is in flight, neglecting air resistance.",
+"1 mark."
+],
+[
+"A vector of magnitude 13 makes 22.6° with the y-axis. Find its components.",
+"Measuring from the y-axis, the y-component uses cos: A_y = 13 cos 22.6° = 12.0 and Aₓ = 13 sin 22.6° = 5.0. Check: √(144 + 25) = 13.",
+"1 mark for recognising the axis swap; 1 mark for both components with the check."
+],
+[
+"Find A · B for A = 3î − 2ĵ and B = 2î + 4ĵ, and state whether the angle between them is acute or obtuse.",
+"A · B = 6 − 8 = −2. The product is negative, so cos θ is negative and the angle is obtuse, greater than 90°.",
+"1 mark for the value −2; 1 mark for the obtuse conclusion."
+],
+[
+"A projectile has a time of flight of 3.0 s. Find its maximum height. Take g = 9.8 m s⁻².",
+"T = 2u_y/g gives u_y = gT/2 = 14.7 m s⁻¹. Then H = u_y²/2g = 216.1/19.6 = 11.0 m.",
+"1 mark for u_y = 14.7 m s⁻¹; 1 mark for H = u_y²/2g; 1 mark for 11.0 m."
+],
+[
+"A point on a rotating disc 0.15 m from the axis moves at 1.2 m s⁻¹. Find the angular speed and the period.",
+"ω = v/r = 1.2/0.15 = 8.0 rad s⁻¹ and T = 2π/ω = 0.785 s.",
+"1 mark for ω = 8.0 rad s⁻¹; 1 mark for T = 2π/ω; 1 mark for 0.785 s."
+],
+[
+"Why can the range formula R = u² sin 2θ/g not be used for a projectile fired from a cliff?",
+"It is derived by setting the final height equal to the launch height when finding the landing time. From a cliff the final height differs, so the landing time is longer and the range exceeds the formula's prediction.",
+"1 mark for the equal-height assumption in the derivation; 1 mark for the consequence for the range."
+],
+[
+"A particle's position is r = 2t î + 3t² ĵ, in metres with t in seconds. Find its velocity and acceleration at t = 2 s.",
+"v = dr/dt = 2î + 6t ĵ, so at t = 2 s, v = 2î + 12ĵ m s⁻¹. a = dv/dt = 6ĵ m s⁻², constant. The horizontal motion is uniform and the vertical motion is uniformly accelerated.",
+"1 mark for differentiating once; 1 mark for v at t = 2 s; 1 mark for the constant acceleration."
+],
+[
+"A particle starts from the origin with velocity 4î m s⁻¹ and has acceleration 2ĵ m s⁻². Find its position at t = 3 s.",
+"r = ut + ½at² = (4î)(3) + ½(2ĵ)(9) = 12î + 9ĵ m. The two components are independent, which is why each can be integrated separately.",
+"1 mark for the horizontal term; 1 mark for the vertical term; 1 mark for 12î + 9ĵ m."
+],
+[
+"Show that the dot product of a vector with itself equals the square of its magnitude.",
+"A · A = AA cos 0° = A². In components A · A = Aₓ² + A_y² + A_z², which is the square of √(Aₓ² + A_y² + A_z²) by definition. This is why |A| = √(A · A) is a valid definition of magnitude.",
+"1 mark for cos 0° = 1; 1 mark for the component expansion; 1 mark for the conclusion."
+],
+[
+"A wheel of radius 0.35 m starts from rest and reaches 4 rev s⁻¹ in 2 s. Find its angular acceleration and the tangential acceleration of a rim point.",
+"ω = 2π(4) = 25.13 rad s⁻¹, so α = ω/t = 12.57 rad s⁻². Tangential acceleration a_t = αr = 12.57 × 0.35 = 4.40 m s⁻².",
+"1 mark for ω; 1 mark for α; 1 mark for a_t = αr with the value."
+],
+[
+"A ball is projected at 10 m s⁻¹ at 60° and another at 10 m s⁻¹ at 30°. Compare their ranges, maximum heights and times of flight.",
+"Both give R = u² sin 2θ/g = 100 sin 120°/9.8 = 8.84 m, so the ranges are equal. The 60° throw has u_y = 8.66 m s⁻¹, H = 3.83 m and T = 1.77 s; the 30° throw has u_y = 5.0 m s⁻¹, H = 1.28 m and T = 1.02 s.",
+"1 mark for equal ranges; 1 mark for the height comparison; 1 mark for the time comparison."
+],
+[
+"Two forces of 6 N and 8 N act at a point. Find the resultant when the angle between them is 0°, 90° and 180°, and describe the geometry in each case.",
+"Using R² = A² + B² + 2AB cos θ: at 0°, R = 14 N; at 90°, R = √100 = 10 N; at 180°, R = 2 N. The vectors lie along one line in the first and third cases and form the legs of a right triangle in the second.",
+"2 marks for the three values; 2 marks for the correct cosine rule; 1 mark for the geometry."
+],
+[
+"A planet moves round the Sun in a circular orbit of radius 1.5 × 10¹¹ m with a period of 365 days. Estimate its speed.",
+"T = 365 × 86400 = 3.15 × 10⁷ s. Then v = 2πr/T = 2π(1.5 × 10¹¹)/(3.15 × 10⁷) = 2.99 × 10⁴ m s⁻¹, about 30 km s⁻¹, which is the Earth's orbital speed.",
+"1 mark for converting the period to seconds; 2 marks for v = 2πr/T; 2 marks for about 3.0 × 10⁴ m s⁻¹."
+],
+[
+"A particle is projected at 15 m s⁻¹ at 37° above horizontal ground. Find its position at t = 1.5 s. Take g = 9.8 m s⁻².",
+"uₓ = 11.98 m s⁻¹ and u_y = 9.03 m s⁻¹. x = 11.98 × 1.5 = 17.97 m. y = 9.03(1.5) − 4.9(2.25) = 13.55 − 11.03 = 2.52 m. The particle is at (18.0 m, 2.5 m).",
+"1 mark for the components; 1 mark for x; 1 mark for y."
+],
+[
+"Show that the centripetal acceleration can be written a꜀ = 4π²r/T².",
+"Starting from a꜀ = v²/r and v = 2πr/T, substitute to get a꜀ = (4π²r²/T²)/r = 4π²r/T². This form is useful when the period is given instead of the speed.",
+"1 mark for substituting v = 2πr/T; 1 mark for the algebra; 1 mark for the statement of when it is useful."
+],
+[
+"A projectile is fired at 60 m s⁻¹ at 30°. Find its velocity and its height 2 s after launch.",
+"uₓ = 51.96 m s⁻¹ and u_y = 30.0 m s⁻¹. vₓ stays 51.96 m s⁻¹ while v_y = 30.0 − 9.8(2) = 10.4 m s⁻¹. Speed = √(51.96² + 10.4²) = 53.0 m s⁻¹ at tan⁻¹(10.4/51.96) = 11.3° above the horizontal. Height = 30.0(2) − 4.9(4) = 40.4 m.",
+"1 mark for vₓ; 2 marks for v_y and the speed; 2 marks for the height."
+],
+[
+"Derive the angle of projection at which the range equals the maximum height, and evaluate it.",
+"Set R = H: u² sin 2θ/g = u² sin²θ/(2g). Cancel u²/g and use sin 2θ = 2 sin θ cos θ to get 2 sin θ cos θ = sin²θ/2. For sin θ ≠ 0, divide by sin θ: 2 cos θ = sin θ/2, so tan θ = 4 and θ = 76.0°.",
+"2 marks for setting R = H; 2 marks for reducing to tan θ = 4; 1 mark for θ = 76.0°."
+],
+[
+"A particle's position vector is r = (4t)î + (3t − t²)ĵ, in metres with t in seconds.\n(a) Find its velocity and acceleration as functions of time.\n(b) Find the time at which the y-component of velocity is zero and the position then.\n(c) Show that the acceleration is constant and state its direction.\n(d) Describe the motion in words using the projectile model.",
+"(a) v = 4î + (3 − 2t)ĵ m s⁻¹ and a = −2ĵ m s⁻².\n(b) 3 − 2t = 0 gives t = 1.5 s, and r = 6î + 2.25ĵ m, the highest point of the path.\n(c) a = −2ĵ m s⁻² is independent of time, so it is constant and points in the negative y direction, like gravity.\n(d) It is projectile motion with a horizontal velocity of 4 m s⁻¹ and a downward acceleration of 2 m s⁻², so the path is a parabola.",
+"1 mark for v; 1 mark for a; 3 marks for (b) with both answers; 3 marks for (c); 2 marks for (d) using the projectile interpretation."
+],
+[
+"Two projectiles are launched at the same speed and at the same time from the same point, at angles θ and 90° − θ.\n(a) Show that they have the same range.\n(b) Compare their times of flight and maximum heights.\n(c) Explain what happens when θ = 45°.\n(d) State the physical reason the two ranges coincide.",
+"(a) R = u² sin 2θ/g for both, because sin(180° − 2θ) = sin 2θ.\n(b) T₁/T₂ = tan θ and H₁/H₂ = tan²θ, so the steeper throw stays up longer and rises higher.\n(c) At 45° the two trajectories coincide: same range, time and height, because the angles are equal.\n(d) The range depends on the product sin θ cos θ, which is symmetric when the two components are exchanged.",
+"3 marks for (a); 3 marks for (b) with both ratios; 2 marks for (c); 2 marks for (d)."
+],
+[
+"A particle moves in a circle of radius 2 m with a constant speed of 6 m s⁻¹. Find its angular speed, period and frequency.",
+"ω = v/r = 3.0 rad s⁻¹. T = 2π/ω = 2.094 s. ν = 1/T = 0.477 Hz.",
+"1 mark for ω; 1 mark for T; 1 mark for ν."
+],
+[
+"A body moves 3 m east, then 4 m north. Find the magnitude and direction of its displacement.",
+"The displacements are perpendicular, so the magnitude is √(9 + 16) = 5 m. The direction is tan⁻¹(4/3) = 53.1° north of east. Distance travelled is 7 m, so displacement and distance differ here.",
+"1 mark for 5 m; 1 mark for 53.1° north of east with the axis stated."
+]
+]

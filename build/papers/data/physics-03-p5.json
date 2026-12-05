@@ -1,0 +1,152 @@
+[
+[
+"Define angular acceleration and give its SI unit.",
+"The rate of change of angular velocity, α = dω/dt; SI unit rad s⁻².",
+"1 mark."
+],
+[
+"What is the trajectory of a projectile launched horizontally from a height?",
+"A parabola with its vertex at the launch point, opening downward.",
+"1 mark."
+],
+[
+"Write the relation between the time of flight and the maximum height for level ground.",
+"H = gT²/8, obtained by substituting u_y = gT/2 into H = u_y²/2g.",
+"1 mark."
+],
+[
+"What is the magnitude of the acceleration in uniform circular motion with speed v and radius r?",
+"v²/r, directed towards the centre.",
+"1 mark."
+],
+[
+"Is a unit vector dimensionless?",
+"Yes. It has no unit of its own and carries only direction.",
+"1 mark."
+],
+[
+"Can the resultant of two equal vectors equal either of them?",
+"Yes, when the angle between them is 120°, the resultant has the same magnitude as each vector.",
+"1 mark."
+],
+[
+"At which point in its path does a projectile have minimum speed?",
+"At the highest point, where the vertical component is zero and only the horizontal component remains.",
+"1 mark."
+],
+[
+"Give the reason a projectile's acceleration has no horizontal component.",
+"No horizontal force acts in flight, so by Newton's second law the horizontal acceleration is zero.",
+"1 mark."
+],
+[
+"What happens to the range of a projectile if the launch speed is doubled at the same angle?",
+"It becomes four times as large, because R ∝ u².",
+"1 mark."
+],
+[
+"Define frequency and give its SI unit.",
+"The number of revolutions per second; SI unit hertz (Hz), equal to 1 s⁻¹.",
+"1 mark."
+],
+[
+"A particle moves at a constant 5 m s⁻¹ on a circle of radius 2 m. State its acceleration and explain why it is not zero although the speed is constant.",
+"a꜀ = v²/r = 25/2 = 12.5 m s⁻² towards the centre. It is not zero because the velocity direction changes continuously, and acceleration is the rate of change of velocity, not of speed.",
+"1 mark for 12.5 m s⁻²; 1 mark for the velocity-direction explanation."
+],
+[
+"Find the unit vector in the direction of 2î − 2ĵ + k̂.",
+"Magnitude = √(4 + 4 + 1) = 3, so the unit vector is (2î − 2ĵ + k̂)/3 = 0.667î − 0.667ĵ + 0.333k̂.",
+"1 mark for the magnitude 3; 1 mark for dividing each component."
+],
+[
+"Find the angle between 2î + 3ĵ and 3î + 2ĵ.",
+"The dot product is 6 + 6 = 12 and both magnitudes are √13, so cos θ = 12/13 = 0.923 and θ = 22.6°.",
+"1 mark for the dot product; 1 mark for 22.6°."
+],
+[
+"Show that the maximum range at 45° is four times the maximum height at that angle.",
+"At 45°, R = u²/g and H = u² sin²45°/(2g) = u²/4g. Then R/H = (u²/g)/(u²/4g) = 4, so R = 4H.",
+"1 mark for R at 45°; 1 mark for H at 45°; 1 mark for the ratio 4."
+],
+[
+"Explain why a cyclist leans into a bend.",
+"The bend requires a centripetal force towards the centre, supplied by friction at the tyres. Leaning tilts the normal reaction so that the resultant of the normal force and weight points along the required centripetal direction, which prevents a toppling torque. It also keeps the tyres loaded in the plane of the resultant force.",
+"1 mark for the centripetal force from friction; 1 mark for the torque or alignment argument."
+],
+[
+"Find the angle between 2î + 3ĵ and −3î − 2ĵ.",
+"The dot product is −6 − 6 = −12, and the magnitudes are √13 each, so cos θ = −12/13 = −0.923 and θ = 157.4°. This is the supplement of the 22.6° found for the same vectors with the second reversed.",
+"1 mark for the negative dot product; 1 mark for cos θ = −12/13; 1 mark for 157.4°."
+],
+[
+"A stone thrown horizontally from a cliff lands at 30 m s⁻¹ at 60° below the horizontal. Find the height of the cliff and the initial speed.",
+"The landing velocity has vₓ = 30 cos 60° = 15 m s⁻¹ and v_y = 30 sin 60° = 26.0 m s⁻¹. The horizontal speed is unchanged, so the initial speed is 15 m s⁻¹. From v_y² = 2gh, h = 676/19.6 = 34.5 m.",
+"1 mark for the landing components; 1 mark for the initial speed 15 m s⁻¹; 1 mark for 34.5 m."
+],
+[
+"A stone is thrown horizontally at 12 m s⁻¹ from a 45 m cliff. Find the time to land and the horizontal distance.",
+"45 = ½(9.8)t² gives t² = 9.184 and t = 3.03 s. The horizontal distance is 12 × 3.03 = 36.4 m.",
+"1 mark for the vertical equation; 1 mark for t = 3.03 s; 1 mark for 36.4 m."
+],
+[
+"A body is projected with 20 m s⁻¹ horizontally and 40 m s⁻¹ vertically from level ground. Find the maximum height and the horizontal distance at which it lands.",
+"Taking upward as positive, the time to return to the ground is T = 2(40)/9.8 = 8.16 s. H = 1600/19.6 = 81.6 m. The horizontal distance is 20 × 8.16 = 163 m.",
+"1 mark for T; 1 mark for H; 1 mark for the horizontal distance."
+],
+[
+"A wheel of radius 0.5 m rolls without slipping and its centre moves at 4 m s⁻¹. Find its angular speed and the speed of the topmost point.",
+"Rolling without slipping means v = ωr, so ω = 4/0.5 = 8.0 rad s⁻¹. The topmost point has speed v + ωr = 8.0 m s⁻¹, twice the speed of the centre.",
+"1 mark for ω = 8.0 rad s⁻¹; 1 mark for the topmost speed 8.0 m s⁻¹; 1 mark for the reasoning."
+],
+[
+"A projectile is fired at 45 m s⁻¹ at 30° from level ground. Find its horizontal range and state the range at 60° for the same speed.",
+"R = u² sin 2θ/g = 2025 sin 60°/9.8 = 2025(0.866)/9.8 = 179 m. At 60° the range is the same, because sin 120° = sin 60°.",
+"1 mark for the sine term; 1 mark for R = 179 m; 1 mark for the equal range at 60°."
+],
+[
+"A ball thrown at 10 m s⁻¹ at 45° from the ground just clears a wall 2 m high. Find how far the wall is from the thrower.",
+"uₓ = u_y = 7.07 m s⁻¹. Solve 2 = 7.07t − 4.9t²: 4.9t² − 7.07t + 2 = 0, so t = [7.07 ± √(50 − 39.2)]/9.8 = (7.07 ± 3.29)/9.8, giving t = 0.386 s or 1.057 s. The wall is at x = 7.07 × 0.386 = 2.73 m on the way up, or 7.07 × 1.057 = 7.47 m on the way down. Both positions are valid points where the ball is 2 m high.",
+"1 mark for the components; 1 mark for the quadratic; 1 mark for both distances interpreted."
+],
+[
+"Read the situation and answer all parts. A stone is whirled in a vertical circle of radius 0.4 m at 4 m s⁻¹. Take g = 9.8 m s⁻².\n(a) Find the centripetal acceleration.\n(b) Compare the tension needed at the top and at the bottom if the stone has mass 0.2 kg.\n(c) Explain why the string can go slack at the top but not at the bottom.\n(d) State the minimum speed needed to keep the string taut at the top.",
+"(a) a꜀ = v²/r = 16/0.4 = 40 m s⁻².\n(b) At the top, T + mg = mv²/r, so T = 0.2(40) − 0.2(9.8) = 8.0 − 1.96 = 6.04 N. At the bottom, T − mg = mv²/r, so T = 8.0 + 1.96 = 9.96 N.\n(c) At the top gravity and the tension both point to the centre, so gravity supplies part of the required force and the tension can fall to zero; at the bottom the tension must both supply the centripetal force and support the weight.\n(d) T = 0 gives v_min = √(gr) = √(9.8 × 0.4) = 1.98 m s⁻¹.",
+"3 marks for (a); 3 marks for (b) with both tensions; 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A fielder throws a ball at 25 m s⁻¹ at 35° above level ground from 1.8 m above the ground. Take g = 9.8 m s⁻².\n(a) Find the components of the velocity.\n(b) Find the time the ball is in the air.\n(c) Find how far it lands from the fielder.\n(d) Explain how the answer to (c) compares with the range formula's prediction and why.",
+"(a) uₓ = 25 cos 35° = 20.48 m s⁻¹ and u_y = 25 sin 35° = 14.34 m s⁻¹.\n(b) −1.8 = 14.34t − 4.9t², so 4.9t² − 14.34t − 1.8 = 0 and t = (14.34 + √(205.6 + 35.3))/9.8 = (14.34 + 15.52)/9.8 = 3.05 s.\n(c) x = 20.48 × 3.05 = 62.5 m.\n(d) The formula gives R = 625 sin 70°/9.8 = 59.9 m, about 2.6 m short, because it assumes landing at the launch height; the extra 1.8 m of fall extends the flight time and hence the range.",
+"3 marks for (a); 3 marks for the quadratic and the time; 3 marks for the distance; 3 marks for the comparison and reason."
+],
+[
+"A body moves on a circle of radius 0.6 m with a period of 0.4 s. Find its speed and centripetal acceleration.",
+"v = 2πr/T = 2π(0.6)/0.4 = 9.42 m s⁻¹ and a꜀ = v²/r = 88.8/0.6 = 148 m s⁻².",
+"1 mark for v; 1 mark for a꜀; 1 mark for the units."
+],
+[
+"Two vectors of equal magnitude 5 make 60° with each other. Find the magnitude of their resultant and its angle with either vector.",
+"R = √(25 + 25 + 50cos 60°) = √75 = 8.66. With equal magnitudes the resultant bisects the angle, so it makes 30° with each vector.",
+"1 mark for the cosine rule; 1 mark for 8.66; 1 mark for the bisector argument."
+],
+[
+"A projectile has a maximum height of 20 m and a range of 80 m. Find its launch angle and speed.",
+"H = u²sin²θ/2g = 20 gives u²sin²θ = 392. R = u²sin2θ/g = 80 gives 2u²sinθcosθ = 784, so u²sinθcosθ = 392. Dividing gives tan θ = 1, so θ = 45°, and then u² = 784 with u = 28 m s⁻¹.",
+"2 marks for the two equations; 2 marks for dividing to get tan θ = 1; 1 mark for u."
+],
+[
+"A particle moves in a circle of radius 1 m with speed increasing uniformly from 2 m s⁻¹ to 6 m s⁻¹ in 4 s. Find its tangential and centripetal accelerations at the end.",
+"a_t = Δv/Δt = 4/4 = 1.0 m s⁻². At the end a꜀ = v²/r = 36/1 = 36 m s⁻², and the total acceleration is √(1 + 1296) = 36.0 m s⁻², almost entirely centripetal.",
+"1 mark for a_t; 2 marks for a꜀; 2 marks for the total."
+],
+[
+"Read the situation and answer all parts. A plane flying horizontally at 100 m s⁻¹ releases a package from 500 m.\n(a) Find the time to reach the ground.\n(b) Find the horizontal distance travelled.\n(c) Explain why it cannot land directly below the release point.\n(d) State how the answers change if the plane climbs at 10° at release.",
+"(a) 500 = ½(9.8)t² gives t² = 102.0 and t = 10.1 s.\n(b) x = 100 × 10.1 = 1010 m, about 1.01 km ahead.\n(c) The package keeps the plane's 100 m s⁻¹ horizontal velocity at release, and no horizontal force acts on it, so it continues forward while falling.\n(d) A climbing release gives it an upward component of 17.4 m s⁻¹, which lengthens the fall and increases the horizontal distance.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"A body moves on a circle of radius 2 m with a constant angular speed of 3 rad s⁻¹. Find the angle swept in 4 s and the arc length covered.",
+"θ = ωt = 12 rad. Arc length s = rθ = 2 × 12 = 24 m.",
+"1 mark for θ = 12 rad; 2 marks for s = rθ = 24 m."
+]
+]

@@ -2,28 +2,45 @@
 
 ## What is included
 - Static learning site in `public/`.
-- One chapter directory and shared chapter roadmap for 37 Class 11 chapter entries (14 Physics, 9 Chemistry, 14 Mathematics).
-- Chapter 1 Physics has its own original lesson page. Other entries use a reusable roadmap/checklist page and must not be mistaken for fully written notes.
-- Local study progress saved in the current browser only.
-- 100-mark paper blueprint generator. It is a planning tool, not a reviewed question bank or answer-key system.
-- Optional daily quote Worker in `workers/daily-quote.js`.
+- Chapter directory with 37 Class XI entries: 14 Physics, 9 Chemistry and 14 Mathematics.
+- Topic maps aligned to the **CBSE 2026–27** Class XI subject syllabi. These are navigation/syllabus maps, not full lesson content.
+- One dedicated long-form lesson page: Physics Chapter 1, Units and Measurements.
+- Reusable chapter roadmap pages for the remaining 36 entries.
+- Browser-local progress tracking; no registration or account sync.
+- A 100-mark practice-paper **blueprint planner**, not a question bank or answer-key system.
+- Optional daily-quote Worker with India-local daily cache and fallback response.
+- A custom 404 page and dependency-free link/data checks.
+
+## Curriculum basis
+The current topic maps are based on the official CBSE 2026–27 Class XI syllabi:
+- Physics: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Physics_SecP2_2026-27.pdf
+- Chemistry: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Chemistry_SecP2_2026-27.pdf
+- Mathematics: https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart2/Maths_SecP2_2026-27.pdf
+- Curriculum landing page: https://cbseacademic.nic.in/curriculum_2027.html
+- NCERT textbook portal: https://ncert.nic.in/textbook.php
+
+Chemistry's 2026–27 syllabus identifies selected s-/p-block and gaseous-state material as formative-only. These are not represented as additional summative chapter entries. The NCERT textbook and CBSE syllabus are not identical documents; lesson pages must label the distinction.
 
 ## Daily quote service (optional)
-The current static site remains deployable without the quote Worker. To enable the AI quote API:
-1. Create a Cloudflare KV namespace, for example `wrangler kv namespace create QUOTES`.
-2. Create a separate Worker project for `workers/daily-quote.js` (or add it as the Worker entry point in a separate deployment).
+The static site works without the quote Worker. To enable the optional API:
+1. Create a Cloudflare KV namespace, e.g. `wrangler kv namespace create QUOTES`.
+2. Deploy `workers/daily-quote.js` as a separate Worker.
 3. Bind the KV namespace as `QUOTES` and enable a Workers AI binding named `AI`.
-4. Deploy the Worker, then set the site's `AXIOMV_QUOTE_API` configuration to its `/api/daily-quote` URL. Do not put account tokens or API keys in browser code.
-5. The endpoint caches one quote per date in KV. If AI fails, it returns a built-in fallback.
+4. Set the homepage `axiomv-quote-api` meta content to the deployed `/api/daily-quote` URL.
+5. Keep credentials out of browser code. Configure account-level rate limits/abuse controls before making the AI endpoint public.
 
-No Cloudflare account credentials or KV namespace IDs are available in this repository session, so the optional service is supplied as source and needs dashboard/CLI configuration before it can run.
+The Worker returns a fallback quote if AI or KV is unavailable. It caches one generated quote by India-local calendar date when KV is configured. The Worker has not been deployed or connected to a live Cloudflare account in this repository session.
 
 ## Registration and progress
-All study resources remain open without registration. Progress currently uses browser local storage; it is not account-synced. Do not add a sign-in wall. If cross-device sync is added later, it must be optional and use a properly secured authentication/database service.
+All study resources remain open without registration. Progress currently uses browser local storage; it is not account-synced. Do not add a sign-in wall. If cross-device sync is added later, it must remain optional and use a properly secured authentication/database service.
 
-## Content review before launch
-- Check chapter inclusion against the current academic session's official NCERT/CBSE syllabus; chapter lists can change.
-- Write and review full original notes, worked solutions, five complete 100-mark papers per chapter, and answer keys before marking those resources as available.
-- Confirm mathematical notation, numerical answers, diagrams and marking schemes with a subject reviewer.
+## Content status and publication standard
+- Only Physics Chapter 1 currently has a dedicated long-form lesson page.
+- The other 36 chapter entries are roadmaps, not completed notes.
+- The paper planner creates a blueprint only. There are no published complete chapter papers or answer keys yet.
+- Before marking any chapter complete, write original explanations, definitions, diagrams, derivations where applicable, worked solutions, topic checks and revision material; verify every answer independently.
+- Before publishing a question paper, include actual questions, mark allocations, a complete answer key and worked solutions, and review the total marks and syllabus scope.
 - Do not copy NCERT textbook pages or paid question banks.
-- Test all links and keyboard/mobile behaviour after deployment.
+
+## Development and deployment
+The active development branch is `build/axiomv-complete-remediation`. The production `main` branch has unrelated Git history and has not been modified. Do not force-push, merge histories, or deploy without a deliberate migration/review plan. The GitHub Actions quality workflow runs `node scripts/check-site.mjs` on development pushes and pull requests.

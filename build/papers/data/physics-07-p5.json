@@ -1,0 +1,152 @@
+[
+[
+"State the universal law of gravitation in words.",
+"Every mass attracts every other mass with a force proportional to the product of the masses and inversely proportional to the square of their separation.",
+"1 mark."
+],
+[
+"Write gravitational potential energy U = −GMm/r and name the zero point.",
+"Zero is chosen at infinity.",
+"1 mark."
+],
+[
+"Write g at small height h above the surface.",
+"g(h) ≈ g(1 − 2h/R).",
+"1 mark."
+],
+[
+"What is Kepler's second law about?",
+"Equal areas in equal times — the radius vector sweeps constant areal velocity.",
+"1 mark."
+],
+[
+"Write the escape speed from Earth's surface in numbers.",
+"About 11.2 km s⁻¹.",
+"1 mark."
+],
+[
+"What is the total energy of a satellite in a circular orbit?",
+"E = −GMm/2r, negative.",
+"1 mark."
+],
+[
+"What provides the centripetal force for a satellite?",
+"Earth's gravity.",
+"1 mark."
+],
+[
+"Write the period formula for a satellite.",
+"T = 2π√(r³/GM).",
+"1 mark."
+],
+[
+"Is gravitational force conservative?",
+"Yes, gravitational force is conservative: the work done moving between two points is path-independent, which is why a potential energy can be defined.",
+"1 mark."
+],
+[
+"What is the field inside a uniform spherical shell?",
+"Inside a uniform spherical shell the pulls from all parts cancel exactly, so the net gravitational field is zero anywhere inside.",
+"1 mark."
+],
+[
+"Force between 3 kg and 6 kg masses 2 m apart.",
+"F = Gm₁m₂/r² = 6.67 × 10⁻¹¹ × 18/4 = 3.0 × 10⁻¹⁰ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"g at height 3200 km (h = R/2).",
+"g = g(2/3)² = 4.36 m s⁻².",
+"1 mark for ratio; 1 mark for value."
+],
+[
+"Orbital radius halved — speed factor?",
+"v ∝ 1/√r, so speed rises by √2 ≈ 1.41.",
+"1 mark for scaling; 1 mark for factor."
+],
+[
+"Why weightless in orbit?",
+"Continuous free fall; no normal reaction.",
+"1 mark for free fall; 1 mark for normal reaction."
+],
+[
+"A body projected at 12 km s⁻¹ — escape?",
+"Yes, since 12 > 11.2 km s⁻¹.",
+"1 mark for comparison; 1 mark for conclusion."
+],
+[
+"Derive g(d) = g(1 − d/R) for depth in a uniform Earth.",
+"Enclosed mass M(r) = M(r/R)³; g(r) = GM(r)/r² = g(r/R) = g(1 − d/R).",
+"1 mark for M(r); 2 marks for g(d)."
+],
+[
+"A 450 kg satellite at r = 8.0 × 10⁶ m. Find orbital speed and total energy. Take GM = 4.0 × 10¹⁴.",
+"v = √(4.0 × 10¹⁴/8.0 × 10⁶) = 7.07 × 10³ m s⁻¹; E = −GMm/2r = −1.125 × 10¹⁰ J.",
+"1 mark for v; 2 marks for E."
+],
+[
+"Gravitational potential at Earth's surface. Take GM = 4.0 × 10¹⁴, R = 6.4 × 10⁶ m.",
+"V = −GM/R = −6.25 × 10⁷ J kg⁻¹.",
+"1 mark for formula; 2 marks for value."
+],
+[
+"A planet's year is 64 Earth years. Semi-major axis in AU?",
+"a = 64^{2/3} = 16 AU.",
+"1 mark for T² ∝ a³; 1 mark for 64^{2/3}."
+],
+[
+"Distinguish escape speed from orbital speed at same radius.",
+"Escape: √(2GM/r), orbital: √(GM/r); escape is √2 times orbital.",
+"1 mark for each formula."
+],
+[
+"Why is U negative for a bound system?",
+"Energy must be supplied to reach the zero-at-infinity reference, so the bound state is below zero.",
+"1 mark."
+],
+[
+"A body fired at 10 km s⁻¹ from Earth's surface: maximum height. Take g = 9.8, R = 6.4 × 10⁶ m, GM = 4.0 × 10¹⁴.",
+"½(10⁴)² − GM/R = −GM/(R + h) → 5 × 10⁷ − 6.25 × 10⁷ = −1.25 × 10⁷ = −4.0 × 10¹⁴/(R + h), so R + h = 3.2 × 10⁷, h = 2.56 × 10⁷ m = 25 600 km.",
+"2 marks for energy setup; 2 marks for algebra; 1 mark for h."
+],
+[
+"Derive v_orb and T for a circular satellite.",
+"GMm/r² = mv²/r → v = √(GM/r); T = 2πr/v → T = 2π√(r³/GM).",
+"2 marks for v; 2 marks for T."
+],
+[
+"Binary star: equal masses 3 × 10³⁰ kg, separation 3 × 10¹¹ m. Each star's speed and period.",
+"F = Gm²/separation². Each orbits at radius 1.5 × 10¹¹ m: v ≈ 2.0 × 10⁴ m s⁻¹; T = 2π × 1.5 × 10¹¹/v ≈ 4.7 × 10⁷ s ≈ 1.5 years.",
+"2 marks for v; 2 marks for T."
+],
+[
+"Find Earth's mass from g = 9.8, R = 6.4 × 10⁶ m.",
+"M = gR²/G ≈ 6.0 × 10²⁴ kg.",
+"2 marks for M = gR²/G; 2 marks for value."
+],
+[
+"Satellite moved from r = 7.0 × 10⁶ m to r = 1.4 × 10⁷ m: fractional change in total energy per kg.",
+"E ∝ −1/r, so E₂/E₁ = r₁/r₂ = ½; the energy becomes half as negative — increases by |E₁|/2. With E₁ = −GM/2r₁ ≈ −2.86 × 10⁷ J kg⁻¹, ΔE ≈ +1.43 × 10⁷ J kg⁻¹.",
+"2 marks for the ratio; 2 marks for the value."
+],
+[
+"Geostationary radius from T = 86164 s.",
+"r = (GMT²/4π²)¹ᐟ³ ≈ 4.22 × 10⁷ m from centre, ≈ 35 800 km above surface.",
+"2 marks for formula; 2 marks for height."
+],
+[
+"Estimate the Moon's mass from its surface g = 1.6 m s⁻² and R = 1.74 × 10⁶ m.",
+"M = gR²/G = (1.6)(1.74 × 10⁶)²/6.67 × 10⁻¹¹ ≈ 7.3 × 10²² kg.",
+"2 marks for formula; 2 marks for value."
+],
+[
+"Read the situation and answer all parts. Earth: g = 9.8 m s⁻², R = 6.4 × 10⁶ m, GM = 4.0 × 10¹⁴ m³ s⁻². A 350 kg satellite orbits at r = 9.0 × 10⁶ m. (a) Find its speed, kinetic energy and period. (b) Find its potential energy and total energy. (c) Find the extra speed needed to escape from this orbit. (d) If moved to r = 1.8 × 10⁷ m, find its new period and total energy.",
+"(a) v = √(4.0 × 10¹⁴/9.0 × 10⁶) = 6.67 × 10³ m s⁻¹; K = ½(350)(6.67 × 10³)² = 7.8 × 10⁹ J; T = 2π × 9.0 × 10⁶/6.67 × 10³ ≈ 8.48 × 10³ s ≈ 141 min. (b) U = −GMm/r = −1.56 × 10¹⁰ J; E = −GMm/2r = −7.8 × 10⁹ J. (c) v_esc here = √2 v = 9.43 km s⁻¹; extra = 9.43 − 6.67 = 2.76 km s⁻¹. (d) T ratio = (2)^{3/2} = 2.83, so T ≈ 400 min ≈ 6.7 h; E = −GMm/2r₂ = −3.9 × 10⁹ J.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. Earth: g = 9.8, R = 6.4 × 10⁶ m. (a) Find g at height 1280 km and at depth 1280 km (h = d = R/5). (b) A 70 kg person is at height 1280 km; what is their weight? (c) Compare g at the two positions and explain the difference. (d) At what height does g fall to half its surface value?",
+"(a) g(h) = g(5/6)² = 6.81 m s⁻² at height; g(d) = g(4/5) = 7.84 m s⁻² at depth. (b) Weight = 70 × 6.81 = 477 N. (c) g falls faster with height (1/(R+h)²) than with depth (linear 1 − d/R), so at the same distance from the surface, g is lower at height than at depth. (d) g(R+h) = g/2 → (R/(R+h))² = ½ → R + h = R√2 → h = (√2 − 1)R ≈ 0.414 × 6400 ≈ 2650 km.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

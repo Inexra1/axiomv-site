@@ -5,12 +5,12 @@
     "1 mark for the correct electron count."
   ],
   [
-    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "Give the formula for formal charge in a Lewis electron-dot structure.",
     "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
     "1 mark for the correct expression."
   ],
   [
-    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "What is the defining direction of overlap in a sigma molecular bond?",
     "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
     "1 mark for head-on overlap along the axis."
   ],
@@ -20,12 +20,12 @@
     "1 mark for the correct molecular shape."
   ],
   [
-    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "State the count of pi bonds in a carbon–carbon triple bond.",
     "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
     "1 mark for two pi bonds."
   ],
   [
-    "State the molecular-orbital expression for bond order.",
+    "How is a molecule's bond order found from its bonding and antibonding MO electrons?",
     "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
     "1 mark for the expression."
   ],
@@ -45,7 +45,7 @@
     "1 mark for the appropriate hybridisation label."
   ],
   [
-    "Identify the two essential participants in a conventional hydrogen bond.",
+    "Identify the hydrogen-bond donor and acceptor roles in a molecular assembly.",
     "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
     "1 mark for donor and acceptor."
   ],
@@ -60,7 +60,7 @@
     "1 mark for electron-domain count; 1 mark for correct shape reasoning."
   ],
   [
-    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "Explain how the overlap pattern differs for sigma and pi bonds.",
     "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
     "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
   ],
@@ -70,7 +70,7 @@
     "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
   ],
   [
-    "Differentiate intermolecular and intramolecular hydrogen bonding, using H₂O as an example of a hydrogen-bonding substance.",
+    "Describe the hydrogen-bond network formed between water molecules.",
     "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. H₂O can form intermolecular hydrogen bonds between its molecules.",
     "1 mark for each distinction."
   ],
@@ -80,38 +80,38 @@
     "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
   ],
   [
-    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "For the central carbon in one Lewis contributor of CO₃²⁻, calculate formal charge using V = 4, L = 0 and B = 8.",
     "BO = ½(10 − 4) = 3. The bond order is 3.",
     "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
   ],
   [
-    "Determine the electron-domain arrangement, molecular shape and traditional hybridisation of SF₆.",
+    "A diatomic molecule has 8 bonding electrons and 6 antibonding electrons. Find its MO bond order.",
     "There are 6 electron domains. Their arrangement is octahedral. With 0 lone pairs, the molecular shape is octahedral; the traditional label is sp³d².",
     "1 mark for domains/arrangement; 1 mark for shape; 1 mark for hybridisation."
   ],
   [
-    "Count the sigma and pi bonds in C₂H₄ using its usual Lewis structure.",
+    "Count the sigma and pi bonds in HCN, treating the C≡N bond as a triple bond.",
     "The usual structure contains 5 σ bond(s) and 1 π bond(s). A double bond contributes one σ and one π; a triple bond contributes one σ and two π.",
     "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
   ],
   [
-    "Estimate ΔH for a reaction that breaks one H—H bond and one Cl—Cl bond, then forms two H—Cl bonds. Use 436, 243, 431 kJ mol⁻¹ respectively.",
+    "Estimate ΔH for breaking H—H and Br—Br bonds and forming two H—Br bonds using 436, 193 and 366 kJ mol⁻¹ respectively.",
     "ΔH ≈ bonds broken − bonds formed = (436 + 243) − 2(431) = -183 kJ mol⁻¹. This is an estimate based on average bond enthalpies.",
     "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
   ],
   [
-    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "Describe how increasing carbon–carbon bond order affects the usual bond-length trend.",
     "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
     "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
   ],
   [
-    "Draw or describe the resonance contributors for CO₃²⁻ and explain why its equivalent bonds are equal.",
+    "Explain the three equivalent resonance contributors of carbonate and the equal C—O bonds in the resonance hybrid.",
     "The contributing Lewis structures keep the same atomic skeleton but place the multiple bond or formal charge at different equivalent positions. The actual structure is a resonance hybrid with electron density delocalised over the equivalent bonds, so those bonds have equal intermediate character.",
     "2 marks for valid contributors; 2 marks for delocalisation/hybrid; 1 mark for equal bonds."
   ],
   [
     "Compare the VSEPR shapes of SF₆ and SF₆; include the role of lone pairs.",
-    "For SF₆, the central atom has 6 domains and 0 lone-pair domains, giving a octahedral shape. SF₆ has its own electron-domain arrangement: four bonding domains and one lone pair, trigonal pyramidal. Lone pairs occupy space and change the positions of bonded atoms.",
+    "For HCN, the H—C single bond contributes one σ bond, and the C≡N triple bond contributes one σ and two π bonds. Total: 2 σ and 2 π bonds.",
     "2 marks for first species; 2 marks for second; 1 mark for lone-pair effect."
   ],
   [
@@ -135,13 +135,13 @@
     "2 marks for ${v.di}; 2 marks for H₂; 2 marks for comparison."
   ],
   [
-    "Explain how hydrogen bonding between H₂O molecules affects a physical property, and distinguish it from covalent bonding within each molecule.",
+    "Explain why hydrogen bonding between water molecules raises the energy needed to separate the liquid into individual molecules.",
     "Hydrogen bonding is an intermolecular attraction between a polar X—H donor and a lone-pair acceptor. It can increase boiling point and viscosity because extra energy is needed to separate molecules. It does not involve breaking the covalent X—H bonds within each molecule.",
     "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
   ],
   [
-    "CASE STUDY 1 — Bonding and shape. A laboratory model contains SF₆ and SF₆. (a) State the central-atom electron-domain count for each. (b) Give the electron-domain arrangement for each. (c) State the molecular shape of each. (d) Identify the traditional hybridisation label for each. (e) Explain how lone pairs alter the shape. (f) State whether symmetry alone is sufficient to decide molecular polarity.",
-    "(a) SF₆: 4 domains; SF₆: 6 domains. (b) SF₆: tetrahedral; SF₆: octahedral. (c) SF₆: trigonal pyramidal; SF₆: octahedral. (d) SF₆: sp³; SF₆: sp³d². (e) Lone pairs repel more strongly than bonding pairs and change the atom positions, so the molecular shape can differ from electron-domain geometry. (f) No. Polarity depends on both bond dipoles and their vector sum in the actual geometry.",
+    "CASE STUDY 1 — Shape and bonding. Compare BF₃ and SF₆. (a) Count electron domains around each central atom. (b) Give the electron-domain arrangements. (c) State each molecular shape. (d) Give the traditional hybridisation labels. (e) Explain the role of lone pairs. (f) State one limitation of VSEPR theory.",
+    "(a) BF₃ has three domains; SF₆ has six. (b) BF₃ is trigonal planar; SF₆ is octahedral. (c) Both have the same named molecular and electron-domain geometry respectively: BF₃ trigonal planar, SF₆ octahedral. (d) BF₃ is sp²; SF₆ is traditionally labelled sp³d². (e) Neither has lone pairs on the central atom. (f) VSEPR is qualitative and does not calculate exact bond energies.",
     "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
   ],
   [

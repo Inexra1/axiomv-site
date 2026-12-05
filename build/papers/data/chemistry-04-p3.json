@@ -5,12 +5,12 @@
     "1 mark for the correct electron count."
   ],
   [
-    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "Write the formal-charge relation used when checking a proposed Lewis structure.",
     "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
     "1 mark for the correct expression."
   ],
   [
-    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "What type of overlap occurs directly along the line joining two nuclei in a covalent bond?",
     "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
     "1 mark for head-on overlap along the axis."
   ],
@@ -20,12 +20,12 @@
     "1 mark for the correct molecular shape."
   ],
   [
-    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "Specify the number of pi bonds in a carbon–carbon triple linkage.",
     "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
     "1 mark for two pi bonds."
   ],
   [
-    "State the molecular-orbital expression for bond order.",
+    "State how bonding and antibonding electrons determine the MO bond-order value.",
     "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
     "1 mark for the expression."
   ],
@@ -45,7 +45,7 @@
     "1 mark for the appropriate hybridisation label."
   ],
   [
-    "Identify the two essential participants in a conventional hydrogen bond.",
+    "Which polar bond acts as the hydrogen-bond donor, and what accepts the interaction?",
     "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
     "1 mark for donor and acceptor."
   ],
@@ -60,7 +60,7 @@
     "1 mark for electron-domain count; 1 mark for correct shape reasoning."
   ],
   [
-    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "Distinguish end-on orbital overlap from side-on orbital overlap.",
     "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
     "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
   ],
@@ -70,22 +70,22 @@
     "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
   ],
   [
-    "Differentiate intermolecular and intramolecular hydrogen bonding, using NH₃ as an example of a hydrogen-bonding substance.",
+    "Explain how hydrogen bonding can occur between NH₃ molecules.",
     "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. NH₃ can form intermolecular hydrogen bonds between its molecules.",
     "1 mark for each distinction."
   ],
   [
-    "For the Lewis structure of NO₃⁻, calculate the formal charge on N using V = 5, L = 0 and B = 8.",
+    "For a nitrate Lewis contributor, calculate the formal charge on N using V = 5, L = 0 and B = 8.",
     "Formal charge = V − L − ½B = 5 − 0 − ½(8) = +1.",
     "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
   ],
   [
-    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "A molecule has 12 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
     "BO = ½(10 − 4) = 3. The bond order is 3.",
     "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
   ],
   [
-    "Determine the electron-domain arrangement, molecular shape and traditional hybridisation of XeF₄.",
+    "Count the sigma and pi components in the N≡N bond of N₂.",
     "There are 6 electron domains. Their arrangement is octahedral. With 2 lone pairs, the molecular shape is square planar; the traditional label is sp³d².",
     "1 mark for domains/arrangement; 1 mark for shape; 1 mark for hybridisation."
   ],
@@ -100,7 +100,7 @@
     "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
   ],
   [
-    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "Compare single, double and triple carbon–carbon bonds by bond order and expected bond length.",
     "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
     "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
   ],

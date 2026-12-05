@@ -31,7 +31,7 @@
 ],
 [
 "Write the range of the modulus function f(x) = |x|.",
-"[0, ∞).",
+"[0, ∞). The modulus is never negative and takes the value 0 at x = 0, and it grows without bound as |x| increases.",
 "1 mark."
 ],
 [

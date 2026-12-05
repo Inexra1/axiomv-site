@@ -6,7 +6,7 @@
 ],
 [
 "Find the range of the signum function.",
-"{−1, 0, 1}.",
+"{−1, 0, 1}. The signum function returns −1 for negative inputs, 0 at zero and 1 for positive inputs, and it discards the size of the number entirely.",
 "1 mark."
 ],
 [
@@ -31,7 +31,7 @@
 ],
 [
 "If n(A) = 3 and n(B) = 3, how many elements are in A × B?",
-"9.",
+"9, because n(A × B) = n(A) × n(B) = 3 × 3, and there are nine ordered pairs since every element of A pairs with every element of B.",
 "1 mark."
 ],
 [

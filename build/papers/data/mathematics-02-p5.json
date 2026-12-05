@@ -6,7 +6,7 @@
 ],
 [
 "Find the range of f(x) = 7.",
-"{7}.",
+"{7}. The function is constant, so every input gives the same output 7 and the range contains that single value.",
 "1 mark."
 ],
 [
@@ -31,7 +31,7 @@
 ],
 [
 "What is the value of f(−1) when f(x) = x³ − x?",
-"−1 + 1 = 0.",
+"0, because f(−1) = (−1)³ − (−1) = −1 + 1 = 0. The point (−1, 0) lies on the graph and is one of its x-intercepts.",
 "1 mark."
 ],
 [
@@ -41,7 +41,7 @@
 ],
 [
 "Write the range of f(x) = 2ˣ.",
-"(0, ∞).",
+"(0, ∞). As the exponent grows the value grows without bound, and as it falls the value approaches 0 without ever reaching it, so 0 is excluded.",
 "1 mark."
 ],
 [

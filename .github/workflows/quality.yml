@@ -49,16 +49,19 @@ jobs:
           node-version: 20
       - name: Install jsdom
         run: npm install --no-save jsdom@31
-      - name: Start the static server
-        run: node scripts/serve.mjs &
-      - name: Wait for the server
+      # The server must start in the same step as the tests: a background
+      # process is killed when its step ends, so a separate start step would
+      # leave nothing listening.
+      - name: Run interaction tests against a local server
         run: |
+          node scripts/serve.mjs &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do
-            if curl -sf http://localhost:8080/index.html > /dev/null; then exit 0; fi
+            if curl -sf http://localhost:8080/index.html > /dev/null; then break; fi
             sleep 1
           done
-          echo "server did not start"; exit 1
-      - name: Run interaction tests
-        run: node scripts/render-tests.cjs
-        env:
-          BASE: http://localhost:8080/
+          if ! curl -sf http://localhost:8080/index.html > /dev/null; then
+            echo "server did not start"; exit 1
+          fi
+          BASE=http://localhost:8080/ node scripts/render-tests.cjs

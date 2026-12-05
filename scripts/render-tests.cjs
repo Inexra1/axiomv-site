@@ -132,7 +132,7 @@ const ok = (n, c, extra = "") => results.push((c ? "PASS " : "FAIL ") + n + (ext
   ok("no-JS lesson shows fallback text", /Loading chapter/.test(d.getElementById("title").textContent));
   ok("no-JS lesson links back", !!d.querySelector('a[href="learn.html"]'));
 
-  console.log(results.join("\n"));
+  results.forEach((r) => console.log(r));
   const fails = results.filter((r) => r.startsWith("FAIL"));
   console.log("\n" + (results.length - fails.length) + "/" + results.length + " passed");
   process.exit(fails.length ? 1 : 0);

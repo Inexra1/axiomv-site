@@ -1,0 +1,152 @@
+[
+[
+"Define pressure and give its SI unit.",
+"Pressure is force per unit area, p = F/A; SI unit is the pascal (Pa) = N m⁻².",
+"1 mark."
+],
+[
+"Write the pressure at depth h in a fluid of density ρ.",
+"p = p₀ + ρgh, where p₀ is the surface (atmospheric) pressure.",
+"1 mark."
+],
+[
+"State Pascal's law.",
+"A change in pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid.",
+"1 mark."
+],
+[
+"State Archimedes' principle.",
+"The buoyant force on a body immersed in a fluid equals the weight of the fluid displaced.",
+"1 mark."
+],
+[
+"Write Newton's law of viscosity.",
+"F = ηA(dv/dx), the viscous force between fluid layers.",
+"1 mark."
+],
+[
+"Write Stokes' law.",
+"F = 6πηrv, the viscous drag on a small sphere moving slowly through a fluid.",
+"1 mark."
+],
+[
+"Write the equation of continuity.",
+"A₁v₁ = A₂v₂ for incompressible streamline flow.",
+"1 mark."
+],
+[
+"State Bernoulli's theorem.",
+"p + ½ρv² + ρgh = constant along a streamline for streamline, incompressible, non-viscous flow.",
+"1 mark."
+],
+[
+"Write Torricelli's law.",
+"v = √(2gh), the efflux speed from a hole at depth h.",
+"1 mark."
+],
+[
+"Write surface tension as force per unit length.",
+"T = F/l, unit N m⁻¹.",
+"1 mark."
+],
+[
+"Find the absolute pressure at 20 m depth in water. Take ρ = 1000 kg m⁻³, p₀ = 1.0 × 10⁵ Pa, g = 9.8 m s⁻².",
+"Gauge pressure ρgh = 1000 × 9.8 × 20 = 1.96 × 10⁵ Pa; absolute = 1.0 × 10⁵ + 1.96 × 10⁵ = 2.96 × 10⁵ Pa.",
+"1 mark for gauge; 1 mark for absolute sum."
+],
+[
+"A hydraulic lift has piston areas 0.02 m² and 0.8 m². Find the load lifted by a 300 N force on the narrow piston.",
+"F₂ = F₁ × A₂/A₁ = 300 × 0.8/0.02 = 12 000 N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A block of volume 5 × 10⁻⁴ m³ and density 900 kg m⁻³ floats on water. Find the volume submerged.",
+"Weight = weight of displaced water: 900 × V × g = 1000 × V_sub × g, so V_sub = 0.9 × 5 × 10⁻⁴ = 4.5 × 10⁻⁴ m³.",
+"1 mark for floating condition; 1 mark for value."
+],
+[
+"A sphere of radius 0.5 mm falls through oil of viscosity 0.8 Pa·s at terminal speed 2 cm s⁻¹. Find the viscous drag. Take densities as needed for check.",
+"F = 6πηrv = 6π × 0.8 × 0.5 × 10⁻³ × 0.02 ≈ 1.5 × 10⁻⁴ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Water flows through a pipe of area 5.0 cm² at 3.0 m s⁻¹. It narrows to 2.0 cm². Find the new speed.",
+"v₂ = A₁v₁/A₂ = 5.0 × 3.0/2.0 = 7.5 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive p = p₀ + ρgh for pressure at depth h.",
+"For a fluid element of area A and height h: (p+Δp)A = pA + ρAhg → Δp = ρgh; integrating from the surface p = p₀ gives p = p₀ + ρgh.",
+"1 mark for force balance; 2 marks for result."
+],
+[
+"Derive terminal velocity v_t = 2r²(ρ − σ)g/(9η) using Stokes' law.",
+"At terminal velocity: weight = buoyancy + drag, (4/3)πr³ρg = (4/3)πr³σg + 6πηrv_t, so v_t = 2r²(ρ − σ)g/(9η).",
+"1 mark for force balance; 2 marks for algebra."
+],
+[
+"A raindrop of radius 1.0 mm falls through air. Take η_air = 1.8 × 10⁻⁵ Pa·s, ρ_water = 1000 kg m⁻³. Estimate its terminal velocity (ignore air buoyancy).",
+"v_t = 2r²ρg/(9η) = 2 × (10⁻³)² × 1000 × 9.8/(9 × 1.8 × 10⁻⁵) ≈ 12 m s⁻¹ (real drops are lower due to turbulence/deformation).",
+"1 mark for formula; 2 marks for value."
+],
+[
+"State Bernoulli's equation and name the energy per unit volume each term represents.",
+"p + ½ρv² + ρgh = constant: pressure energy, kinetic energy per volume, potential energy per volume.",
+"1 mark for equation; 2 marks for terms."
+],
+[
+"A soap bubble of radius 2.0 mm has surface tension 0.03 N m⁻¹. Find the excess pressure inside.",
+"Δp = 4T/r = 4 × 0.03/(2.0 × 10⁻³) = 60 Pa.",
+"1 mark for formula (factor 4); 1 mark for value."
+],
+[
+"A solid of density 2700 kg m⁻³ and volume 3 × 10⁻⁴ m³ is fully immersed in water. Find the buoyant force and apparent weight. Take g = 9.8 m s⁻².",
+"Buoyant force = 1000 × 3 × 10⁻⁴ × 9.8 = 2.94 N; true weight = 2700 × 3 × 10⁻⁴ × 9.8 = 7.94 N; apparent weight = 7.94 − 2.94 = 5.0 N.",
+"1 mark for buoyant force; 1 mark for true weight; 1 mark for apparent weight."
+],
+[
+"A tank of water has a small hole 1.25 m below the surface. Find the efflux speed and the horizontal range if the hole is 1.0 m above the ground. Take g = 9.8 m s⁻².",
+"v = √(2gh) = √(2 × 9.8 × 1.25) = 4.95 m s⁻¹. Time to fall 1.0 m: t = √(2 × 1.0/9.8) = 0.452 s. Range = vt = 2.24 m.",
+"2 marks for v; 2 marks for time; 1 mark for range."
+],
+[
+"Derive capillary rise h = 2T cosθ/(rρg) by force balance.",
+"Upward surface-tension force 2πrT cosθ balances weight of column πr²hρg, giving h = 2T cosθ/(rρg).",
+"1 mark for forces; 2 marks for result."
+],
+[
+"Water (T = 72 × 10⁻³ N m⁻¹, θ = 0) rises in a glass capillary of radius 0.3 mm. Find h. Take ρ = 1000, g = 9.8.",
+"h = 2 × 72 × 10⁻³/(0.3 × 10⁻³ × 1000 × 9.8) ≈ 0.049 m = 4.9 cm.",
+"1 mark for substitutions; 2 marks for value."
+],
+[
+"A metal sphere of density 8000 kg m⁻³ and radius 2.0 mm falls through oil (density 900 kg m⁻³, viscosity 0.5 Pa·s). Find terminal velocity.",
+"v_t = 2 × (2 × 10⁻³)² × 7100 × 9.8/(9 × 0.5) ≈ 0.124 m s⁻¹ ≈ 12 cm s⁻¹.",
+"2 marks for substitutions; 1 mark for value."
+],
+[
+"Water flows horizontally through a pipe. At one point p = 2.0 × 10⁵ Pa and v = 2.0 m s⁻¹; at another, narrower point v = 5.0 m s⁻¹. Find the pressure there. Take ρ = 1000, same height.",
+"Bernoulli: p₂ = p₁ + ½ρ(v₁² − v₂²) = 2.0 × 10⁵ + 500(4 − 25) = 2.0 × 10⁵ − 1.05 × 10⁴ = 1.895 × 10⁵ Pa.",
+"2 marks for Bernoulli setup; 2 marks for value."
+],
+[
+"A wooden cube of side 10 cm and density 600 kg m⁻³ floats in water. Find the height above the water surface.",
+"Submerged fraction = ρ_wood/ρ_water = 0.6, so 6 cm submerged and 4 cm above water.",
+"1 mark for fraction; 2 marks for height."
+],
+[
+"A capillary tube of radius 0.5 mm is dipped in mercury (T = 0.46 N m⁻¹, θ = 140°, ρ = 13600). Find the level change.",
+"h = 2 × 0.46 × cos140°/(0.5 × 10⁻³ × 13600 × 9.8) ≈ −2.4 cm — mercury is depressed by about 2.4 cm.",
+"1 mark for formula; 2 marks for value and sign."
+],
+[
+"Read the situation and answer all parts. A hydraulic brake has a master cylinder of area 2.0 cm² and each wheel cylinder of area 10 cm². The driver applies 300 N on the brake pedal (transmitted fully to the master cylinder). Take g = 9.8 m s⁻². (a) Find the pressure in the brake fluid. (b) Find the force on each wheel cylinder. (c) Find the total braking force on all four wheels. (d) Explain why the fluid must not contain air bubbles.",
+"(a) p = F/A = 300/(2.0 × 10⁻⁴) = 1.5 × 10⁶ Pa. (b) F_wheel = p × A_wheel = 1.5 × 10⁶ × 10 × 10⁻⁴ = 1500 N. (c) Four wheels: 4 × 1500 = 6000 N. (d) Air is compressible: the pedal force would compress the air instead of transmitting pressure undiminished, so braking force would be lost (spongy brakes).",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A spherical steel ball bearing of radius 1.0 mm and density 7800 kg m⁻³ falls through glycerine of density 1260 kg m⁻³ and viscosity 1.5 Pa·s. (a) Find its terminal velocity. (b) Find the viscous drag at terminal velocity. (c) Find the time to fall 0.50 m at terminal velocity. (d) State one condition needed for Stokes' law to apply.",
+"(a) v_t = 2 × (10⁻³)² × (7800 − 1260) × 9.8/(9 × 1.5) = 2 × 10⁻⁶ × 6540 × 9.8/13.5 ≈ 9.5 × 10⁻³ m s⁻¹ ≈ 0.95 cm s⁻¹. (b) Drag = weight − buoyancy = (4/3)π(10⁻³)³ × 6540 × 9.8 ≈ 2.69 × 10⁻⁴ N. (c) t = 0.50/9.5 × 10⁻³ ≈ 52.6 s. (d) Streamline flow around the sphere (low Reynolds number); sphere small, smooth and rigid; fluid effectively infinite.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

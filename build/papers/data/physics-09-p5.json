@@ -1,0 +1,152 @@
+[
+[
+"What is gauge pressure?",
+"Pressure minus atmospheric pressure, p − p₀ = ρgh.",
+"1 mark."
+],
+[
+"What does a hydraulic brake use?",
+"Pascal's law to multiply braking force.",
+"1 mark."
+],
+[
+"What is apparent weight in a fluid?",
+"True weight minus buoyant force.",
+"1 mark."
+],
+[
+"What does η (viscosity) depend on?",
+"Temperature — falls for liquids, rises for gases.",
+"1 mark."
+],
+[
+"What does terminal velocity depend on?",
+"r², density difference, g, and inversely on η.",
+"1 mark."
+],
+[
+"What does Reynolds number determine?",
+"Whether flow is streamline (low Re) or turbulent (high Re).",
+"1 mark."
+],
+[
+"Write excess pressure in a bubble.",
+"Excess pressure inside a soap bubble with two surfaces: Δp = 4T/r.",
+"1 mark."
+],
+[
+"What is capillary rise inversely proportional to?",
+"Tube radius r.",
+"1 mark."
+],
+[
+"What does surface tension do to a free drop?",
+"Makes it spherical (minimum surface area).",
+"1 mark."
+],
+[
+"Write the angle of contact for complete wetting.",
+"Complete wetting of a solid by a liquid: angle of contact θ = 0°.",
+"1 mark."
+],
+[
+"Pressure at 40 m depth in water. Take p₀ = 1.0 × 10⁵.",
+"p = 1.0 × 10⁵ + 1000 × 9.8 × 40 = 1.0 × 10⁵ + 3.92 × 10⁵ = 4.92 × 10⁵ Pa.",
+"1 mark for ρgh; 1 mark for sum."
+],
+[
+"Hydraulic press areas 0.1 m² and 3.0 m²; input 500 N. Output?",
+"F₂ = 500 × 3.0/0.1 = 15 000 N.",
+"1 mark for ratio; 1 mark for value."
+],
+[
+"A body of volume 2 × 10⁻³ m³ immersed in oil (ρ = 900) — buoyant force?",
+"F_b = 900 × 2 × 10⁻³ × 9.8 = 17.6 N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Sphere radius 0.6 mm terminal speed 3 cm s⁻¹, η = 0.9 Pa·s — drag?",
+"F = 6π × 0.9 × 0.6 × 10⁻³ × 0.03 ≈ 3.05 × 10⁻⁴ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Pipe area 12 cm² at 1.0 m s⁻¹ narrows to 3 cm² — speed?",
+"v₂ = 12 × 1.0/3 = 4.0 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive Torricelli's law v = √(2gh) from Bernoulli.",
+"p₀ + ρgh = p₀ + ½ρv² (surface speed ≈ 0, both at atmospheric pressure) → v = √(2gh).",
+"1 mark for Bernoulli setup; 2 marks for result."
+],
+[
+"Derive viscous force F = ηA(dv/dx) terms.",
+"η = viscosity, A = area, dv/dx = velocity gradient; force proportional to all three.",
+"1 mark for proportionality; 2 marks for terms."
+],
+[
+"A drop radius 2 mm, T = 0.072 — excess pressure?",
+"Δp = 2 × 0.072/(2 × 10⁻³) = 72 Pa.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Water (T = 0.072, θ = 0) rises 3.0 cm in a capillary — find radius.",
+"r = 2T/(hρg) = 0.144/(0.03 × 1000 × 9.8) ≈ 4.9 × 10⁻⁴ m = 0.49 mm.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"Efflux from hole 0.8 m below surface — speed?",
+"v = √(2 × 9.8 × 0.8) = 3.96 m s⁻¹.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Derive surface tension T = F/l from work to stretch a film.",
+"Work = F × extension; two new surfaces of area l × extension each; T = work/total area = F/(2l) — convention T = F/l for a single surface.",
+"1 mark for two surfaces; 2 marks for result."
+],
+[
+"A dam wall 5.0 m wide and 8.0 m deep — total force on it (average pressure × area)?",
+"Average pressure at mid-depth 4 m: ρgh = 1000 × 9.8 × 4 = 3.92 × 10⁴ Pa. Area = 40 m². Force = 1.57 × 10⁶ N.",
+"2 marks for average pressure; 2 marks for force."
+],
+[
+"A glass marble (ρ = 2500) radius 3 mm falls in oil (σ = 900, η = 0.6). Terminal velocity?",
+"v_t = 2 × (3 × 10⁻³)² × 1600 × 9.8/(9 × 0.6) ≈ 5.2 × 10⁻² m s⁻¹ ≈ 5.2 cm s⁻¹.",
+"2 marks for substitutions; 1 mark for value."
+],
+[
+"Water rises 8.0 cm in capillary radius r — find r. Take T = 0.072.",
+"r = 0.144/(0.08 × 1000 × 9.8) ≈ 1.84 × 10⁻⁴ m = 0.184 mm.",
+"1 mark for rearrangement; 2 marks for value."
+],
+[
+"Bernoulli: p₁ = 1.2 × 10⁵, v₁ = 5.0, v₂ = 11.0, ρ = 1000 — p₂?",
+"p₂ = 1.2 × 10⁵ + 500(25 − 121) = 1.2 × 10⁵ − 4.8 × 10⁴ = 7.2 × 10⁴ Pa.",
+"2 marks for setup; 2 marks for value."
+],
+[
+"A metal block (density 7000) volume 2 × 10⁻⁴ m³ immersed in water — buoyant force and apparent weight?",
+"F_b = 1000 × 2 × 10⁻⁴ × 9.8 = 1.96 N. Weight = 7000 × 2 × 10⁻⁴ × 9.8 = 13.72 N. Apparent = 11.76 N.",
+"1 mark for F_b; 1 mark for weight; 1 mark for apparent."
+],
+[
+"Air (ρ = 1.3) flowing over wing: top 55 m s⁻¹, bottom 45 m s⁻¹, area 15 m² — lift?",
+"Δp = ½ × 1.3 × (55² − 45²) = 0.65 × (3025 − 2025) = 650 Pa. Lift = 650 × 15 = 9750 N.",
+"2 marks for Δp; 2 marks for lift."
+],
+[
+"Water in capillary radius r, T halved (soap added) — rise change?",
+"h ∝ T, so rise halves.",
+"1 mark for proportionality; 1 mark for result."
+],
+[
+"Read the situation and answer all parts. A fire hose of area 4.0 cm² supplies water at 3.0 m s⁻¹ to a nozzle of area 0.5 cm². Take ρ = 1000, g = 9.8. (a) Nozzle speed. (b) If the nozzle is 5.0 m above the hose and pressure in the hose is 3.0 × 10⁵ Pa, find pressure at the nozzle. (c) Maximum height the jet reaches above the nozzle (exit speed from (a)). (d) State two reasons the real height is less than ideal.",
+"(a) v₂ = 4.0 × 3.0/0.5 = 24 m s⁻¹. (b) Bernoulli: p₂ = p₁ + ½ρ(v₁² − v₂²) − ρgΔh = 3.0 × 10⁵ + 500(9 − 576) − 1000 × 9.8 × 5 = 3.0 × 10⁵ − 2.835 × 10⁵ − 4.9 × 10⁴ = −3.25 × 10⁴ Pa — negative gauge means the assumed pressure at hose cannot sustain this flow at that height; physically the hose pressure must be higher or the flow rate lower. (Take result as showing large pressure drop.) (c) h = v²/(2g) = 576/19.6 = 29.4 m. (d) Viscous losses in pipe/nozzle, air resistance on the jet, turbulence at the nozzle exit.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A capillary tube of radius 0.2 mm is dipped in water (T = 0.072 N m⁻¹, θ = 0°, ρ = 1000, g = 9.8). (a) Rise height. (b) Tube length above liquid is only 1.5 cm — what happens to the meniscus? (c) Find the angle of contact that gives exactly 1.5 cm rise. (d) Compare with kerosene (T = 0.025, θ = 0) in the same tube.",
+"(a) h = 2 × 0.072/(0.2 × 10⁻³ × 1000 × 9.8) ≈ 0.0735 m = 7.3 cm. (b) Meniscus adjusts curvature (θ increases) so rise = 1.5 cm; water does not overflow. (c) cosθ′ = h rρg/(2T) = 0.015 × 0.2 × 10⁻³ × 1000 × 9.8/(2 × 0.072) ≈ 0.204, θ′ ≈ 78°. (d) h_kerosene/h_water = T_kerosene/T_water = 0.025/0.072 ≈ 0.347, so kerosene rises about 2.5 cm (about one third of water).",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

@@ -1,0 +1,152 @@
+[
+[
+"What is the SI unit of pressure?",
+"Pascal (Pa) = N m⁻².",
+"1 mark."
+],
+[
+"Does pressure in a fluid act only downward?",
+"No — it acts equally in all directions at a given point.",
+"1 mark."
+],
+[
+"What does Pascal's law enable?",
+"Hydraulic lifts and brakes — force multiplication by area ratio.",
+"1 mark."
+],
+[
+"What is the buoyant force equal to?",
+"Weight of fluid displaced (Archimedes' principle).",
+"1 mark."
+],
+[
+"What does the coefficient of viscosity η measure?",
+"A fluid's internal friction or resistance to flow.",
+"1 mark."
+],
+[
+"Write Stokes' law drag.",
+"Viscous drag on a small sphere moving slowly through a fluid: F = 6πηrv, with η the viscosity, r the radius and v the speed.",
+"1 mark."
+],
+[
+"What is the equation of continuity?",
+"A₁v₁ = A₂v₂.",
+"1 mark."
+],
+[
+"When is Bernoulli's equation valid?",
+"Streamline, incompressible, non-viscous flow along a streamline.",
+"1 mark."
+],
+[
+"State Torricelli's law in words.",
+"The efflux speed from a small hole at depth h below a free surface equals the speed of free fall through that height: v = √(2gh).",
+"1 mark."
+],
+[
+"What is excess pressure inside a soap bubble?",
+"4T/r (two surfaces).",
+"1 mark."
+],
+[
+"Pressure at 15 m depth in seawater (ρ = 1030). Take p₀ = 1.0 × 10⁵, g = 9.8.",
+"p = 1.0 × 10⁵ + 1030 × 9.8 × 15 = 1.0 × 10⁵ + 1.51 × 10⁵ = 2.51 × 10⁵ Pa.",
+"1 mark for ρgh; 1 mark for sum."
+],
+[
+"Hydraulic press: areas 0.05 m² and 1.5 m²; input force 400 N. Output force?",
+"F₂ = 400 × 1.5/0.05 = 12 000 N.",
+"1 mark for ratio; 1 mark for value."
+],
+[
+"A body of volume 10⁻³ m³ immersed in water — buoyant force?",
+"F_b = 1000 × 10⁻³ × 9.8 = 9.8 N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A 1 mm radius sphere at terminal speed 3 cm s⁻¹ in a fluid of η = 2 Pa·s — drag?",
+"F = 6π × 2 × 10⁻³ × 0.03 ≈ 1.13 × 10⁻³ N.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"Pipe area halves. Speed change?",
+"v doubles (continuity: A₁v₁ = A₂v₂, A₂ = A₁/2 → v₂ = 2v₁).",
+"1 mark for inverse relation; 1 mark for factor."
+],
+[
+"Derive Pascal's law F₁/A₁ = F₂/A₂ for a hydraulic press.",
+"Pressure transmitted undiminished: p₁ = p₂, so F₁/A₁ = F₂/A₂ → F₂ = F₁ A₂/A₁.",
+"1 mark for undiminished pressure; 2 marks for force ratio."
+],
+[
+"Derive the equation of continuity A₁v₁ = A₂v₂.",
+"Volume per second constant: A₁v₁Δt = A₂v₂Δt → A₁v₁ = A₂v₂ for incompressible fluid.",
+"1 mark for volume argument; 2 marks for result."
+],
+[
+"Derive excess pressure inside a drop, Δp = 2T/r.",
+"Force balance on half-drop: (p_in − p_out)πr² = T(2πr) → Δp = 2T/r.",
+"1 mark for force balance; 2 marks for result."
+],
+[
+"Derive capillary rise h = 2T cosθ/(rρg).",
+"2πrT cosθ = πr²hρg → h = 2T cosθ/(rρg).",
+"1 mark for force balance; 2 marks for result."
+],
+[
+"Torricelli's law from Bernoulli between surface and hole.",
+"p₀ + ρgh = p₀ + ½ρv² → v = √(2gh) (surface speed ≈ 0, both at atmospheric pressure).",
+"1 mark for Bernoulli setup; 2 marks for result."
+],
+[
+"Reynolds number Re = ρvd/η: what does large Re mean?",
+"Turbulent flow (eddies and mixing); small Re means streamline flow.",
+"1 mark for meaning; 1 mark for turbulence."
+],
+[
+"A dam gate of area 4.0 m² is at 12 m depth. Find the force on it. Take ρ = 1000, p₀ = 1.0 × 10⁵ (ignore p₀ as it acts on both sides).",
+"Gauge pressure ρgh = 1000 × 9.8 × 12 = 1.176 × 10⁵ Pa. Force = pA = 1.176 × 10⁵ × 4.0 = 4.7 × 10⁵ N.",
+"2 marks for pressure; 2 marks for force."
+],
+[
+"A steel sphere (ρ = 7800) radius 1.5 mm falls in glycerine (σ = 1260, η = 1.5). Find terminal velocity.",
+"v_t = 2 × (1.5 × 10⁻³)² × 6540 × 9.8/(9 × 1.5) ≈ 2.1 × 10⁻² m s⁻¹ ≈ 2.1 cm s⁻¹.",
+"2 marks for substitutions; 1 mark for value."
+],
+[
+"Water (T = 0.072 N m⁻¹, θ = 0) in a 0.4 mm capillary — rise?",
+"h = 2 × 0.072/(0.4 × 10⁻³ × 1000 × 9.8) ≈ 0.037 m = 3.7 cm.",
+"1 mark for substitutions; 2 marks for value."
+],
+[
+"Aircraft wing: air speed 65 m s⁻¹ top, 55 m s⁻¹ bottom, ρ = 1.3, area 30 m². Find lift.",
+"Δp = ½ × 1.3 × (65² − 55²) = 0.65 × (4225 − 3025) = 780 Pa. Lift = 780 × 30 = 2.34 × 10⁴ N.",
+"2 marks for Δp; 2 marks for lift."
+],
+[
+"A 2 m³ tank of water develops a hole 3 m below surface. Find efflux speed and time for level to drop by 1 m (assume constant speed approximation).",
+"v = √(2 × 9.8 × 3) = 7.67 m s⁻¹. Constant-speed approximation: t = 1/7.67 ≈ 0.13 s (real time longer as h falls).",
+"2 marks for v; 2 marks for t with caveat."
+],
+[
+"A helium balloon (ρ = 0.18 kg m⁻³) of volume 5 m³ in air (ρ = 1.2). Find net upward force (ignore envelope weight).",
+"Buoyant − weight = (1.2 − 0.18) × 5 × 9.8 = 1.02 × 9.8 × ... = 1.02 × 49 = 50 N upward.",
+"2 marks for density difference; 2 marks for force."
+],
+[
+"Mercury (θ = 140°, T = 0.46, ρ = 13600) in 0.6 mm capillary — change?",
+"h = 2 × 0.46 × cos140°/(0.6 × 10⁻³ × 13600 × 9.8) ≈ −1.7 cm — depressed.",
+"1 mark for cosθ sign; 2 marks for value."
+],
+[
+"Read the situation and answer all parts. A water tank 2.0 m deep has a small hole 0.50 m below the free surface. The tank is open to atmosphere. Take g = 9.8 m s⁻². (a) Efflux speed. (b) If the hole is 1.0 m above ground, horizontal range. (c) Pressure at the hole (absolute). (d) If the water depth doubles to 4.0 m with the hole still 0.50 m below surface, what happens to efflux speed?",
+"(a) v = √(2 × 9.8 × 0.50) = 3.13 m s⁻¹. (b) Fall height from hole to ground = 2.0 − 0.50 = 1.5 m; t = √(2 × 1.5/9.8) = 0.553 s; range = 3.13 × 0.553 = 1.73 m. (c) p = p₀ + ρgh = 1.0 × 10⁵ + 1000 × 9.8 × 0.50 = 1.049 × 10⁵ Pa. (d) Depth of hole below surface unchanged (0.50 m), so efflux speed unchanged at 3.13 m s⁻¹ — it depends on depth below surface, not total depth.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A capillary tube of radius 0.25 mm is dipped in water (T = 0.072 N m⁻¹, θ = 0°, ρ = 1000). (a) Rise height. (b) If the tube is of insufficient length so the available height above the liquid is only 2.0 cm, what happens to the meniscus? (c) Find the new angle of contact θ′ that would make the rise exactly 2.0 cm in this tube. (d) Explain physically why the liquid cannot rise above the tube's available height.",
+"(a) h = 2 × 0.072/(0.25 × 10⁻³ × 1000 × 9.8) ≈ 0.0588 m ≈ 5.9 cm. (b) The meniscus adjusts its curvature (angle of contact increases) so that the rise equals the available height; water does not overflow. (c) h = 2T cosθ′/(rρg) → cosθ′ = h rρg/(2T) = 0.02 × 0.25 × 10⁻³ × 1000 × 9.8/(2 × 0.072) ≈ 0.340, so θ′ ≈ 70°. (d) Surface-tension force 2πrT cosθ has a maximum 2πrT (at θ = 0); once the column weight πr²hρg exceeds that maximum for the available h, equilibrium is impossible at a higher rise — the meniscus simply adjusts its curvature rather than overflowing.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

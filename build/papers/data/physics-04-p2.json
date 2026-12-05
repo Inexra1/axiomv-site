@@ -1,0 +1,152 @@
+[
+[
+"Define inertia.",
+"The tendency of a body to resist any change in its state of rest or of uniform motion.",
+"1 mark."
+],
+[
+"State the impulse–momentum theorem.",
+"The impulse of the net force on a body equals its change in momentum: F Δt = Δp.",
+"1 mark."
+],
+[
+"Write the SI unit of force and define it.",
+"The newton: the force that gives a 1 kg mass an acceleration of 1 m s⁻².",
+"1 mark."
+],
+[
+"A 4 kg body moves at 5 m s⁻¹. Find its momentum.",
+"p = 4 × 5 = 20 kg m s⁻¹ in the direction of motion.",
+"1 mark."
+],
+[
+"What is the angle of repose?",
+"The angle of inclination at which a body just begins to slide, related to the coefficient of static friction by tan θ = μs.",
+"1 mark."
+],
+[
+"Why does a gun recoil?",
+"By conservation of momentum, the forward momentum of the bullet is balanced by an equal backward momentum of the gun.",
+"1 mark."
+],
+[
+"Write the formula for the maximum speed of a car on a flat circular turn.",
+"v_max = √(μrg).",
+"1 mark."
+],
+[
+"Define centripetal force.",
+"The net force directed towards the centre of a circular path, of magnitude mv²/r, which keeps a body in circular motion.",
+"1 mark."
+],
+[
+"Does friction depend on the area of contact?",
+"No, for the ideal model friction is independent of the apparent area of contact and depends on the nature of the surfaces and the normal reaction.",
+"1 mark."
+],
+[
+"A body of weight 50 N is on a surface with μs = 0.3. Find the limiting friction.",
+"f_max = 0.3 × 50 = 15 N.",
+"1 mark."
+],
+[
+"Explain why seat belts reduce injury in a crash.",
+"A belt increases the time over which the passenger's momentum is reduced, and by F = Δp/Δt that reduces the average force. It also spreads the force over a wider area, which lowers the pressure on the body.",
+"1 mark for the time argument; 1 mark for the force or pressure consequence."
+],
+[
+"A 3 kg block is pulled by a 12 N force at 60° to the horizontal on a frictionless floor. Find the acceleration.",
+"The horizontal component is 12 cos 60° = 6 N, so a = 6/3 = 2 m s⁻².",
+"1 mark for the component; 1 mark for the acceleration."
+],
+[
+"State two differences between mass and weight.",
+"Mass is a scalar measure of inertia, constant everywhere and measured in kg; weight is the gravitational force on the body, a vector, measured in newtons and varying with g.",
+"1 mark for each difference."
+],
+[
+"Explain why a cyclist leans into a turn.",
+"Leaning tilts the normal reaction so that its horizontal component supplies the centripetal force and its vertical component balances the weight. The lean angle satisfies tan θ = v²/(rg), so the faster the turn the greater the lean.",
+"1 mark for the purpose; 1 mark for the relation."
+],
+[
+"A 5 kg mass is in a lift that moves upward at constant speed. Find the normal reaction. Take g = 9.8 m s⁻².",
+"Constant velocity means zero acceleration, so N = mg = 49 N. The normal reaction equals the weight, exactly as at rest.",
+"1 mark for the reasoning; 1 mark for 49 N."
+],
+[
+"Two bodies of masses 4 kg and 6 kg move towards each other at 5 m s⁻¹ and 2 m s⁻¹ and stick together. Find their common velocity.",
+"Total momentum before = 4(5) + 6(−2) = 8 kg m s⁻¹. After, (4 + 6)v = 8, so v = 0.8 m s⁻¹ in the original direction of the 4 kg body.",
+"1 mark for the initial momentum; 1 mark for the combined mass; 1 mark for the velocity with direction."
+],
+[
+"A 1500 kg car rounds a curve of radius 60 m at 20 m s⁻¹ on a road with μ = 0.5. Will it skid? Take g = 9.8 m s⁻².",
+"The required centripetal force is 1500 × 400/60 = 10 000 N. The maximum friction is 0.5 × 1500 × 9.8 = 7350 N, which is less than required, so the car will skid.",
+"1 mark for the required force; 1 mark for the friction limit; 1 mark for the conclusion."
+],
+[
+"A 2 kg block slides down a 30° incline with μk = 0.25. Find its acceleration. Take g = 9.8 m s⁻².",
+"Along the plane: mg sin 30° = 9.8 N down. Friction: μk mg cos 30° = 0.25 × 2 × 9.8 × 0.866 = 4.24 N up. Net force = 5.56 N, so a = 2.78 m s⁻².",
+"1 mark for the weight component; 1 mark for friction; 1 mark for the acceleration."
+],
+[
+"A 40 kg boy stands in a lift accelerating downward at 3 m s⁻². Find the normal reaction and the reading on a scale graduated in kilograms. Take g = 9.8 m s⁻².",
+"N = m(g − a) = 40 × 6.8 = 272 N. A scale calibrated as N/9.8 reads 27.8 kg.",
+"1 mark for the equation; 1 mark for 272 N; 1 mark for the kilogram reading."
+],
+[
+"A stone of mass 0.2 kg is tied to a string of length 0.8 m and whirled in a horizontal circle at 4 m s⁻¹. Find the tension, neglecting gravity.",
+"T = mv²/r = 0.2 × 16/0.8 = 4.0 N towards the centre.",
+"1 mark for the formula; 2 marks for the substitution and answer."
+],
+[
+"A force of 10 N acts for 0.5 s on a 2 kg body initially at rest. Find the final speed.",
+"The impulse is 5 N s, so Δp = 5 kg m s⁻¹ and v = 5/2 = 2.5 m s⁻¹.",
+"1 mark for the impulse; 1 mark for the momentum; 1 mark for the speed."
+],
+[
+"A block of mass 10 kg is on a rough horizontal floor with μs = 0.4. A force of 50 N is applied at 37° above the horizontal. Determine whether the block moves and find its acceleration if it does. Take g = 9.8 m s⁻², cos 37° = 0.8, sin 37° = 0.6.",
+"Horizontal component = 50 × 0.8 = 40 N. Vertical component = 50 × 0.6 = 30 N upward, so N = 98 − 30 = 68 N and the limiting friction is 0.4 × 68 = 27.2 N. Since 40 > 27.2 the block moves; the net force is 40 − 27.2 = 12.8 N and a = 1.28 m s⁻².",
+"2 marks for the resolved components; 2 marks for the correct normal reaction; 1 mark for the verdict and acceleration."
+],
+[
+"Three blocks of masses 2 kg, 3 kg and 5 kg are in contact on a frictionless floor. A force of 20 N pushes the first. Find the acceleration and the force between each pair.",
+"The acceleration is 20/10 = 2 m s⁻². Between the 2 kg and 3 kg blocks the force accelerates 8 kg, so it is 16 N; between the 3 kg and 5 kg blocks it accelerates 5 kg, so it is 10 N.",
+"2 marks for the acceleration; 1 mark for the first contact force; 2 marks for the second."
+],
+[
+"A conical pendulum has a string of length 1.0 m making 30° with the vertical. Find the radius of the circle, the tension in a 0.5 kg bob and its period. Take g = 9.8 m s⁻².",
+"The radius is L sin 30° = 0.50 m. Vertically T cos 30° = mg gives T = 4.9/0.866 = 5.66 N. The period is 2π√(L cos θ/g) = 2π√(0.866/9.8) = 1.87 s.",
+"2 marks for the radius; 2 marks for the tension; 1 mark for the period."
+],
+[
+"A block of mass m rests on a rough incline of angle θ. Show that it stays at rest if tan θ ≤ μs, and describe what happens to the friction force as θ is increased from zero.",
+"Resolving, the component down the plane is mg sin θ and the normal reaction is mg cos θ. The block is held if mg sin θ ≤ μs mg cos θ, that is tan θ ≤ μs. For small θ the required friction mg sin θ is well below the limit, so friction takes exactly that value; as θ grows the requirement grows while the limit falls, until at tan θ = μs they meet and the block slips.",
+"2 marks for the resolution; 1 mark for the inequality; 2 marks for the description."
+],
+[
+"(a) State the three laws of motion. (b) Show that the first law follows from the second when the net force is zero. (c) Explain why the first law is nevertheless not redundant.",
+"(a) A body continues in uniform motion or rest unless a net force acts; the rate of change of momentum equals the net force; action and reaction are equal and opposite. (b) With F = 0, F = dp/dt gives dp/dt = 0, so p is constant and the velocity is constant, which is the first law. (c) The first law defines the frames in which the second law may be used: without it, 'F = 0' has no meaning, because in an accelerating frame a force-free body does accelerate.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Derive v_max = √(μrg) for a flat circular turn. (b) A road has a curve of radius 80 m with μ = 0.45. Find the maximum safe speed. (c) Explain the effect of rain on this value.",
+"(a) The required centripetal force is mv²/r and friction can supply at most μmg. Setting mv²/r = μmg and solving gives v² = μrg, so v_max = √(μrg). (b) v = √(0.45 × 80 × 9.8) = √352.8 = 18.8 m s⁻¹, about 68 km/h. (c) Rain reduces μ, and since v_max depends on √μ, a fall in μ to 0.25 lowers the safe speed to √(0.25 × 80 × 9.8) = 14 m s⁻¹, roughly 50 km/h.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what a pseudo force is. (b) A pendulum hangs from the ceiling of a car accelerating at 3 m s⁻². Find the angle it makes with the vertical. (c) State whether the pseudo-force description and the inertial description agree on this angle.",
+"(a) A pseudo force is a fictitious force −ma added in an accelerating frame so that Newton's laws keep their form. (b) In the car's frame the pendulum feels gravity and a pseudo force ma horizontally, so tan θ = a/g = 3/9.8, giving θ = 17.0°. (c) They agree: in the ground frame the tension's components supply the horizontal acceleration, and the same angle follows. Only the bookkeeping differs.",
+"2 marks for (a); 3 marks for (b); 1 mark for (c)."
+],
+[
+"Read the situation and answer all parts. A 5.0 kg block is placed on a 25° incline. The coefficients are μs = 0.40 and μk = 0.30. Take g = 9.8 m s⁻². (a) Show whether the block slides. (b) If it slides, find the acceleration. (c) Find the normal reaction. (d) Explain what would change if the block were twice as massive.",
+"(a) The driving component is mg sin 25° = 5 × 9.8 × 0.4226 = 20.7 N. The limiting friction is μs mg cos 25° = 0.40 × 5 × 9.8 × 0.9063 = 17.8 N. Since 20.7 > 17.8, the block slides. (b) With kinetic friction 0.30 × 44.4 = 13.3 N, the net force is 20.7 − 13.3 = 7.4 N and a = 7.4/5 = 1.48 m s⁻². (c) N = mg cos 25° = 44.4 N. (d) Nothing changes: both the driving component and the friction limit are proportional to m, so the verdict and the acceleration are the same, though the forces double.",
+"3 marks for (a); 3 marks for (b); 2 marks for (c); 4 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 0.2 kg ball is dropped from 1.8 m and rebounds to 0.8 m. Contact with the floor lasts 0.02 s. Take g = 9.8 m s⁻². (a) Find the speed just before and just after impact. (b) Find the change in momentum. (c) Find the average force from the floor. (d) Explain why the force is much larger than the ball's weight.",
+"(a) v = √(2gh) gives 5.94 m s⁻¹ downward before and √(2 × 9.8 × 0.8) = 3.96 m s⁻¹ upward after. (b) Taking up as positive, Δp = 0.2(3.96 + 5.94) = 1.98 kg m s⁻¹. (c) F = Δp/Δt = 1.98/0.02 = 99 N upward. (d) The ball's weight is 1.96 N; the impact force is about 50 times larger because the momentum reverses completely in 0.02 s, and F = Δp/Δt is set by how fast the momentum changes, not by how heavy the ball is.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

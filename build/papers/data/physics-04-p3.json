@@ -1,0 +1,152 @@
+[
+[
+"State the condition under which linear momentum is conserved.",
+"When the net external force on the system is zero.",
+"1 mark."
+],
+[
+"Define the coefficient of kinetic friction.",
+"The ratio of kinetic friction to the normal reaction, μk = f_k/N.",
+"1 mark."
+],
+[
+"A body moves in a circle at constant speed. Is its acceleration zero? Explain in one line.",
+"No. The speed is constant but its direction changes, so there is a centripetal acceleration v²/r towards the centre.",
+"1 mark."
+],
+[
+"What is the direction of the centripetal force?",
+"Towards the centre of the circular path, always perpendicular to the velocity.",
+"1 mark."
+],
+[
+"A 10 N force acts on a 2 kg body. Find the acceleration.",
+"a = F/m = 5 m s⁻² in the direction of the force.",
+"1 mark."
+],
+[
+"Write the expression for momentum in terms of kinetic energy.",
+"p = √(2mK), since K = p²/2m.",
+"1 mark."
+],
+[
+"Why is it dangerous to run on a wet marble floor?",
+"Water reduces the coefficient of friction, so the maximum friction available for turning and stopping is much smaller and slipping is likely.",
+"1 mark."
+],
+[
+"Define a newton in terms of base units.",
+"1 N = 1 kg m s⁻².",
+"1 mark."
+],
+[
+"State one situation in which friction is desirable.",
+"Walking: friction between shoes and ground provides the forward force; without it the foot would slip backwards.",
+"1 mark."
+],
+[
+"What is meant by an inertial frame of reference?",
+"A frame in which a body with no net force acting on it remains at rest or moves with constant velocity.",
+"1 mark."
+],
+[
+"Explain the difference between the two meanings of mass.",
+"Inertial mass measures resistance to acceleration and appears in F = ma; gravitational mass measures the strength of gravitational attraction and appears in w = mg. They are experimentally equal, which is the content of the equivalence principle.",
+"1 mark for each meaning; 1 mark for their equality."
+],
+[
+"A 2 kg object is pushed with 8 N across a floor with μk = 0.3. Find its acceleration. Take g = 9.8 m s⁻².",
+"Friction is 0.3 × 2 × 9.8 = 5.88 N, so the net force is 8 − 5.88 = 2.12 N and a = 1.06 m s⁻².",
+"1 mark for friction; 1 mark for the acceleration."
+],
+[
+"Why does a rocket work better in space than in the atmosphere?",
+"The thrust comes from expelling gas, not from pushing against air. In the atmosphere the air actually opposes the motion by drag, so removing it improves performance.",
+"1 mark for the thrust mechanism; 1 mark for the drag point."
+],
+[
+"A 5 kg block hangs from a spring balance in a lift. The balance reads 40 N. Find the acceleration of the lift. Take g = 9.8 m s⁻².",
+"The reading equals the tension T = 40 N. Since T < mg = 49 N, the lift accelerates downward: mg − T = ma gives a = 9/5 = 1.8 m s⁻² downward.",
+"1 mark for identifying downward; 1 mark for the value."
+],
+[
+"Explain why the spokes of a bicycle wheel are under tension when the wheel is loaded.",
+"The load compresses the rim at the bottom, and the hub hangs from the upper spokes, which stretch and take the load in tension. The lower spokes reduce their tension rather than becoming compressed.",
+"1 mark for the load path; 1 mark for the tension distribution."
+],
+[
+"A 60 kg crate is dragged across a floor at constant speed by a horizontal force of 180 N. Find μk. Take g = 9.8 m s⁻².",
+"Constant speed means the applied force equals friction, so 180 = μk × 60 × 9.8 = 588μk, giving μk = 0.306.",
+"1 mark for the balance condition; 1 mark for the substitution; 1 mark for the value."
+],
+[
+"Two masses of 3 kg and 7 kg are connected over a pulley. Find the acceleration and tension. Take g = 9.8 m s⁻².",
+"a = (7 − 3)(9.8)/10 = 3.92 m s⁻². T = 2(21)(9.8)/10 = 41.2 N.",
+"1 mark for the acceleration; 2 marks for the tension."
+],
+[
+"A 0.5 kg stone is whirled in a horizontal circle of radius 1.0 m at 6 m s⁻¹. Find the tension, and state the minimum speed for the string to stay taut if the circle is vertical.",
+"In the horizontal case T = mv²/r = 0.5 × 36 = 18 N. For a vertical circle the critical point is the top, where v_min = √(gr) = √9.8 = 3.13 m s⁻¹.",
+"1 mark for the horizontal tension; 2 marks for the vertical minimum speed."
+],
+[
+"A car of mass 1000 kg takes a flat curve of radius 25 m. If μ = 0.7, find the maximum speed and the minimum stopping distance from that speed with the same friction. Take g = 9.8 m s⁻².",
+"v_max = √(0.7 × 25 × 9.8) = 13.1 m s⁻¹. The braking deceleration is μg = 6.86 m s⁻², so the stopping distance is v²/2a = 171.6/13.72 = 12.5 m.",
+"1 mark for the speed; 2 marks for the stopping distance."
+],
+[
+"A 4 kg block on a frictionless table is connected by a string over a pulley to a 2 kg hanging mass. Find the acceleration and tension. Take g = 9.8 m s⁻².",
+"For the hanging mass, 2g − T = 2a; for the table block, T = 4a. Adding, 2g = 6a, so a = 3.27 m s⁻² and T = 13.1 N.",
+"1 mark for the equations; 2 marks for the solutions."
+],
+[
+"A 70 kg man is in a lift that starts from rest and reaches 3 m s⁻¹ in 2 s. Find the normal reaction during the acceleration. Take g = 9.8 m s⁻².",
+"The acceleration is 1.5 m s⁻² upward, so N = m(g + a) = 70 × 11.3 = 791 N.",
+"1 mark for the acceleration; 2 marks for the normal reaction."
+],
+[
+"A block of mass 2 kg is held against a vertical wall by a horizontal force of 30 N. If μs = 0.4, determine whether the block slides. Take g = 9.8 m s⁻².",
+"The normal reaction is the horizontal force, 30 N, so the limiting friction is 0.4 × 30 = 12 N. The weight is 19.6 N, which exceeds the limit, so the block slides down. To hold it, the horizontal force would need to be at least 19.6/0.4 = 49 N.",
+"2 marks for the normal reaction; 2 marks for the comparison; 1 mark for the required force."
+],
+[
+"Explain, with a free-body diagram in words, why a car's driving wheels push the car forward while the wheels experience friction backward when braking.",
+"When driving, the tyre surface tends to slip backwards against the road, so friction on the tyre acts forwards — that is the propelling force. When braking, the wheel is locked or slowing, so the tyre tends to slide forwards and friction acts backwards, decelerating the car.",
+"2 marks for the driving case; 2 marks for the braking case; 1 mark for the role of relative slipping."
+],
+[
+"A ball of mass 0.1 kg moving at 4 m s⁻¹ collides elastically head-on with a stationary ball of mass 0.3 kg. After the collision the 0.1 kg ball rebounds at 2 m s⁻¹. Find the velocity of the second ball and verify that kinetic energy is conserved.",
+"Momentum: 0.1(4) = 0.1(−2) + 0.3v, so 0.4 = −0.2 + 0.3v and v = 2.0 m s⁻¹. Energy before = ½(0.1)(16) = 0.8 J; after = ½(0.1)(4) + ½(0.3)(4) = 0.2 + 0.6 = 0.8 J, so energy is conserved and the collision is elastic.",
+"2 marks for the velocity; 2 marks for the energy check; 1 mark for the conclusion."
+],
+[
+"A 3 kg and a 5 kg block are connected by a string over a pulley, with the 3 kg on a frictionless 30° incline and the 5 kg hanging vertically. Find the acceleration and tension. Take g = 9.8 m s⁻².",
+"The hanging mass tends to descend. The driving force is 5g − 3g sin 30° = 49 − 14.7 = 34.3 N, and the total mass is 8 kg, so a = 4.29 m s⁻². Then T = 5(9.8 − 4.29) = 27.6 N.",
+"2 marks for the driving force; 2 marks for the acceleration; 1 mark for the tension."
+],
+[
+"(a) Define uniform circular motion and state the direction of the acceleration. (b) A body moves in a circle of radius 2 m at a constant speed of 10 m s⁻¹. Find the centripetal acceleration and the force on a 0.5 kg body. (c) Explain why the work done by the centripetal force is zero.",
+"(a) Motion in a circle at constant speed; the acceleration is directed towards the centre with magnitude v²/r. (b) a = 100/2 = 50 m s⁻² and F = 0.5 × 50 = 25 N towards the centre. (c) The force is always perpendicular to the velocity, so F · v = 0 and no work is done; that is why the speed does not change.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) State the laws of friction. (b) Explain why friction is independent of the apparent area of contact. (c) A 20 kg box on a floor with μs = 0.5 is pushed with 80 N. Does it move? Take g = 9.8 m s⁻².",
+"(a) Friction acts along the surfaces opposing relative motion; kinetic friction is proportional to the normal reaction; the coefficient depends on the surfaces; static friction is self-adjusting up to μsN; friction is independent of apparent contact area. (b) Real surfaces touch only at microscopic asperities, and the true contact area grows with the normal force, so the total friction depends on N rather than on the apparent area. (c) f_max = 0.5 × 196 = 98 N and 80 N < 98 N, so the box does not move and friction is 80 N.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by the angle of repose. (b) A block slides down an incline at constant velocity when the angle is 28°. Find μk. (c) Explain why the angle for constant velocity differs from the angle of repose.",
+"(a) The angle of repose is the inclination at which a block just begins to slide, and tan θ = μs. (b) Constant velocity means the driving component equals kinetic friction, so mg sin 28° = μk mg cos 28° and μk = tan 28° = 0.532. (c) The angle of repose is set by static friction, which is larger; the constant-velocity angle is set by kinetic friction, which is smaller, so it is a smaller angle.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 1200 kg car travels at 25 m s⁻¹ over a hump-backed bridge whose top has radius of curvature 80 m. Take g = 9.8 m s⁻². (a) Find the normal reaction at the top. (b) Find the speed at which the car would leave the road. (c) Explain why the driver feels lighter at the top. (d) State what would happen if the car went faster than the value in (b).",
+"(a) At the top, mg − N = mv²/r, so N = m(g − v²/r) = 1200(9.8 − 625/80) = 1200(9.8 − 7.81) = 2390 N. (b) Leaving the road means N = 0, so v = √(gr) = √(80 × 9.8) = 28 m s⁻¹. (c) The normal reaction is the force the seat exerts, and it is smaller than the weight, which the body registers as reduced weight. (d) If the speed exceeded 28 m s⁻¹ the required centripetal force would exceed the weight, the road could no longer supply it, and the car would lose contact and become a projectile.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 2.0 kg block rests on a 30° incline attached to a 3.0 kg hanging mass by a string over a pulley at the top of the incline. Friction on the incline has μk = 0.2. Take g = 9.8 m s⁻². (a) State which way the system will move, with reasoning. (b) Find the acceleration. (c) Find the tension. (d) Explain what would change if the incline were frictionless.",
+"(a) The hanging weight is 29.4 N. The component of the block's weight along the incline is 19.6 sin 30° = 9.8 N upward along the slope, and friction can add at most 0.2 × 2 × 9.8 × cos 30° = 3.4 N. Since 29.4 > 9.8 + 3.4, the 3 kg mass descends. (b) The net force is 29.4 − 9.8 − 3.4 = 16.2 N over a total mass of 5.0 kg, so a = 3.24 m s⁻². (c) For the hanging mass, 29.4 − T = 3(3.24), so T = 19.7 N. (d) Without friction the net force would be 19.6 N and the acceleration 3.92 m s⁻², with the tension correspondingly smaller.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

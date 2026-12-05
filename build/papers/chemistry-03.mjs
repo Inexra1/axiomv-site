@@ -23,14 +23,14 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "How many vertical groups are present in the modern periodic table?",
-            "sol": "There are 18 vertical groups.",
+            "q": "How many numbered vertical columns appear in the long-form periodic table?",
+            "sol": "The modern periodic table contains 18 groups.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "What is the basis of the modern periodic law for the element fluorine?",
-            "sol": "The periodicity of properties is related to atomic number, not atomic mass.",
+            "q": "For periodic classification, which atomic quantity is the modern table ordered by?",
+            "sol": "The elements are arranged in increasing atomic number (proton number).",
             "marking": "1 mark."
           },
           {
@@ -41,26 +41,26 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "Which has the larger atomic radius in Group 1: the element near the top or the element near the bottom?",
-            "sol": "The element lower in the group is generally larger because it has an additional occupied electron shell.",
+            "q": "Within Group 1, which member generally has the larger atomic radius: the one near the top or the one near the bottom?",
+            "sol": "The member lower in the group is generally larger because each step down adds an occupied electron shell.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "Between fluorine and chlorine, which has the more negative first electron-gain enthalpy in the usual halogen comparison?",
-            "sol": "For the halogen comparison, chlorine has a more negative first electron-gain enthalpy than fluorine; the compact 2p shell of fluorine increases repulsion for the incoming electron.",
+            "q": "Between fluorine and chlorine, which has the more negative first electron-gain enthalpy?",
+            "sol": "Chlorine has the more negative first electron-gain enthalpy because the compact 2p shell of fluorine creates greater repulsion for the incoming electron.",
             "marking": "1 mark for chlorine and the comparison."
           },
           {
             "marks": 1,
-            "q": "Name the block containing the lanthanoids and actinoids.",
-            "sol": "They are the f-block elements.",
+            "q": "The lanthanoid and actinoid rows belong to which block?",
+            "sol": "They are the f-block elements; their differentiating electrons enter f subshells.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "State whether electronegativity describes an isolated gaseous atom or an atom in a chemical bond.",
-            "sol": "It describes an atom's attraction for a shared electron pair in a chemical bond.",
+            "q": "Is electronegativity assigned to an isolated atom or to an atom bonded to another atom?",
+            "sol": "Electronegativity describes an atom's relative attraction for a shared electron pair in a chemical bond; it is not defined for an isolated gaseous atom.",
             "marking": "1 mark."
           },
           {
@@ -77,26 +77,26 @@ export const papers = [
         "questions": [
           {
             "marks": 2,
-            "q": "Distinguish Mendeleev's periodic law from the modern periodic law.",
-            "sol": "Mendeleev related periodic properties mainly to atomic mass. The modern periodic law relates them to atomic number, which is the basis of the present table.",
+            "q": "State the difference between Mendeleev's periodic law and the modern periodic law.",
+            "sol": "Mendeleev related periodic properties mainly to atomic mass; the modern law relates them to atomic number.",
             "marking": "1 mark for each law."
           },
           {
             "marks": 2,
             "q": "An element has outer configuration 2s²2p⁵. State its period and, where applicable, its group.",
-            "sol": "The highest n is 2, so Period 2. It has 7 valence electrons, so it is in Group 17.",
+            "sol": "The highest n is 2, so Period 2. The valence-shell electron count is 7, placing the element in Group 17.",
             "marking": "1 mark for period; 1 mark for group."
           },
           {
             "marks": 2,
-            "q": "Arrange the isoelectronic species O²⁻, F⁻, Na⁺, Mg²⁺ in decreasing order of ionic/atomic radius.",
-            "sol": "They are isoelectronic (each has 10 electrons). Radius decreases as nuclear charge increases; therefore the order is Mg²⁺ > Na⁺ > F⁻ > O²⁻.",
+            "q": "Arrange the isoelectronic species O²⁻, F⁻, Na⁺, Mg²⁺ in decreasing order of radius.",
+            "sol": "All listed species are isoelectronic, each having 10 electrons. The first species has the smallest nuclear charge and largest radius; radius decreases as nuclear charge increases. Decreasing order: O²⁻ > F⁻ > Na⁺ > Mg²⁺.",
             "marking": "1 mark for identifying isoelectronic species; 1 mark for correct order."
           },
           {
             "marks": 2,
             "q": "Explain the first-ionisation-enthalpy exception for Be and B.",
-            "sol": "Be has a filled 2s subshell, whereas B loses a higher-energy 2p electron more easily.",
+            "sol": "Be has a filled 2s subshell; B's outer 2p electron is higher in energy and easier to remove.",
             "marking": "1 mark for configurations/subshells; 1 mark for the consequence."
           },
           {
@@ -114,13 +114,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Locate an element with configuration 1s² 2s² 2p⁵: give its period, group and block.",
-            "sol": "The highest occupied n is 2. Its differentiating electron enters the p subshell, and the configuration places it in Group 17. Thus it is Period 2, Group 17, p-block.",
+            "sol": "The highest occupied n is 2. The differentiating electron enters the p subshell. The configuration places it in Group 17; its outer-shell valence electron count is 7. Thus it is Period 2, Group 17, p-block.",
             "marking": "1 mark for period; 1 mark for group; 1 mark for block."
           },
           {
             "marks": 3,
             "q": "For the isoelectronic series O²⁻, F⁻, Na⁺, Mg²⁺, explain why the radius changes in the order you gave.",
-            "sol": "Every species has 10 electrons, but their nuclear charges rise from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in that direction. The largest is O²⁻ and the smallest is Mg²⁺.",
+            "sol": "Every species has 10 electrons, but nuclear charge increases from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in the listed direction: O²⁻ > F⁻ > Na⁺ > Mg²⁺.",
             "marking": "1 mark for equal electron count; 1 mark for nuclear-charge reasoning; 1 mark for conclusion."
           },
           {
@@ -138,7 +138,7 @@ export const papers = [
           {
             "marks": 3,
             "q": "Compare the first ionisation enthalpies of Be and B. Explain the direction of the exception.",
-            "sol": "Be has a filled 2s subshell, whereas B loses a higher-energy 2p electron more easily.",
+            "sol": "Be has a filled 2s subshell; B's outer 2p electron is higher in energy and easier to remove.",
             "marking": "1 mark for correct comparison; 2 marks for subshell/pairing explanation."
           },
           {
@@ -155,20 +155,20 @@ export const papers = [
         "questions": [
           {
             "marks": 5,
-            "q": "Describe the development from early periodic classification to the modern periodic table. Include Dobereiner, Newlands, Mendeleev and the modern law.",
-            "sol": "Dobereiner grouped some similar elements in triads and noticed an approximate middle-mass relationship. Newlands arranged elements by increasing atomic mass and proposed the law of octaves, which worked mainly for lighter elements. Mendeleev arranged elements largely by atomic mass, grouped similar chemistry and left gaps for undiscovered elements, predicting their properties. Moseley's work showed atomic number is fundamental; the modern table is arranged by increasing atomic number and follows the modern periodic law.",
+            "q": "Explain how Mendeleev's table used atomic mass and why its gaps were important.",
+            "sol": "Mendeleev arranged elements mainly by increasing atomic mass and grouped similar chemical properties. He left gaps where no known element fitted and predicted the missing elements' properties; later discoveries supported those predictions.",
             "marking": "1 mark each for the four stages and the correct modern basis."
           },
           {
             "marks": 5,
-            "q": "Explain the broad periodic trends in atomic radius, first ionisation enthalpy and electronegativity across a period and down a group.",
-            "sol": "Across a period, atomic radius generally decreases while first ionisation enthalpy and electronegativity generally increase because effective nuclear charge rises and the valence shell is not replaced. Down a group, radius generally increases because a new shell is added; first ionisation enthalpy and electronegativity generally decrease because the valence electrons are farther away and more shielded. These are broad trends with known exceptions.",
+            "q": "Describe how atomic radius and first ionisation enthalpy generally change across Period 2.",
+            "sol": "Across Period 2, atomic radius generally decreases as effective nuclear charge rises. First ionisation enthalpy generally increases because the valence electrons are held more strongly, although subshell and pairing exceptions make the trend non-uniform.",
             "marking": "2 marks for across; 2 marks for down; 1 mark for qualification."
           },
           {
             "marks": 5,
             "q": "An element has configuration 1s² 2s² 2p⁵. Determine its period, group, block and the number of valence electrons.",
-            "sol": "The highest principal quantum number is 2. Its differentiating electron enters the p subshell. The configuration places it in Group 17; its outer-shell valence electron count is 7.",
+            "sol": "The highest principal quantum number is 2. Its differentiating electron enters the p subshell. The configuration places it in Group 17; the valence-shell electron count is 7.",
             "marking": "1 mark each for period, group, block, valence count and reasoning."
           },
           {
@@ -191,8 +191,8 @@ export const papers = [
           },
           {
             "marks": 6,
-            "q": "Compare the following properties for an element moving from the top to the bottom of a group: atomic radius, shielding, first ionisation enthalpy, electronegativity, and metallic character.",
-            "sol": "Atomic radius increases because each step adds a principal shell. Shielding generally increases because more inner electrons are present. First ionisation enthalpy generally decreases because the outer electron is farther from the nucleus and more shielded. Electronegativity generally decreases. Metallic character generally increases as electron loss becomes easier.",
+            "q": "Compare the trends in atomic radius, shielding and first ionisation enthalpy down Group 1.",
+            "sol": "Down the group, atomic radius and shielding generally increase because new principal shells are added. The outer electron is farther from the nucleus, so first ionisation enthalpy generally decreases; electronegativity also tends to decrease, while metallic character tends to increase. The precise property asked about is stated in the question.",
             "marking": "1 mark for each correctly explained trend."
           },
           {
@@ -209,14 +209,14 @@ export const papers = [
         "questions": [
           {
             "marks": 12,
-            "q": "CASE STUDY 1 — Period 3. Five elements have the following outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴ and E = 3s²3p⁵. (a) Give the period of all five. (b) Identify their groups. (c) State the block of each. (d) Arrange A to E in increasing atomic radius. (e) Which has the highest electronegativity? (f) Explain the main reason for the radius trend.",
-            "sol": "(a) All have highest n = 3, so Period 3. (b) A Group 1; B Group 2; C Group 13; D Group 16; E Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Across Period 3, radius generally decreases, so increasing radius is E < D < C < B < A. (e) E, the halogen chlorine, has the highest electronegativity among these. (f) Nuclear charge rises while electrons are added to the same main shell, so effective nuclear charge increases and the electron cloud contracts.",
+            "q": "CASE STUDY 1 — Period 2. Five elements have these outer configurations: A = 2s¹, B = 2s², C = 2s²2p¹, D = 2s²2p⁴, E = 2s²2p⁵. (a) Give their period. (b) Identify their groups. (c) State which are s-block and which are p-block. (d) Arrange them in increasing atomic radius. (e) Which listed element is most electronegative? (f) Explain the radius trend.",
+            "sol": "(a) All five have highest n = 2, so they are in Period 2. (b) A: Group 1; B: Group 2; C: Group 13; D: Group 16; E: Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Increasing atomic radius: F < O < B < Be < Li. (e) F is the most electronegative among the five listed. (f) Across the period, nuclear charge rises while electrons enter the same principal shell; effective nuclear charge increases and contracts the electron cloud.",
             "marking": "2 marks for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d); 1 mark for (e); 3 marks for (f)."
           },
           {
             "marks": 12,
-            "q": "CASE STUDY 2 — Isoelectronic species. Consider O²⁻, F⁻, Na⁺, Mg²⁺. (a) Define an isoelectronic series. (b) Show that the listed species have 10 electrons each. (c) Arrange them in decreasing radius. (d) Identify the species with the greatest nuclear charge. (e) Explain why it is the smallest. (f) State whether adding an electron to a neutral atom generally forms a larger or smaller species.",
-            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Count the electrons in each ion/atom: each has 10. (c) Decreasing radius is Mg²⁺ > Na⁺ > F⁻ > O²⁻ because nuclear charge increases through the series. (d) The final species, Mg²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) Adding an electron generally forms a larger anion because electron–electron repulsion increases.",
+            "q": "CASE STUDY 2 — Isoelectronic species. Consider O²⁻, F⁻, Na⁺, Mg²⁺. (a) Define an isoelectronic series. (b) State the number of electrons in each species. (c) Arrange them in decreasing radius. (d) Identify the species with greatest nuclear charge. (e) Explain why it is smallest. (f) Is an anion generally larger or smaller than its parent atom?",
+            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Each listed species has 10 electrons. (c) Decreasing radius: O²⁻ > F⁻ > Na⁺ > Mg²⁺ because nuclear charge increases through the series. (d) The final species, Mg²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) An anion is generally larger than its parent atom because adding an electron increases electron–electron repulsion.",
             "marking": "2 marks for (a)–(b); 3 marks for (c); 1 mark for (d); 3 marks for (e); 3 marks for (f)."
           }
         ]
@@ -246,14 +246,14 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "How many vertical groups are present in the modern periodic table?",
-            "sol": "There are 18 vertical groups.",
+            "q": "What total number of groups is used in the present periodic classification?",
+            "sol": "The modern periodic table contains 18 groups.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "What is the basis of the modern periodic law for the element sulphur?",
-            "sol": "The periodicity of properties is related to atomic number, not atomic mass.",
+            "q": "Which number, rather than relative atomic mass, fixes an element's place in the modern table?",
+            "sol": "The elements are arranged in increasing atomic number (proton number).",
             "marking": "1 mark."
           },
           {
@@ -264,26 +264,26 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "Which has the larger atomic radius in Group 17: the element near the top or the element near the bottom?",
-            "sol": "The element lower in the group is generally larger because it has an additional occupied electron shell.",
+            "q": "For Group 17, compare the size of a top member with a member near the bottom.",
+            "sol": "The member lower in the group is generally larger because each step down adds an occupied electron shell.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "Between chlorine and bromine, which has the more negative first electron-gain enthalpy in the usual halogen comparison?",
-            "sol": "For the halogen comparison, chlorine has a more negative first electron-gain enthalpy than fluorine; the compact 2p shell of fluorine increases repulsion for the incoming electron.",
+            "q": "Between chlorine and bromine, which has the more negative first electron-gain enthalpy?",
+            "sol": "Chlorine has the more negative first electron-gain enthalpy in this pair.",
             "marking": "1 mark for chlorine and the comparison."
           },
           {
             "marks": 1,
-            "q": "Name the block containing the lanthanoids and actinoids.",
-            "sol": "They are the f-block elements.",
+            "q": "Which block is displayed as two detached rows below the main table?",
+            "sol": "They are the f-block elements; their differentiating electrons enter f subshells.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "State whether electronegativity describes an isolated gaseous atom or an atom in a chemical bond.",
-            "sol": "It describes an atom's attraction for a shared electron pair in a chemical bond.",
+            "q": "Electronegativity describes attraction for which electrons in a covalent bond?",
+            "sol": "Electronegativity describes an atom's relative attraction for a shared electron pair in a chemical bond; it is not defined for an isolated gaseous atom.",
             "marking": "1 mark."
           },
           {
@@ -300,26 +300,26 @@ export const papers = [
         "questions": [
           {
             "marks": 2,
-            "q": "Distinguish Mendeleev's periodic law from the modern periodic law.",
-            "sol": "Mendeleev related periodic properties mainly to atomic mass. The modern periodic law relates them to atomic number, which is the basis of the present table.",
+            "q": "Which ordering quantity distinguishes the modern periodic law from Mendeleev's law?",
+            "sol": "Mendeleev used increasing atomic mass as the main ordering basis. The modern table uses increasing atomic number.",
             "marking": "1 mark for each law."
           },
           {
             "marks": 2,
             "q": "An element has outer configuration 3s²3p⁴. State its period and, where applicable, its group.",
-            "sol": "The highest n is 3, so Period 3. It has 6 valence electrons, so it is in Group 16.",
+            "sol": "The highest n is 3, so Period 3. The valence-shell electron count is 6, placing the element in Group 16.",
             "marking": "1 mark for period; 1 mark for group."
           },
           {
             "marks": 2,
-            "q": "Arrange the isoelectronic species P³⁻, S²⁻, Cl⁻, K⁺, Ca²⁺ in decreasing order of ionic/atomic radius.",
-            "sol": "They are isoelectronic (each has 18 electrons). Radius decreases as nuclear charge increases; therefore the order is Ca²⁺ > K⁺ > Cl⁻ > S²⁻ > P³⁻.",
+            "q": "Arrange the isoelectronic species P³⁻, S²⁻, Cl⁻, K⁺, Ca²⁺ in decreasing order of radius.",
+            "sol": "All listed species are isoelectronic, each having 18 electrons. The first species has the smallest nuclear charge and largest radius; radius decreases as nuclear charge increases. Decreasing order: P³⁻ > S²⁻ > Cl⁻ > K⁺ > Ca²⁺.",
             "marking": "1 mark for identifying isoelectronic species; 1 mark for correct order."
           },
           {
             "marks": 2,
             "q": "Explain the first-ionisation-enthalpy exception for N and O.",
-            "sol": "N has a relatively stable half-filled 2p³ subshell; O has a paired 2p electron whose repulsion makes removal easier.",
+            "sol": "N has a relatively stable half-filled 2p³ arrangement; O has a paired 2p electron, whose repulsion makes removal easier.",
             "marking": "1 mark for configurations/subshells; 1 mark for the consequence."
           },
           {
@@ -337,13 +337,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Locate an element with configuration [Ne] 3s² 3p⁴: give its period, group and block.",
-            "sol": "The highest occupied n is 3. Its differentiating electron enters the p subshell, and the configuration places it in Group 16. Thus it is Period 3, Group 16, p-block.",
+            "sol": "The highest occupied n is 3. The differentiating electron enters the p subshell. The configuration places it in Group 16; its outer-shell valence electron count is 6. Thus it is Period 3, Group 16, p-block.",
             "marking": "1 mark for period; 1 mark for group; 1 mark for block."
           },
           {
             "marks": 3,
             "q": "For the isoelectronic series P³⁻, S²⁻, Cl⁻, K⁺, Ca²⁺, explain why the radius changes in the order you gave.",
-            "sol": "Every species has 18 electrons, but their nuclear charges rise from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in that direction. The largest is P³⁻ and the smallest is Ca²⁺.",
+            "sol": "Every species has 18 electrons, but nuclear charge increases from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in the listed direction: P³⁻ > S²⁻ > Cl⁻ > K⁺ > Ca²⁺.",
             "marking": "1 mark for equal electron count; 1 mark for nuclear-charge reasoning; 1 mark for conclusion."
           },
           {
@@ -361,13 +361,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Compare the first ionisation enthalpies of N and O. Explain the direction of the exception.",
-            "sol": "N has a relatively stable half-filled 2p³ subshell; O has a paired 2p electron whose repulsion makes removal easier.",
+            "sol": "N has a relatively stable half-filled 2p³ arrangement; O has a paired 2p electron, whose repulsion makes removal easier.",
             "marking": "1 mark for correct comparison; 2 marks for subshell/pairing explanation."
           },
           {
             "marks": 3,
-            "q": "An element has configuration [Ne] 3s²3p¹. Identify its period, group, block and element.",
-            "sol": "The highest n is 3 (Period 3); it has three valence electrons, so Group 13; the last electron enters p, so p-block. The element is aluminium (Al), Z = 13.",
+            "q": "An element has configuration [Ne] 3s²3p⁵. Identify its period, group, block and element.",
+            "sol": "The highest n is 3 (Period 3); it has seven valence electrons, so Group 17; the last electron enters p, so p-block. The element is chlorine (Cl), Z = 17.",
             "marking": "1 mark each for period/group/block and identification."
           }
         ]
@@ -378,20 +378,20 @@ export const papers = [
         "questions": [
           {
             "marks": 5,
-            "q": "Describe the development from early periodic classification to the modern periodic table. Include Dobereiner, Newlands, Mendeleev and the modern law.",
-            "sol": "Dobereiner grouped some similar elements in triads and noticed an approximate middle-mass relationship. Newlands arranged elements by increasing atomic mass and proposed the law of octaves, which worked mainly for lighter elements. Mendeleev arranged elements largely by atomic mass, grouped similar chemistry and left gaps for undiscovered elements, predicting their properties. Moseley's work showed atomic number is fundamental; the modern table is arranged by increasing atomic number and follows the modern periodic law.",
+            "q": "Compare Dobereiner's triads with Newlands' law of octaves.",
+            "sol": "Dobereiner grouped selected elements in threes with similar properties and an approximate middle-atomic-mass relationship. Newlands arranged elements by increasing atomic mass and observed a repeating pattern every eighth element, but the pattern failed for heavier elements.",
             "marking": "1 mark each for the four stages and the correct modern basis."
           },
           {
             "marks": 5,
-            "q": "Explain the broad periodic trends in atomic radius, first ionisation enthalpy and electronegativity across a period and down a group.",
-            "sol": "Across a period, atomic radius generally decreases while first ionisation enthalpy and electronegativity generally increase because effective nuclear charge rises and the valence shell is not replaced. Down a group, radius generally increases because a new shell is added; first ionisation enthalpy and electronegativity generally decrease because the valence electrons are farther away and more shielded. These are broad trends with known exceptions.",
+            "q": "Explain why atomic radius falls and first ionisation enthalpy generally rises across Period 3.",
+            "sol": "The nuclear charge increases while added electrons enter the same principal shell. Shielding does not fully cancel the added charge, so the cloud contracts and removing an electron generally requires more energy.",
             "marking": "2 marks for across; 2 marks for down; 1 mark for qualification."
           },
           {
             "marks": 5,
             "q": "An element has configuration [Ne] 3s² 3p⁴. Determine its period, group, block and the number of valence electrons.",
-            "sol": "The highest principal quantum number is 3. Its differentiating electron enters the p subshell. The configuration places it in Group 16; its outer-shell valence electron count is 6.",
+            "sol": "The highest principal quantum number is 3. Its differentiating electron enters the p subshell. The configuration places it in Group 16; the valence-shell electron count is 6.",
             "marking": "1 mark each for period, group, block, valence count and reasoning."
           },
           {
@@ -414,8 +414,8 @@ export const papers = [
           },
           {
             "marks": 6,
-            "q": "Compare the following properties for an element moving from the top to the bottom of a group: atomic radius, shielding, first ionisation enthalpy, electronegativity, and metallic character.",
-            "sol": "Atomic radius increases because each step adds a principal shell. Shielding generally increases because more inner electrons are present. First ionisation enthalpy generally decreases because the outer electron is farther from the nucleus and more shielded. Electronegativity generally decreases. Metallic character generally increases as electron loss becomes easier.",
+            "q": "Compare the trends in atomic radius, shielding and electronegativity down Group 17.",
+            "sol": "Down the group, atomic radius and shielding generally increase because new principal shells are added. The outer electron is farther from the nucleus, so first ionisation enthalpy generally decreases; electronegativity also tends to decrease, while metallic character tends to increase. The precise property asked about is stated in the question.",
             "marking": "1 mark for each correctly explained trend."
           },
           {
@@ -432,14 +432,14 @@ export const papers = [
         "questions": [
           {
             "marks": 12,
-            "q": "CASE STUDY 1 — Period 3. Five elements have the following outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴ and E = 3s²3p⁵. (a) Give the period of all five. (b) Identify their groups. (c) State the block of each. (d) Arrange A to E in increasing atomic radius. (e) Which has the highest electronegativity? (f) Explain the main reason for the radius trend.",
-            "sol": "(a) All have highest n = 3, so Period 3. (b) A Group 1; B Group 2; C Group 13; D Group 16; E Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Across Period 3, radius generally decreases, so increasing radius is E < D < C < B < A. (e) E, the halogen chlorine, has the highest electronegativity among these. (f) Nuclear charge rises while electrons are added to the same main shell, so effective nuclear charge increases and the electron cloud contracts.",
+            "q": "CASE STUDY 1 — Period 3. Five elements have these outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴, E = 3s²3p⁵. (a) Give their period. (b) Identify their groups. (c) State which are s-block and which are p-block. (d) Arrange them in increasing atomic radius. (e) Which listed element is most electronegative? (f) Explain the radius trend.",
+            "sol": "(a) All five have highest n = 3, so they are in Period 3. (b) A: Group 1; B: Group 2; C: Group 13; D: Group 16; E: Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Increasing atomic radius: Cl < S < Al < Mg < Na. (e) Cl is the most electronegative among the five listed. (f) Across the period, nuclear charge rises while electrons enter the same principal shell; effective nuclear charge increases and contracts the electron cloud.",
             "marking": "2 marks for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d); 1 mark for (e); 3 marks for (f)."
           },
           {
             "marks": 12,
-            "q": "CASE STUDY 2 — Isoelectronic species. Consider P³⁻, S²⁻, Cl⁻, K⁺, Ca²⁺. (a) Define an isoelectronic series. (b) Show that the listed species have 18 electrons each. (c) Arrange them in decreasing radius. (d) Identify the species with the greatest nuclear charge. (e) Explain why it is the smallest. (f) State whether adding an electron to a neutral atom generally forms a larger or smaller species.",
-            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Count the electrons in each ion/atom: each has 18. (c) Decreasing radius is Ca²⁺ > K⁺ > Cl⁻ > S²⁻ > P³⁻ because nuclear charge increases through the series. (d) The final species, Ca²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) Adding an electron generally forms a larger anion because electron–electron repulsion increases.",
+            "q": "CASE STUDY 2 — Isoelectronic species. Consider P³⁻, S²⁻, Cl⁻, K⁺, Ca²⁺. (a) Define an isoelectronic series. (b) State the number of electrons in each species. (c) Arrange them in decreasing radius. (d) Identify the species with greatest nuclear charge. (e) Explain why it is smallest. (f) Is an anion generally larger or smaller than its parent atom?",
+            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Each listed species has 18 electrons. (c) Decreasing radius: P³⁻ > S²⁻ > Cl⁻ > K⁺ > Ca²⁺ because nuclear charge increases through the series. (d) The final species, Ca²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) An anion is generally larger than its parent atom because adding an electron increases electron–electron repulsion.",
             "marking": "2 marks for (a)–(b); 3 marks for (c); 1 mark for (d); 3 marks for (e); 3 marks for (f)."
           }
         ]
@@ -469,14 +469,14 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "How many vertical groups are present in the modern periodic table?",
-            "sol": "There are 18 vertical groups.",
+            "q": "How many groups are recognised in the modern periodic table?",
+            "sol": "The modern periodic table contains 18 groups.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "What is the basis of the modern periodic law for the element gallium?",
-            "sol": "The periodicity of properties is related to atomic number, not atomic mass.",
+            "q": "What atomic property determines the sequence of elements in the current periodic table?",
+            "sol": "The elements are arranged in increasing atomic number (proton number).",
             "marking": "1 mark."
           },
           {
@@ -487,26 +487,26 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "Which has the larger atomic radius in Group 2: the element near the top or the element near the bottom?",
-            "sol": "The element lower in the group is generally larger because it has an additional occupied electron shell.",
+            "q": "Within Group 2, which is generally larger: the element near the top or the one near the bottom?",
+            "sol": "The member lower in the group is generally larger because each step down adds an occupied electron shell.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "Between bromine and iodine, which has the more negative first electron-gain enthalpy in the usual halogen comparison?",
-            "sol": "For the halogen comparison, chlorine has a more negative first electron-gain enthalpy than fluorine; the compact 2p shell of fluorine increases repulsion for the incoming electron.",
+            "q": "Between bromine and iodine, which has the more negative first electron-gain enthalpy?",
+            "sol": "Bromine has the more negative first electron-gain enthalpy in this pair.",
             "marking": "1 mark for chlorine and the comparison."
           },
           {
             "marks": 1,
-            "q": "Name the block containing the lanthanoids and actinoids.",
-            "sol": "They are the f-block elements.",
+            "q": "The differentiating electrons of the inner-transition series enter which subshell type?",
+            "sol": "They are the f-block elements; their differentiating electrons enter f subshells.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "State whether electronegativity describes an isolated gaseous atom or an atom in a chemical bond.",
-            "sol": "It describes an atom's attraction for a shared electron pair in a chemical bond.",
+            "q": "In which context is electronegativity defined: an isolated gas-phase atom or a bonded atom?",
+            "sol": "Electronegativity describes an atom's relative attraction for a shared electron pair in a chemical bond; it is not defined for an isolated gaseous atom.",
             "marking": "1 mark."
           },
           {
@@ -523,20 +523,20 @@ export const papers = [
         "questions": [
           {
             "marks": 2,
-            "q": "Distinguish Mendeleev's periodic law from the modern periodic law.",
-            "sol": "Mendeleev related periodic properties mainly to atomic mass. The modern periodic law relates them to atomic number, which is the basis of the present table.",
+            "q": "Why did the modern periodic table replace atomic mass with atomic number?",
+            "sol": "Atomic number gives the fundamental order and resolves anomalous pairs and isotope placement; atomic mass does not give a consistent sequence of chemical properties.",
             "marking": "1 mark for each law."
           },
           {
             "marks": 2,
             "q": "An element has outer configuration 4s²4p¹. State its period and, where applicable, its group.",
-            "sol": "The highest n is 4, so Period 4. It has 5 valence electrons, so it is in Group 13.",
+            "sol": "The highest n is 4, so Period 4. The valence-shell electron count is 3, placing the element in Group 13.",
             "marking": "1 mark for period; 1 mark for group."
           },
           {
             "marks": 2,
-            "q": "Arrange the isoelectronic species As³⁻, Se²⁻, Br⁻, Rb⁺, Sr²⁺ in decreasing order of ionic/atomic radius.",
-            "sol": "They are isoelectronic (each has 36 electrons). Radius decreases as nuclear charge increases; therefore the order is Sr²⁺ > Rb⁺ > Br⁻ > Se²⁻ > As³⁻.",
+            "q": "Arrange the isoelectronic species As³⁻, Se²⁻, Br⁻, Rb⁺, Sr²⁺ in decreasing order of radius.",
+            "sol": "All listed species are isoelectronic, each having 36 electrons. The first species has the smallest nuclear charge and largest radius; radius decreases as nuclear charge increases. Decreasing order: As³⁻ > Se²⁻ > Br⁻ > Rb⁺ > Sr²⁺.",
             "marking": "1 mark for identifying isoelectronic species; 1 mark for correct order."
           },
           {
@@ -560,13 +560,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Locate an element with configuration [Ar] 3d¹⁰ 4s² 4p¹: give its period, group and block.",
-            "sol": "The highest occupied n is 4. Its differentiating electron enters the p subshell, and the configuration places it in Group 13. Thus it is Period 4, Group 13, p-block.",
+            "sol": "The highest occupied n is 4. The differentiating electron enters the p subshell. The configuration places it in Group 13; its outer-shell valence electron count is 3. Thus it is Period 4, Group 13, p-block.",
             "marking": "1 mark for period; 1 mark for group; 1 mark for block."
           },
           {
             "marks": 3,
             "q": "For the isoelectronic series As³⁻, Se²⁻, Br⁻, Rb⁺, Sr²⁺, explain why the radius changes in the order you gave.",
-            "sol": "Every species has 36 electrons, but their nuclear charges rise from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in that direction. The largest is As³⁻ and the smallest is Sr²⁺.",
+            "sol": "Every species has 36 electrons, but nuclear charge increases from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in the listed direction: As³⁻ > Se²⁻ > Br⁻ > Rb⁺ > Sr²⁺.",
             "marking": "1 mark for equal electron count; 1 mark for nuclear-charge reasoning; 1 mark for conclusion."
           },
           {
@@ -589,8 +589,8 @@ export const papers = [
           },
           {
             "marks": 3,
-            "q": "An element has configuration [Ne] 3s²3p¹. Identify its period, group, block and element.",
-            "sol": "The highest n is 3 (Period 3); it has three valence electrons, so Group 13; the last electron enters p, so p-block. The element is aluminium (Al), Z = 13.",
+            "q": "An element has configuration [Ar] 4s². Identify its period, group, block and element.",
+            "sol": "The highest n is 4 (Period 4); the outer configuration is 4s², so Group 2 and s-block. The element is calcium (Ca), Z = 20.",
             "marking": "1 mark each for period/group/block and identification."
           }
         ]
@@ -601,20 +601,20 @@ export const papers = [
         "questions": [
           {
             "marks": 5,
-            "q": "Describe the development from early periodic classification to the modern periodic table. Include Dobereiner, Newlands, Mendeleev and the modern law.",
-            "sol": "Dobereiner grouped some similar elements in triads and noticed an approximate middle-mass relationship. Newlands arranged elements by increasing atomic mass and proposed the law of octaves, which worked mainly for lighter elements. Mendeleev arranged elements largely by atomic mass, grouped similar chemistry and left gaps for undiscovered elements, predicting their properties. Moseley's work showed atomic number is fundamental; the modern table is arranged by increasing atomic number and follows the modern periodic law.",
+            "q": "State one major success and one limitation of Mendeleev's periodic table.",
+            "sol": "A major success was leaving gaps and predicting undiscovered elements. A limitation was that some pairs had to be placed out of strict atomic-mass order, and isotopes did not have a natural position.",
             "marking": "1 mark each for the four stages and the correct modern basis."
           },
           {
             "marks": 5,
-            "q": "Explain the broad periodic trends in atomic radius, first ionisation enthalpy and electronegativity across a period and down a group.",
-            "sol": "Across a period, atomic radius generally decreases while first ionisation enthalpy and electronegativity generally increase because effective nuclear charge rises and the valence shell is not replaced. Down a group, radius generally increases because a new shell is added; first ionisation enthalpy and electronegativity generally decrease because the valence electrons are farther away and more shielded. These are broad trends with known exceptions.",
+            "q": "Compare atomic radius, first ionisation enthalpy and electronegativity down Group 17.",
+            "sol": "Down Group 17, atomic radius generally increases because shells are added. First ionisation enthalpy and electronegativity generally decrease because the valence shell is farther from the nucleus and more shielded.",
             "marking": "2 marks for across; 2 marks for down; 1 mark for qualification."
           },
           {
             "marks": 5,
             "q": "An element has configuration [Ar] 3d¹⁰ 4s² 4p¹. Determine its period, group, block and the number of valence electrons.",
-            "sol": "The highest principal quantum number is 4. Its differentiating electron enters the p subshell. The configuration places it in Group 13; its outer-shell valence electron count is 5.",
+            "sol": "The highest principal quantum number is 4. Its differentiating electron enters the p subshell. The configuration places it in Group 13; the valence-shell electron count is 3.",
             "marking": "1 mark each for period, group, block, valence count and reasoning."
           },
           {
@@ -637,8 +637,8 @@ export const papers = [
           },
           {
             "marks": 6,
-            "q": "Compare the following properties for an element moving from the top to the bottom of a group: atomic radius, shielding, first ionisation enthalpy, electronegativity, and metallic character.",
-            "sol": "Atomic radius increases because each step adds a principal shell. Shielding generally increases because more inner electrons are present. First ionisation enthalpy generally decreases because the outer electron is farther from the nucleus and more shielded. Electronegativity generally decreases. Metallic character generally increases as electron loss becomes easier.",
+            "q": "Compare the trends in atomic radius, shielding and metallic character down Group 2.",
+            "sol": "Down the group, atomic radius and shielding generally increase because new principal shells are added. The outer electron is farther from the nucleus, so first ionisation enthalpy generally decreases; electronegativity also tends to decrease, while metallic character tends to increase. The precise property asked about is stated in the question.",
             "marking": "1 mark for each correctly explained trend."
           },
           {
@@ -655,14 +655,14 @@ export const papers = [
         "questions": [
           {
             "marks": 12,
-            "q": "CASE STUDY 1 — Period 3. Five elements have the following outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴ and E = 3s²3p⁵. (a) Give the period of all five. (b) Identify their groups. (c) State the block of each. (d) Arrange A to E in increasing atomic radius. (e) Which has the highest electronegativity? (f) Explain the main reason for the radius trend.",
-            "sol": "(a) All have highest n = 3, so Period 3. (b) A Group 1; B Group 2; C Group 13; D Group 16; E Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Across Period 3, radius generally decreases, so increasing radius is E < D < C < B < A. (e) E, the halogen chlorine, has the highest electronegativity among these. (f) Nuclear charge rises while electrons are added to the same main shell, so effective nuclear charge increases and the electron cloud contracts.",
+            "q": "CASE STUDY 1 — Period 4. Five elements have these outer configurations: A = 4s¹, B = 4s², C = 4s²4p¹, D = 4s²4p⁴, E = 4s²4p⁵. (a) Give their period. (b) Identify their groups. (c) State which are s-block and which are p-block. (d) Arrange them in increasing atomic radius. (e) Which listed element is most electronegative? (f) Explain the radius trend.",
+            "sol": "(a) All five have highest n = 4, so they are in Period 4. (b) A: Group 1; B: Group 2; C: Group 13; D: Group 16; E: Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Increasing atomic radius: Br < Se < Ga < Ca < K. (e) Br is the most electronegative among the five listed. (f) Across the period, nuclear charge rises while electrons enter the same principal shell; effective nuclear charge increases and contracts the electron cloud.",
             "marking": "2 marks for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d); 1 mark for (e); 3 marks for (f)."
           },
           {
             "marks": 12,
-            "q": "CASE STUDY 2 — Isoelectronic species. Consider As³⁻, Se²⁻, Br⁻, Rb⁺, Sr²⁺. (a) Define an isoelectronic series. (b) Show that the listed species have 36 electrons each. (c) Arrange them in decreasing radius. (d) Identify the species with the greatest nuclear charge. (e) Explain why it is the smallest. (f) State whether adding an electron to a neutral atom generally forms a larger or smaller species.",
-            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Count the electrons in each ion/atom: each has 36. (c) Decreasing radius is Sr²⁺ > Rb⁺ > Br⁻ > Se²⁻ > As³⁻ because nuclear charge increases through the series. (d) The final species, Sr²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) Adding an electron generally forms a larger anion because electron–electron repulsion increases.",
+            "q": "CASE STUDY 2 — Isoelectronic species. Consider As³⁻, Se²⁻, Br⁻, Rb⁺, Sr²⁺. (a) Define an isoelectronic series. (b) State the number of electrons in each species. (c) Arrange them in decreasing radius. (d) Identify the species with greatest nuclear charge. (e) Explain why it is smallest. (f) Is an anion generally larger or smaller than its parent atom?",
+            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Each listed species has 36 electrons. (c) Decreasing radius: As³⁻ > Se²⁻ > Br⁻ > Rb⁺ > Sr²⁺ because nuclear charge increases through the series. (d) The final species, Sr²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) An anion is generally larger than its parent atom because adding an electron increases electron–electron repulsion.",
             "marking": "2 marks for (a)–(b); 3 marks for (c); 1 mark for (d); 3 marks for (e); 3 marks for (f)."
           }
         ]
@@ -692,14 +692,14 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "How many vertical groups are present in the modern periodic table?",
-            "sol": "There are 18 vertical groups.",
+            "q": "State the total count of vertical groups in the modern long-form table.",
+            "sol": "The modern periodic table contains 18 groups.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "What is the basis of the modern periodic law for the element strontium?",
-            "sol": "The periodicity of properties is related to atomic number, not atomic mass.",
+            "q": "When the elements are listed in order, which atomic number is increased step by step?",
+            "sol": "The elements are arranged in increasing atomic number (proton number).",
             "marking": "1 mark."
           },
           {
@@ -710,26 +710,26 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "Which has the larger atomic radius in Group 1: the element near the top or the element near the bottom?",
-            "sol": "The element lower in the group is generally larger because it has an additional occupied electron shell.",
+            "q": "How does atomic radius compare between the upper and lower members of Group 2?",
+            "sol": "The member lower in the group is generally larger because each step down adds an occupied electron shell.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "Between oxygen and sulphur, which has the more negative first electron-gain enthalpy in the usual halogen comparison?",
-            "sol": "For the halogen comparison, chlorine has a more negative first electron-gain enthalpy than fluorine; the compact 2p shell of fluorine increases repulsion for the incoming electron.",
+            "q": "Between oxygen and sulphur, which has the more negative first electron-gain enthalpy?",
+            "sol": "Sulphur has the more negative first electron-gain enthalpy; oxygen's compact 2p shell causes greater repulsion for the incoming electron.",
             "marking": "1 mark for chlorine and the comparison."
           },
           {
             "marks": 1,
-            "q": "Name the block containing the lanthanoids and actinoids.",
-            "sol": "They are the f-block elements.",
+            "q": "Which block contains the inner-transition elements?",
+            "sol": "They are the f-block elements; their differentiating electrons enter f subshells.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "State whether electronegativity describes an isolated gaseous atom or an atom in a chemical bond.",
-            "sol": "It describes an atom's attraction for a shared electron pair in a chemical bond.",
+            "q": "Does electronegativity refer to a shared electron pair or a free electron?",
+            "sol": "Electronegativity describes an atom's relative attraction for a shared electron pair in a chemical bond; it is not defined for an isolated gaseous atom.",
             "marking": "1 mark."
           },
           {
@@ -746,20 +746,20 @@ export const papers = [
         "questions": [
           {
             "marks": 2,
-            "q": "Distinguish Mendeleev's periodic law from the modern periodic law.",
-            "sol": "Mendeleev related periodic properties mainly to atomic mass. The modern periodic law relates them to atomic number, which is the basis of the present table.",
+            "q": "Give the ordering basis used by Mendeleev and by the modern table.",
+            "sol": "Mendeleev's arrangement was mainly by atomic mass, while the modern arrangement is by atomic number.",
             "marking": "1 mark for each law."
           },
           {
             "marks": 2,
             "q": "An element has outer configuration 5s². State its period and, where applicable, its group.",
-            "sol": "The highest n is 5, so Period 5. The ns² configuration places it in Group 2.",
+            "sol": "The highest n is 5, so Period 5. The valence-shell electron count is 2, placing the element in Group 2.",
             "marking": "1 mark for period; 1 mark for group."
           },
           {
             "marks": 2,
-            "q": "Arrange the isoelectronic species S²⁻, Cl⁻, Ar, K⁺, Ca²⁺ in decreasing order of ionic/atomic radius.",
-            "sol": "They are isoelectronic (each has 18 electrons). Radius decreases as nuclear charge increases; therefore the order is Ca²⁺ > K⁺ > Ar > Cl⁻ > S²⁻.",
+            "q": "Arrange the isoelectronic species S²⁻, Cl⁻, Ar, K⁺, Ca²⁺ in decreasing order of radius.",
+            "sol": "All listed species are isoelectronic, each having 18 electrons. The first species has the smallest nuclear charge and largest radius; radius decreases as nuclear charge increases. Decreasing order: S²⁻ > Cl⁻ > Ar > K⁺ > Ca²⁺.",
             "marking": "1 mark for identifying isoelectronic species; 1 mark for correct order."
           },
           {
@@ -783,13 +783,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Locate an element with configuration [Kr] 5s²: give its period, group and block.",
-            "sol": "The highest occupied n is 5. Its differentiating electron enters the s subshell, and the configuration places it in Group 2. Thus it is Period 5, Group 2, s-block.",
+            "sol": "The highest occupied n is 5. The differentiating electron enters the s subshell. The configuration places it in Group 2; its outer-shell valence electron count is 2. Thus it is Period 5, Group 2, s-block.",
             "marking": "1 mark for period; 1 mark for group; 1 mark for block."
           },
           {
             "marks": 3,
             "q": "For the isoelectronic series S²⁻, Cl⁻, Ar, K⁺, Ca²⁺, explain why the radius changes in the order you gave.",
-            "sol": "Every species has 18 electrons, but their nuclear charges rise from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in that direction. The largest is S²⁻ and the smallest is Ca²⁺.",
+            "sol": "Every species has 18 electrons, but nuclear charge increases from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in the listed direction: S²⁻ > Cl⁻ > Ar > K⁺ > Ca²⁺.",
             "marking": "1 mark for equal electron count; 1 mark for nuclear-charge reasoning; 1 mark for conclusion."
           },
           {
@@ -812,8 +812,8 @@ export const papers = [
           },
           {
             "marks": 3,
-            "q": "An element has configuration [Ne] 3s²3p¹. Identify its period, group, block and element.",
-            "sol": "The highest n is 3 (Period 3); it has three valence electrons, so Group 13; the last electron enters p, so p-block. The element is aluminium (Al), Z = 13.",
+            "q": "An element has configuration [Kr] 5s¹. Identify its period, group, block and element.",
+            "sol": "The highest n is 5 (Period 5); the outer configuration is 5s¹, so Group 1 and s-block. The element is rubidium (Rb), Z = 37.",
             "marking": "1 mark each for period/group/block and identification."
           }
         ]
@@ -824,20 +824,20 @@ export const papers = [
         "questions": [
           {
             "marks": 5,
-            "q": "Describe the development from early periodic classification to the modern periodic table. Include Dobereiner, Newlands, Mendeleev and the modern law.",
-            "sol": "Dobereiner grouped some similar elements in triads and noticed an approximate middle-mass relationship. Newlands arranged elements by increasing atomic mass and proposed the law of octaves, which worked mainly for lighter elements. Mendeleev arranged elements largely by atomic mass, grouped similar chemistry and left gaps for undiscovered elements, predicting their properties. Moseley's work showed atomic number is fundamental; the modern table is arranged by increasing atomic number and follows the modern periodic law.",
+            "q": "How did Moseley's atomic-number result resolve anomalous pairs in the earlier table?",
+            "sol": "Moseley established atomic number as the fundamental ordering quantity. Ordering by increasing Z places anomalous pairs consistently according to nuclear charge and gives isotopes of the same element one position.",
             "marking": "1 mark each for the four stages and the correct modern basis."
           },
           {
             "marks": 5,
-            "q": "Explain the broad periodic trends in atomic radius, first ionisation enthalpy and electronegativity across a period and down a group.",
-            "sol": "Across a period, atomic radius generally decreases while first ionisation enthalpy and electronegativity generally increase because effective nuclear charge rises and the valence shell is not replaced. Down a group, radius generally increases because a new shell is added; first ionisation enthalpy and electronegativity generally decrease because the valence electrons are farther away and more shielded. These are broad trends with known exceptions.",
+            "q": "Predict the changes in atomic size, metallic character and first ionisation enthalpy down Group 2.",
+            "sol": "Atomic size generally increases, metallic character increases, and first ionisation enthalpy generally decreases down Group 2 as the outer electrons occupy more distant, more shielded shells.",
             "marking": "2 marks for across; 2 marks for down; 1 mark for qualification."
           },
           {
             "marks": 5,
             "q": "An element has configuration [Kr] 5s². Determine its period, group, block and the number of valence electrons.",
-            "sol": "The highest principal quantum number is 5. Its differentiating electron enters the s subshell. The configuration places it in Group 2; its outer-shell valence electron count is 2.",
+            "sol": "The highest principal quantum number is 5. Its differentiating electron enters the s subshell. The configuration places it in Group 2; the valence-shell electron count is 2.",
             "marking": "1 mark each for period, group, block, valence count and reasoning."
           },
           {
@@ -860,8 +860,8 @@ export const papers = [
           },
           {
             "marks": 6,
-            "q": "Compare the following properties for an element moving from the top to the bottom of a group: atomic radius, shielding, first ionisation enthalpy, electronegativity, and metallic character.",
-            "sol": "Atomic radius increases because each step adds a principal shell. Shielding generally increases because more inner electrons are present. First ionisation enthalpy generally decreases because the outer electron is farther from the nucleus and more shielded. Electronegativity generally decreases. Metallic character generally increases as electron loss becomes easier.",
+            "q": "Compare the trends in atomic radius, shielding and first ionisation enthalpy down Group 16.",
+            "sol": "Down the group, atomic radius and shielding generally increase because new principal shells are added. The outer electron is farther from the nucleus, so first ionisation enthalpy generally decreases; electronegativity also tends to decrease, while metallic character tends to increase. The precise property asked about is stated in the question.",
             "marking": "1 mark for each correctly explained trend."
           },
           {
@@ -878,14 +878,14 @@ export const papers = [
         "questions": [
           {
             "marks": 12,
-            "q": "CASE STUDY 1 — Period 3. Five elements have the following outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴ and E = 3s²3p⁵. (a) Give the period of all five. (b) Identify their groups. (c) State the block of each. (d) Arrange A to E in increasing atomic radius. (e) Which has the highest electronegativity? (f) Explain the main reason for the radius trend.",
-            "sol": "(a) All have highest n = 3, so Period 3. (b) A Group 1; B Group 2; C Group 13; D Group 16; E Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Across Period 3, radius generally decreases, so increasing radius is E < D < C < B < A. (e) E, the halogen chlorine, has the highest electronegativity among these. (f) Nuclear charge rises while electrons are added to the same main shell, so effective nuclear charge increases and the electron cloud contracts.",
+            "q": "CASE STUDY 1 — Period 5. Five elements have these outer configurations: A = 5s¹, B = 5s², C = 5s²5p¹, D = 5s²5p⁴, E = 5s²5p⁵. (a) Give their period. (b) Identify their groups. (c) State which are s-block and which are p-block. (d) Arrange them in increasing atomic radius. (e) Which listed element is most electronegative? (f) Explain the radius trend.",
+            "sol": "(a) All five have highest n = 5, so they are in Period 5. (b) A: Group 1; B: Group 2; C: Group 13; D: Group 16; E: Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Increasing atomic radius: I < Te < In < Sr < Rb. (e) I is the most electronegative among the five listed. (f) Across the period, nuclear charge rises while electrons enter the same principal shell; effective nuclear charge increases and contracts the electron cloud.",
             "marking": "2 marks for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d); 1 mark for (e); 3 marks for (f)."
           },
           {
             "marks": 12,
-            "q": "CASE STUDY 2 — Isoelectronic species. Consider S²⁻, Cl⁻, Ar, K⁺, Ca²⁺. (a) Define an isoelectronic series. (b) Show that the listed species have 18 electrons each. (c) Arrange them in decreasing radius. (d) Identify the species with the greatest nuclear charge. (e) Explain why it is the smallest. (f) State whether adding an electron to a neutral atom generally forms a larger or smaller species.",
-            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Count the electrons in each ion/atom: each has 18. (c) Decreasing radius is Ca²⁺ > K⁺ > Ar > Cl⁻ > S²⁻ because nuclear charge increases through the series. (d) The final species, Ca²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) Adding an electron generally forms a larger anion because electron–electron repulsion increases.",
+            "q": "CASE STUDY 2 — Isoelectronic species. Consider S²⁻, Cl⁻, Ar, K⁺, Ca²⁺. (a) Define an isoelectronic series. (b) State the number of electrons in each species. (c) Arrange them in decreasing radius. (d) Identify the species with greatest nuclear charge. (e) Explain why it is smallest. (f) Is an anion generally larger or smaller than its parent atom?",
+            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Each listed species has 18 electrons. (c) Decreasing radius: S²⁻ > Cl⁻ > Ar > K⁺ > Ca²⁺ because nuclear charge increases through the series. (d) The final species, Ca²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) An anion is generally larger than its parent atom because adding an electron increases electron–electron repulsion.",
             "marking": "2 marks for (a)–(b); 3 marks for (c); 1 mark for (d); 3 marks for (e); 3 marks for (f)."
           }
         ]
@@ -915,14 +915,14 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "How many vertical groups are present in the modern periodic table?",
-            "sol": "There are 18 vertical groups.",
+            "q": "How many groups are there in the current periodic table arrangement?",
+            "sol": "The modern periodic table contains 18 groups.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "What is the basis of the modern periodic law for the element polonium?",
-            "sol": "The periodicity of properties is related to atomic number, not atomic mass.",
+            "q": "Which nuclear count is used as the ordering key in the modern periodic table?",
+            "sol": "The elements are arranged in increasing atomic number (proton number).",
             "marking": "1 mark."
           },
           {
@@ -933,26 +933,26 @@ export const papers = [
           },
           {
             "marks": 1,
-            "q": "Which has the larger atomic radius in Group 16: the element near the top or the element near the bottom?",
-            "sol": "The element lower in the group is generally larger because it has an additional occupied electron shell.",
+            "q": "For Group 16, which member is generally larger: one near the top or one near the bottom?",
+            "sol": "The member lower in the group is generally larger because each step down adds an occupied electron shell.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "Between nitrogen and phosphorus, which has the more negative first electron-gain enthalpy in the usual halogen comparison?",
-            "sol": "For the halogen comparison, chlorine has a more negative first electron-gain enthalpy than fluorine; the compact 2p shell of fluorine increases repulsion for the incoming electron.",
+            "q": "Between nitrogen and phosphorus, which has the more negative first electron-gain enthalpy?",
+            "sol": "Phosphorus has the more negative first electron-gain enthalpy; nitrogen's half-filled 2p³ arrangement makes electron addition less favourable.",
             "marking": "1 mark for chlorine and the comparison."
           },
           {
             "marks": 1,
-            "q": "Name the block containing the lanthanoids and actinoids.",
-            "sol": "They are the f-block elements.",
+            "q": "Progressive filling of f orbitals identifies which block?",
+            "sol": "They are the f-block elements; their differentiating electrons enter f subshells.",
             "marking": "1 mark."
           },
           {
             "marks": 1,
-            "q": "State whether electronegativity describes an isolated gaseous atom or an atom in a chemical bond.",
-            "sol": "It describes an atom's attraction for a shared electron pair in a chemical bond.",
+            "q": "What does an electronegativity value express about an atom in a molecule?",
+            "sol": "Electronegativity describes an atom's relative attraction for a shared electron pair in a chemical bond; it is not defined for an isolated gaseous atom.",
             "marking": "1 mark."
           },
           {
@@ -969,26 +969,26 @@ export const papers = [
         "questions": [
           {
             "marks": 2,
-            "q": "Distinguish Mendeleev's periodic law from the modern periodic law.",
-            "sol": "Mendeleev related periodic properties mainly to atomic mass. The modern periodic law relates them to atomic number, which is the basis of the present table.",
+            "q": "What improvement did Moseley's work bring to periodic classification?",
+            "sol": "Moseley showed that atomic number, rather than atomic mass, is the fundamental ordering quantity, resolving anomalies in the earlier table.",
             "marking": "1 mark for each law."
           },
           {
             "marks": 2,
             "q": "An element has outer configuration 6s²6p⁴. State its period and, where applicable, its group.",
-            "sol": "The highest n is 6, so Period 6. It has 8 valence electrons, so it is in Group 16.",
+            "sol": "The highest n is 6, so Period 6. The valence-shell electron count is 6, placing the element in Group 16.",
             "marking": "1 mark for period; 1 mark for group."
           },
           {
             "marks": 2,
-            "q": "Arrange the isoelectronic species Te²⁻, I⁻, Xe, Cs⁺, Ba²⁺ in decreasing order of ionic/atomic radius.",
-            "sol": "They are isoelectronic (each has 54 electrons). Radius decreases as nuclear charge increases; therefore the order is Ba²⁺ > Cs⁺ > Xe > I⁻ > Te²⁻.",
+            "q": "Arrange the isoelectronic species Te²⁻, I⁻, Xe, Cs⁺, Ba²⁺ in decreasing order of radius.",
+            "sol": "All listed species are isoelectronic, each having 54 electrons. The first species has the smallest nuclear charge and largest radius; radius decreases as nuclear charge increases. Decreasing order: Te²⁻ > I⁻ > Xe > Cs⁺ > Ba²⁺.",
             "marking": "1 mark for identifying isoelectronic species; 1 mark for correct order."
           },
           {
             "marks": 2,
-            "q": "Explain the first-ionisation-enthalpy exception for Be and B.",
-            "sol": "Be has a filled 2s subshell, while the first electron removed from B is in a higher-energy 2p subshell.",
+            "q": "Explain the first-ionisation-enthalpy exception for Zn and Ga.",
+            "sol": "Zn has a filled 3d¹⁰ subshell and a 4s² outer configuration. Ga's first electron removed is a higher-energy 4p electron, so Ga's first ionisation enthalpy is lower.",
             "marking": "1 mark for configurations/subshells; 1 mark for the consequence."
           },
           {
@@ -1006,13 +1006,13 @@ export const papers = [
           {
             "marks": 3,
             "q": "Locate an element with configuration [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴: give its period, group and block.",
-            "sol": "The highest occupied n is 6. Its differentiating electron enters the p subshell, and the configuration places it in Group 16. Thus it is Period 6, Group 16, p-block.",
+            "sol": "The highest occupied n is 6. The differentiating electron enters the p subshell. The configuration places it in Group 16; its outer-shell valence electron count is 6. Thus it is Period 6, Group 16, p-block.",
             "marking": "1 mark for period; 1 mark for group; 1 mark for block."
           },
           {
             "marks": 3,
             "q": "For the isoelectronic series Te²⁻, I⁻, Xe, Cs⁺, Ba²⁺, explain why the radius changes in the order you gave.",
-            "sol": "Every species has 54 electrons, but their nuclear charges rise from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in that direction. The largest is Te²⁻ and the smallest is Ba²⁺.",
+            "sol": "Every species has 54 electrons, but nuclear charge increases from the first to the last listed species. The same electron cloud is pulled more strongly as proton number rises, so radius decreases in the listed direction: Te²⁻ > I⁻ > Xe > Cs⁺ > Ba²⁺.",
             "marking": "1 mark for equal electron count; 1 mark for nuclear-charge reasoning; 1 mark for conclusion."
           },
           {
@@ -1029,14 +1029,14 @@ export const papers = [
           },
           {
             "marks": 3,
-            "q": "Compare the first ionisation enthalpies of Be and B. Explain the direction of the exception.",
-            "sol": "Be has a filled 2s subshell, while the first electron removed from B is in a higher-energy 2p subshell.",
+            "q": "Compare the first ionisation enthalpies of Zn and Ga. Explain the direction of the exception.",
+            "sol": "Zn has a filled 3d¹⁰ subshell and a 4s² outer configuration. Ga's first electron removed is a higher-energy 4p electron, so Ga's first ionisation enthalpy is lower.",
             "marking": "1 mark for correct comparison; 2 marks for subshell/pairing explanation."
           },
           {
             "marks": 3,
-            "q": "An element has configuration [Ne] 3s²3p¹. Identify its period, group, block and element.",
-            "sol": "The highest n is 3 (Period 3); it has three valence electrons, so Group 13; the last electron enters p, so p-block. The element is aluminium (Al), Z = 13.",
+            "q": "An element has configuration [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵. Identify its period, group, block and element.",
+            "sol": "The highest n is 6 (Period 6); it has seven outer-shell electrons, so Group 17; the last electron enters p, so p-block. The element is astatine (At), Z = 85.",
             "marking": "1 mark each for period/group/block and identification."
           }
         ]
@@ -1047,20 +1047,20 @@ export const papers = [
         "questions": [
           {
             "marks": 5,
-            "q": "Describe the development from early periodic classification to the modern periodic table. Include Dobereiner, Newlands, Mendeleev and the modern law.",
-            "sol": "Dobereiner grouped some similar elements in triads and noticed an approximate middle-mass relationship. Newlands arranged elements by increasing atomic mass and proposed the law of octaves, which worked mainly for lighter elements. Mendeleev arranged elements largely by atomic mass, grouped similar chemistry and left gaps for undiscovered elements, predicting their properties. Moseley's work showed atomic number is fundamental; the modern table is arranged by increasing atomic number and follows the modern periodic law.",
+            "q": "Outline the key ideas that led from early classifications to the modern periodic law.",
+            "sol": "Dobereiner noticed triads; Newlands proposed octaves; Mendeleev arranged elements mainly by atomic mass and predicted missing elements; Moseley established atomic number as the correct basis, leading to the modern periodic law.",
             "marking": "1 mark each for the four stages and the correct modern basis."
           },
           {
             "marks": 5,
-            "q": "Explain the broad periodic trends in atomic radius, first ionisation enthalpy and electronegativity across a period and down a group.",
-            "sol": "Across a period, atomic radius generally decreases while first ionisation enthalpy and electronegativity generally increase because effective nuclear charge rises and the valence shell is not replaced. Down a group, radius generally increases because a new shell is added; first ionisation enthalpy and electronegativity generally decrease because the valence electrons are farther away and more shielded. These are broad trends with known exceptions.",
+            "q": "Summarise the broad changes in atomic radius and electron attraction across Period 6.",
+            "sol": "Across a period, atomic radius generally decreases and electronegativity generally increases as effective nuclear charge rises, though the detailed values depend on subshell filling and shielding.",
             "marking": "2 marks for across; 2 marks for down; 1 mark for qualification."
           },
           {
             "marks": 5,
             "q": "An element has configuration [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴. Determine its period, group, block and the number of valence electrons.",
-            "sol": "The highest principal quantum number is 6. Its differentiating electron enters the p subshell. The configuration places it in Group 16; its outer-shell valence electron count is 8.",
+            "sol": "The highest principal quantum number is 6. Its differentiating electron enters the p subshell. The configuration places it in Group 16; the valence-shell electron count is 6.",
             "marking": "1 mark each for period, group, block, valence count and reasoning."
           },
           {
@@ -1083,8 +1083,8 @@ export const papers = [
           },
           {
             "marks": 6,
-            "q": "Compare the following properties for an element moving from the top to the bottom of a group: atomic radius, shielding, first ionisation enthalpy, electronegativity, and metallic character.",
-            "sol": "Atomic radius increases because each step adds a principal shell. Shielding generally increases because more inner electrons are present. First ionisation enthalpy generally decreases because the outer electron is farther from the nucleus and more shielded. Electronegativity generally decreases. Metallic character generally increases as electron loss becomes easier.",
+            "q": "Compare the trends in atomic radius, shielding and metallic character down Group 15.",
+            "sol": "Down the group, atomic radius and shielding generally increase because new principal shells are added. The outer electron is farther from the nucleus, so first ionisation enthalpy generally decreases; electronegativity also tends to decrease, while metallic character tends to increase. The precise property asked about is stated in the question.",
             "marking": "1 mark for each correctly explained trend."
           },
           {
@@ -1101,14 +1101,14 @@ export const papers = [
         "questions": [
           {
             "marks": 12,
-            "q": "CASE STUDY 1 — Period 3. Five elements have the following outer configurations: A = 3s¹, B = 3s², C = 3s²3p¹, D = 3s²3p⁴ and E = 3s²3p⁵. (a) Give the period of all five. (b) Identify their groups. (c) State the block of each. (d) Arrange A to E in increasing atomic radius. (e) Which has the highest electronegativity? (f) Explain the main reason for the radius trend.",
-            "sol": "(a) All have highest n = 3, so Period 3. (b) A Group 1; B Group 2; C Group 13; D Group 16; E Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Across Period 3, radius generally decreases, so increasing radius is E < D < C < B < A. (e) E, the halogen chlorine, has the highest electronegativity among these. (f) Nuclear charge rises while electrons are added to the same main shell, so effective nuclear charge increases and the electron cloud contracts.",
+            "q": "CASE STUDY 1 — Period 6. Five elements have these outer configurations: A = 6s¹, B = 6s², C = 6s²6p¹, D = 6s²6p⁴, E = 6s²6p⁵. (a) Give their period. (b) Identify their groups. (c) State which are s-block and which are p-block. (d) Arrange them in increasing atomic radius. (e) Which listed element is most electronegative? (f) Explain the radius trend.",
+            "sol": "(a) All five have highest n = 6, so they are in Period 6. (b) A: Group 1; B: Group 2; C: Group 13; D: Group 16; E: Group 17. (c) A and B are s-block; C, D and E are p-block. (d) Increasing atomic radius: At < Po < Tl < Ba < Cs. (e) At is the most electronegative among the five listed. (f) Across the period, nuclear charge rises while electrons enter the same principal shell; effective nuclear charge increases and contracts the electron cloud.",
             "marking": "2 marks for (a); 3 marks for (b); 1 mark for (c); 2 marks for (d); 1 mark for (e); 3 marks for (f)."
           },
           {
             "marks": 12,
-            "q": "CASE STUDY 2 — Isoelectronic species. Consider Te²⁻, I⁻, Xe, Cs⁺, Ba²⁺. (a) Define an isoelectronic series. (b) Show that the listed species have 54 electrons each. (c) Arrange them in decreasing radius. (d) Identify the species with the greatest nuclear charge. (e) Explain why it is the smallest. (f) State whether adding an electron to a neutral atom generally forms a larger or smaller species.",
-            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Count the electrons in each ion/atom: each has 54. (c) Decreasing radius is Ba²⁺ > Cs⁺ > Xe > I⁻ > Te²⁻ because nuclear charge increases through the series. (d) The final species, Ba²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) Adding an electron generally forms a larger anion because electron–electron repulsion increases.",
+            "q": "CASE STUDY 2 — Isoelectronic species. Consider Te²⁻, I⁻, Xe, Cs⁺, Ba²⁺. (a) Define an isoelectronic series. (b) State the number of electrons in each species. (c) Arrange them in decreasing radius. (d) Identify the species with greatest nuclear charge. (e) Explain why it is smallest. (f) Is an anion generally larger or smaller than its parent atom?",
+            "sol": "(a) Species with the same number of electrons are isoelectronic. (b) Each listed species has 54 electrons. (c) Decreasing radius: Te²⁻ > I⁻ > Xe > Cs⁺ > Ba²⁺ because nuclear charge increases through the series. (d) The final species, Ba²⁺, has the greatest nuclear charge. (e) It attracts the same electron cloud most strongly, giving the smallest radius. (f) An anion is generally larger than its parent atom because adding an electron increases electron–electron repulsion.",
             "marking": "2 marks for (a)–(b); 3 marks for (c); 1 mark for (d); 3 marks for (e); 3 marks for (f)."
           }
         ]

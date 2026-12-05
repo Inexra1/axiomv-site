@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AxiomV | Your Knowledge. Your Foundation. Your Future.</title>
+<meta name="description" content="AxiomV is an independent, free Class 11 learning initiative for Physics, Chemistry and Mathematics, with separate NCERT, CBSE and ISC tracks.">
+<meta name="theme-color" content="#071426">
+<meta property="og:title" content="AxiomV | Build the foundation everything else stands on.">
+<meta property="og:description" content="Free, foundation-first Class 11 Physics, Chemistry and Maths for NCERT, CBSE and ISC students.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071426'/%3E%3Cpath d='M14 47 L32 14 L50 47' fill='none' stroke='%23168BFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M21 34 L32 52 L43 34' fill='none' stroke='%237657F6' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--navy:#071426;--ink:#10213A;--muted:#53647a;--blue:#168BFF;--blue-a:#0B6FD6;--violet:#7657F6;--chem:#0F9D76;--surface:#F7FAFF;--border:#dfe8f5;--shadow:0 16px 50px rgba(7,20,38,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--surface);line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #8fc8ff;outline-offset:4px}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;line-height:1.15;letter-spacing:-.03em}
+.container{width:min(1120px,calc(100% - 40px));margin:0 auto}
+.announce{padding:9px 20px;background:var(--navy);color:#dceaff;font-size:13px;text-align:center}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);border-bottom:1px solid var(--border)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:Sora,Inter,sans-serif;font-size:24px;font-weight:800}
+.brand svg{width:40px;height:40px}
+.brand span{color:var(--blue-a)}
+nav{display:flex;align-items:center;gap:24px}
+nav a{color:#34465d;font-size:14px;font-weight:600;text-decoration:none}
+nav a:hover{color:var(--blue-a)}
+.btn{min-height:46px;display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border:1px solid transparent;border-radius:11px;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--blue-a);color:#fff}
+.btn-secondary{background:#fff;color:var(--ink);border-color:var(--border)}
+.hero{padding:88px 0 80px;background:radial-gradient(circle at 88% 5%,rgba(118,87,246,.12),transparent 28%),radial-gradient(circle at 12% 75%,rgba(22,139,255,.10),transparent 32%),#fff}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{display:inline-block;padding:7px 12px;background:#eaf4ff;color:#164b7c;border:1px solid #d1e8ff;border-radius:999px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+h1{margin:22px 0;color:var(--navy);font-size:clamp(36px,5.6vw,62px)}
+h1 .hl{color:var(--blue-a)}
+.hero-copy>p{max-width:600px;color:var(--muted);font-size:18px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.note{margin-top:18px;color:#65768b;font-size:13px}
+.card-dark{padding:32px;background:var(--navy);color:#fff;border-radius:24px;box-shadow:var(--shadow)}
+.card-dark .small{color:#90caff;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.card-dark h2{margin:12px 0 22px;font-size:26px}
+.step{display:grid;grid-template-columns:34px 1fr;gap:14px;padding:15px 0;border-top:1px solid #1c344e}
+.num{width:30px;height:30px;display:grid;place-items:center;background:#102942;color:#8bc6ff;border-radius:8px;font-size:13px;font-weight:700}
+.step strong{display:block;font-size:15px}
+.step p{color:#b8c8db;font-size:14px}
+section.block{padding:72px 0}
+.head{max-width:700px;margin-bottom:30px}
+.label{color:var(--blue-a);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.12em}
+.head h2{margin:8px 0 12px;color:var(--navy);font-size:clamp(28px,4vw,40px)}
+.head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:26px;background:#fff;border:1px solid var(--border);border-radius:17px}
+.track{border-top:4px solid var(--blue)}
+.track:nth-child(2){border-top-color:var(--chem)}
+.track:nth-child(3){border-top-color:var(--violet)}
+.card h3{margin-bottom:10px;color:var(--navy);font-size:20px}
+.card p{color:var(--muted);font-size:15px}
+.status{display:inline-block;margin-top:16px;padding:4px 9px;background:#f1f5fa;color:#44566d;border-radius:6px;font-size:12px;font-weight:600}
+.quote{padding:46px;color:#fff;background:linear-gradient(125deg,#071426 0%,#123662 62%,#4e3c9c 130%);border-radius:23px;box-shadow:var(--shadow)}
+.quote .qlabel{color:#a9d3ff;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+blockquote{max-width:900px;margin:18px 0 20px;font-family:Sora,Inter,sans-serif;font-size:clamp(22px,3.2vw,32px);font-weight:600;line-height:1.4}
+.qmeta{color:#bcd0e6;font-size:13px}
+.qactions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.qactions .btn{min-height:40px;padding:9px 14px;color:#fff;background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.25)}
+#feedback{align-self:center;color:#d9e7f7;font-size:13px}
+.icon{width:40px;height:40px;display:grid;place-items:center;margin-bottom:16px;background:#eaf4ff;color:var(--blue-a);border-radius:10px;font-weight:800}
+.promise{padding:72px 0;background:var(--navy);color:#fff}
+.promise-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.promise h2{margin:14px 0 16px;font-size:clamp(28px,4vw,40px)}
+.promise p{color:#bdcde0}
+.tagline{margin-top:20px;color:#8fc8ff!important;font-weight:600}
+.checks{display:grid;gap:12px;list-style:none}
+.checks li{padding:14px 16px;background:#0d2039;color:#d7e4f1;border:1px solid #1b3755;border-radius:11px;font-size:14px}
+.checks li::before{content:"\2713";margin-right:10px;color:#65b2ff;font-weight:800}
+footer{padding:34px 0;background:#fff;color:#52647a;border-top:1px solid var(--border);font-size:13px}
+footer p+p{margin-top:12px}
+footer a{color:var(--blue-a)}
+@media(max-width:850px){nav a:not(.btn){display:none}.hero-grid,.promise-grid,.grid{grid-template-columns:1fr;gap:28px}.hero{padding:60px 0}}
+@media(max-width:520px){.container{width:calc(100% - 28px)}.brand{font-size:21px}.brand svg{width:34px;height:34px}nav .btn{min-height:38px;padding:8px 12px;font-size:12px}.actions{display:grid}.card-dark,.quote{padding:26px}}
+</style>
+</head>
+<body>
+<div class="announce">AxiomV is being built. Study resources will always be free and available without registration.</div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#top" aria-label="AxiomV home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#168BFF"/><stop offset="1" stop-color="#7657F6"/></linearGradient></defs>
+        <rect width="64" height="64" rx="14" fill="#071426"/>
+        <path d="M14 47 L32 14 L50 47" fill="none" stroke="#168BFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M21 34 L32 52 L43 34" fill="none" stroke="url(#lg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="32" cy="6.5" r="2.5" fill="#fff"/>
+      </svg>
+      Axiom<span>V</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#tracks">Learning tracks</a>
+      <a href="#vision">What we're building</a>
+      <a href="#about">About</a>
+      <a class="btn btn-primary" href="#vision">Our vision</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Independent · Free · Foundation-first</div>
+        <h1>Build the foundation <span class="hl">everything else stands on.</span></h1>
+        <p>AxiomV is a new Class 11 learning initiative for Physics, Chemistry and Mathematics, with clearly separated resources for NCERT, CBSE and ISC students.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#tracks">Explore AxiomV</a>
+          <a class="btn btn-secondary" href="#about">Read our promise</a>
+        </div>
+        <p class="note">Launch website. Full notes, papers and learning tools are in development.</p>
+      </div>
+      <aside class="card-dark" aria-label="The AxiomV approach">
+        <div class="small">The AxiomV approach</div>
+        <h2>Understanding before memorisation.</h2>
+        <div class="step"><div class="num">01</div><div><strong>Begin with the idea</strong><p>Build intuition and define every important term clearly.</p></div></div>
+        <div class="step"><div class="num">02</div><div><strong>Understand the method</strong><p>Learn formulas, derivations and solutions step by step.</p></div></div>
+        <div class="step"><div class="num">03</div><div><strong>Grow through practice</strong><p>Apply your understanding with structured, reviewed questions.</p></div></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="block" id="tracks">
+    <div class="container">
+      <div class="head">
+        <div class="label">Your curriculum, clearly organised</div>
+        <h2>Three subjects. Separate learning tracks.</h2>
+        <p>Every resource will clearly identify its board, subject and chapter. Shared topics are never used to mix syllabuses.</p>
+      </div>
+      <div class="grid">
+        <article class="card track"><h3>NCERT Track</h3><p>Foundation-first explanations and original exercise guidance, chapter by chapter, for the Class 11 NCERT textbooks.</p><span class="status">Resources in development</span></article>
+        <article class="card track"><h3>CBSE Track</h3><p>Class 11 Physics, Chemistry and Mathematics organised around the CBSE syllabus.</p><span class="status">Resources in development</span></article>
+        <article class="card track"><h3>ISC Track</h3><p>A separately reviewed collection built against the CISCE syllabus, never copied from another board's material.</p><span class="status">Resources in development</span></article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:72px" aria-labelledby="thought-title">
+    <div class="container">
+      <div class="quote">
+        <div class="qlabel" id="thought-title">A Thought for Today</div>
+        <blockquote id="daily-quote">"Build your understanding one idea at a time; a strong foundation makes every future challenge easier to face."</blockquote>
+        <div class="qmeta"><span id="ist-date"></span> · AxiomV founding quote · Daily AI edition coming soon</div>
+        <div class="qactions">
+          <button class="btn" id="copy-quote" type="button">Copy thought</button>
+          <button class="btn" id="share-quote" type="button">Share</button>
+          <span id="feedback" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="vision" style="padding-top:0">
+    <div class="container">
+      <div class="head">
+        <div class="label">The road ahead</div>
+        <h2>A complete study platform, not answer dumps.</h2>
+        <p>These are the features being built. They are not presented as available until they have been built and reviewed.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><div class="icon" aria-hidden="true">A</div><h3>AxiomV Learn</h3><p>Original topic-wise notes, definitions, derivations, solved examples, diagrams, formula sheets and revision notes.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">V</div><h3>The V-Series</h3><p>Five 100-mark papers per chapter: Foundations, Applications, Numericals, Advanced and Mastery, with answer keys and full solutions.</p></article>
+        <article class="card"><div class="icon" aria-hidden="true">AI</div><h3>AxiomV AI Tutor</h3><p>A step-by-step study companion for hints, explanations and extra practice, always clearly labelled as AI.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise" id="about">
+    <div class="container promise-grid">
+      <div>
+        <div class="eyebrow">Our mission</div>
+        <h2>High-quality education should not depend on a student's income.</h2>
+        <p>AxiomV exists to make high-quality Class 11 education accessible to everyone, completely free. We value careful explanations, honest corrections and respect for every learner.</p>
+        <p class="tagline">Your Knowledge. Your Foundation. Your Future.</p>
+      </div>
+      <ul class="checks">
+        <li>No paywall for study resources</li>
+        <li>No registration required to read or download</li>
+        <li>No claims of official board affiliation</li>
+        <li>Original explanations, not copied textbooks</li>
+        <li>Open corrections and content review</li>
+        <li>No promises of guaranteed ranks or marks</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>AxiomV</strong> · Independent Class 11 education initiative</p>
+    <p>AxiomV is an independent educational platform. It is not affiliated with, endorsed by or connected to NCERT, CBSE, CISCE or any government body. Board names are used only to identify the syllabus. All explanations, notes, questions and solutions are original AxiomV content. Official NCERT textbooks are available from the <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener noreferrer">NCERT textbook portal</a>.</p>
+    <p>&copy; <span id="year"></span> AxiomV. Free for every student, not for sale.</p>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("ist-date").textContent = new Intl.DateTimeFormat("en-IN", {
+  timeZone: "Asia/Kolkata", day: "numeric", month: "long", year: "numeric"
+}).format(new Date());
+
+var quote = document.getElementById("daily-quote").textContent.replace(/\s+/g, " ").trim();
+var feedback = document.getElementById("feedback");
+function show(msg) {
+  feedback.textContent = msg;
+  setTimeout(function () { feedback.textContent = ""; }, 3000);
+}
+
+document.getElementById("copy-quote").addEventListener("click", function () {
+  var text = quote + " - AxiomV";
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(function () { show("Copied."); }, fallback);
+  } else { fallback(); }
+  function fallback() {
+    var t = document.createElement("textarea");
+    t.value = text; t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); show("Copied."); } catch (e) { show("Copy failed. Select the text manually."); }
+    t.remove();
+  }
+});
+
+document.getElementById("share-quote").addEventListener("click", function () {
+  if (navigator.share) {
+    navigator.share({ title: "A Thought from AxiomV", text: quote + " - AxiomV", url: location.href })
+      .catch(function (e) { if (e.name !== "AbortError") show("Sharing unavailable. Use Copy thought."); });
+  } else {
+    show("Use Copy thought to share it.");
+  }
+});
+</script>
+</body>
+</html>

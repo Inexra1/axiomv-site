@@ -1,4 +1,4 @@
-/* AxiomV original chapter directory metadata. Check the current board syllabus before relying on chapter inclusion. */
+/* AxiomV chapter metadata. Topic maps are a navigation aid; check the linked current-session syllabus before exam preparation. */
 window.AXIOMV_CHAPTERS=[
   {
     "id": "physics-01",
@@ -6,20 +6,44 @@ window.AXIOMV_CHAPTERS=[
     "num": "01",
     "title": "Units and Measurements",
     "path": "physics/units-and-measurements.html",
-    "focus": "Measurement, SI units, errors, significant figures and dimensional analysis.",
+    "focus": "SI units, significant figures, dimensions, dimensional analysis and measurement uncertainty; instrument skills are labelled separately where relevant.",
     "lessons": [
       "Physical quantities and SI base units",
-      "Least count and measuring instruments",
-      "Accuracy, precision and error propagation",
-      "Significant figures and rounding",
-      "Dimensions, dimensional formulae and dimensional analysis"
+      "International systems of units and SI conventions",
+      "Significant figures and scientific notation",
+      "Dimensions and dimensional formulae",
+      "Dimensional analysis and applications",
+      "Uncertainty in measurement (CBSE syllabus link)"
     ],
     "keywords": [
       "speed",
       "density",
       "force",
-      "pressure"
-    ]
+      "pressure",
+      "physical",
+      "quantities",
+      "and",
+      "base",
+      "units",
+      "international",
+      "systems",
+      "conventions",
+      "significant",
+      "figures",
+      "scientific",
+      "notation",
+      "dimensions",
+      "dimensional",
+      "formulae",
+      "analysis",
+      "applications",
+      "uncertainty",
+      "measurement",
+      "cbse",
+      "syllabus",
+      "link"
+    ],
+    "status": "notes"
   },
   {
     "id": "physics-02",
@@ -34,13 +58,36 @@ window.AXIOMV_CHAPTERS=[
       "Uniform and non-uniform acceleration",
       "Position-time and velocity-time graphs",
       "Equations of uniformly accelerated motion",
-      "Relative velocity in one dimension"
+      "Calculus as a language for describing motion (introductory differentiation and integration)"
     ],
     "keywords": [
       "velocity",
       "acceleration",
-      "displacement"
-    ]
+      "displacement",
+      "position",
+      "path",
+      "length",
+      "and",
+      "average",
+      "instantaneous",
+      "speed",
+      "uniform",
+      "non",
+      "time",
+      "graphs",
+      "equations",
+      "uniformly",
+      "accelerated",
+      "motion",
+      "calculus",
+      "language",
+      "for",
+      "describing",
+      "introductory",
+      "differentiation",
+      "integration"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-03",
@@ -54,13 +101,29 @@ window.AXIOMV_CHAPTERS=[
       "Vector addition and resolution",
       "Motion in two dimensions",
       "Projectile motion",
-      "Uniform circular motion"
+      "Uniform circular motion",
+      "Scalar (dot) product and vector (cross) product"
     ],
     "keywords": [
       "vectors",
       "projectile",
-      "circular motion"
-    ]
+      "circular motion",
+      "scalars",
+      "and",
+      "vector",
+      "addition",
+      "resolution",
+      "motion",
+      "two",
+      "dimensions",
+      "uniform",
+      "circular",
+      "scalar",
+      "dot",
+      "product",
+      "cross"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-04",
@@ -80,8 +143,20 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "force",
       "momentum",
-      "friction"
-    ]
+      "friction",
+      "and",
+      "inertia",
+      "newton",
+      "three",
+      "laws",
+      "impulse",
+      "free",
+      "body",
+      "diagrams",
+      "its",
+      "applications"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-05",
@@ -96,13 +171,34 @@ window.AXIOMV_CHAPTERS=[
       "Kinetic and potential energy",
       "Conservation of mechanical energy",
       "Power",
-      "Collisions"
+      "Collisions",
+      "Potential energy of a spring",
+      "Motion in a vertical circle (where included in the prescribed syllabus)"
     ],
     "keywords": [
       "work",
       "energy",
-      "power"
-    ]
+      "power",
+      "constant",
+      "force",
+      "theorem",
+      "kinetic",
+      "and",
+      "potential",
+      "conservation",
+      "mechanical",
+      "collisions",
+      "spring",
+      "motion",
+      "vertical",
+      "circle",
+      "where",
+      "included",
+      "the",
+      "prescribed",
+      "syllabus"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-06",
@@ -117,13 +213,39 @@ window.AXIOMV_CHAPTERS=[
       "Torque and angular momentum",
       "Equilibrium of rigid bodies",
       "Moment of inertia",
-      "Rotational kinetic energy and rolling"
+      "Rotational kinetic energy and rolling",
+      "Radius of gyration",
+      "Vector product and comparison of translational and rotational motion"
     ],
     "keywords": [
       "centre of mass",
       "torque",
-      "moment of inertia"
-    ]
+      "moment of inertia",
+      "centre",
+      "mass",
+      "motion",
+      "system",
+      "particles",
+      "and",
+      "angular",
+      "momentum",
+      "equilibrium",
+      "rigid",
+      "bodies",
+      "moment",
+      "inertia",
+      "rotational",
+      "kinetic",
+      "energy",
+      "rolling",
+      "radius",
+      "gyration",
+      "vector",
+      "product",
+      "comparison",
+      "translational"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-07",
@@ -138,13 +260,37 @@ window.AXIOMV_CHAPTERS=[
       "Variation of g",
       "Gravitational potential and potential energy",
       "Satellites and orbital speed",
-      "Escape speed"
+      "Escape speed",
+      "Kepler's laws of planetary motion",
+      "Energy of an orbiting satellite"
     ],
     "keywords": [
       "gravitation",
       "orbital speed",
-      "escape speed"
-    ]
+      "escape speed",
+      "newton",
+      "law",
+      "gravitational",
+      "field",
+      "and",
+      "acceleration",
+      "due",
+      "gravity",
+      "variation",
+      "potential",
+      "energy",
+      "satellites",
+      "orbital",
+      "speed",
+      "escape",
+      "kepler",
+      "laws",
+      "planetary",
+      "motion",
+      "orbiting",
+      "satellite"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-08",
@@ -158,13 +304,30 @@ window.AXIOMV_CHAPTERS=[
       "Stress and strain",
       "Hooke's law",
       "Young's, bulk and shear moduli",
-      "Elastic potential energy"
+      "Elastic potential energy",
+      "Poisson's ratio",
+      "Stress–strain curve"
     ],
     "keywords": [
       "stress",
       "strain",
-      "Young's modulus"
-    ]
+      "Young's modulus",
+      "elastic",
+      "behaviour",
+      "and",
+      "hooke",
+      "law",
+      "young",
+      "bulk",
+      "shear",
+      "moduli",
+      "potential",
+      "energy",
+      "poisson",
+      "ratio",
+      "curve"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-09",
@@ -179,13 +342,47 @@ window.AXIOMV_CHAPTERS=[
       "Streamline and turbulent flow",
       "Continuity equation",
       "Bernoulli's principle",
-      "Viscosity and surface tension"
+      "Viscosity and surface tension",
+      "Stokes' law and terminal velocity",
+      "Critical velocity and Reynolds number",
+      "Torricelli's law and dynamic lift",
+      "Surface tension, angle of contact and excess pressure",
+      "Capillary rise"
     ],
     "keywords": [
       "pressure",
       "buoyancy",
-      "Bernoulli's principle"
-    ]
+      "Bernoulli's principle",
+      "and",
+      "pascal",
+      "law",
+      "archimedes",
+      "principle",
+      "streamline",
+      "turbulent",
+      "flow",
+      "continuity",
+      "equation",
+      "bernoulli",
+      "viscosity",
+      "surface",
+      "tension",
+      "stokes",
+      "terminal",
+      "velocity",
+      "critical",
+      "reynolds",
+      "number",
+      "torricelli",
+      "dynamic",
+      "lift",
+      "angle",
+      "contact",
+      "excess",
+      "capillary",
+      "rise"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-10",
@@ -199,13 +396,40 @@ window.AXIOMV_CHAPTERS=[
       "Thermal expansion",
       "Specific heat and calorimetry",
       "Change of state and latent heat",
-      "Conduction, convection and radiation"
+      "Conduction, convection and radiation",
+      "Anomalous expansion of water",
+      "Specific heat capacities Cp and Cv",
+      "Blackbody radiation and its laws (Wien and Stefan)",
+      "Newton's law of cooling"
     ],
     "keywords": [
       "temperature",
       "calorimetry",
-      "thermal expansion"
-    ]
+      "thermal expansion",
+      "and",
+      "heat",
+      "thermal",
+      "expansion",
+      "specific",
+      "change",
+      "state",
+      "latent",
+      "conduction",
+      "convection",
+      "radiation",
+      "anomalous",
+      "water",
+      "capacities",
+      "blackbody",
+      "its",
+      "laws",
+      "wien",
+      "stefan",
+      "newton",
+      "law",
+      "cooling"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-11",
@@ -220,13 +444,41 @@ window.AXIOMV_CHAPTERS=[
       "Thermodynamic processes",
       "Work done by a gas",
       "Specific heat capacities",
-      "Reversible and irreversible processes"
+      "Reversible and irreversible processes",
+      "Second law of thermodynamics",
+      "Carnot engine and its ideal efficiency"
     ],
     "keywords": [
       "first law",
       "internal energy",
-      "heat engine"
-    ]
+      "heat engine",
+      "thermal",
+      "equilibrium",
+      "and",
+      "zeroth",
+      "law",
+      "internal",
+      "energy",
+      "first",
+      "thermodynamic",
+      "processes",
+      "work",
+      "done",
+      "gas",
+      "specific",
+      "heat",
+      "capacities",
+      "reversible",
+      "irreversible",
+      "second",
+      "thermodynamics",
+      "carnot",
+      "engine",
+      "its",
+      "ideal",
+      "efficiency"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-12",
@@ -241,13 +493,43 @@ window.AXIOMV_CHAPTERS=[
       "Pressure exerted by an ideal gas",
       "Kinetic interpretation of temperature",
       "Degrees of freedom and equipartition",
-      "Specific heat of gases"
+      "Specific heat of gases",
+      "Mean free path",
+      "Avogadro constant and root-mean-square speed"
     ],
     "keywords": [
       "kinetic theory",
       "ideal gas",
-      "degrees of freedom"
-    ]
+      "degrees of freedom",
+      "molecular",
+      "nature",
+      "matter",
+      "assumptions",
+      "kinetic",
+      "theory",
+      "pressure",
+      "exerted",
+      "ideal",
+      "gas",
+      "interpretation",
+      "temperature",
+      "degrees",
+      "freedom",
+      "and",
+      "equipartition",
+      "specific",
+      "heat",
+      "gases",
+      "mean",
+      "free",
+      "path",
+      "avogadro",
+      "constant",
+      "root",
+      "square",
+      "speed"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-13",
@@ -261,13 +543,35 @@ window.AXIOMV_CHAPTERS=[
       "Simple harmonic motion",
       "Displacement, velocity and acceleration in SHM",
       "Energy in SHM",
-      "Simple pendulum"
+      "Simple pendulum",
+      "Phase in simple harmonic motion",
+      "SHM and uniform circular motion",
+      "Oscillations of a loaded spring"
     ],
     "keywords": [
       "SHM",
       "time period",
-      "simple pendulum"
-    ]
+      "simple pendulum",
+      "periodic",
+      "and",
+      "oscillatory",
+      "motion",
+      "simple",
+      "harmonic",
+      "displacement",
+      "velocity",
+      "acceleration",
+      "shm",
+      "energy",
+      "pendulum",
+      "phase",
+      "uniform",
+      "circular",
+      "oscillations",
+      "loaded",
+      "spring"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "physics-14",
@@ -281,13 +585,32 @@ window.AXIOMV_CHAPTERS=[
       "Wave speed and wave equation",
       "Superposition principle",
       "Standing waves in strings and pipes",
-      "Beats"
+      "Beats",
+      "Reflection of waves",
+      "Fundamental mode and harmonics"
     ],
     "keywords": [
       "wave speed",
       "superposition",
-      "standing waves"
-    ]
+      "standing waves",
+      "transverse",
+      "and",
+      "longitudinal",
+      "waves",
+      "wave",
+      "speed",
+      "equation",
+      "principle",
+      "standing",
+      "strings",
+      "pipes",
+      "beats",
+      "reflection",
+      "fundamental",
+      "mode",
+      "harmonics"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-01",
@@ -302,13 +625,42 @@ window.AXIOMV_CHAPTERS=[
       "Atomic and molecular masses",
       "Mole concept and Avogadro constant",
       "Empirical and molecular formulae",
-      "Stoichiometric calculations and limiting reagent"
+      "Stoichiometric calculations and limiting reagent",
+      "Dalton's atomic theory",
+      "Percentage composition and uncertainty in measurement"
     ],
     "keywords": [
       "mole concept",
       "molar mass",
-      "stoichiometry"
-    ]
+      "stoichiometry",
+      "nature",
+      "and",
+      "classification",
+      "matter",
+      "laws",
+      "chemical",
+      "combination",
+      "atomic",
+      "molecular",
+      "masses",
+      "mole",
+      "concept",
+      "avogadro",
+      "constant",
+      "empirical",
+      "formulae",
+      "stoichiometric",
+      "calculations",
+      "limiting",
+      "reagent",
+      "dalton",
+      "theory",
+      "percentage",
+      "composition",
+      "uncertainty",
+      "measurement"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-02",
@@ -328,8 +680,31 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "Bohr model",
       "quantum numbers",
-      "electronic configuration"
-    ]
+      "electronic configuration",
+      "subatomic",
+      "particles",
+      "and",
+      "atomic",
+      "models",
+      "electromagnetic",
+      "radiation",
+      "bohr",
+      "model",
+      "hydrogen",
+      "spectrum",
+      "broglie",
+      "relation",
+      "uncertainty",
+      "principle",
+      "orbitals",
+      "quantum",
+      "numbers",
+      "aufbau",
+      "pauli",
+      "hund",
+      "rules"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-03",
@@ -344,13 +719,44 @@ window.AXIOMV_CHAPTERS=[
       "Effective nuclear charge",
       "Atomic and ionic radii",
       "Ionisation enthalpy and electron gain enthalpy",
-      "Electronegativity and periodic trends"
+      "Electronegativity and periodic trends",
+      "Genesis of periodic classification",
+      "Nomenclature of elements with atomic number greater than 100"
     ],
     "keywords": [
       "periodic law",
       "atomic radius",
-      "ionisation enthalpy"
-    ]
+      "ionisation enthalpy",
+      "modern",
+      "periodic",
+      "law",
+      "structure",
+      "the",
+      "table",
+      "effective",
+      "nuclear",
+      "charge",
+      "atomic",
+      "and",
+      "ionic",
+      "radii",
+      "ionisation",
+      "enthalpy",
+      "electron",
+      "gain",
+      "electronegativity",
+      "trends",
+      "genesis",
+      "classification",
+      "nomenclature",
+      "elements",
+      "with",
+      "number",
+      "greater",
+      "than",
+      "100"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-04",
@@ -365,13 +771,39 @@ window.AXIOMV_CHAPTERS=[
       "Lewis structures and formal charge",
       "VSEPR theory and molecular shapes",
       "Valence bond theory and hybridisation",
-      "Molecular orbital theory and bond order"
+      "Molecular orbital theory and bond order",
+      "Bond parameters",
+      "Hydrogen bonding"
     ],
     "keywords": [
       "Lewis structure",
       "VSEPR",
-      "hybridisation"
-    ]
+      "hybridisation",
+      "kossel",
+      "lewis",
+      "approach",
+      "and",
+      "octet",
+      "rule",
+      "ionic",
+      "covalent",
+      "bonds",
+      "structures",
+      "formal",
+      "charge",
+      "vsepr",
+      "theory",
+      "molecular",
+      "shapes",
+      "valence",
+      "bond",
+      "orbital",
+      "order",
+      "parameters",
+      "hydrogen",
+      "bonding"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-05",
@@ -386,13 +818,39 @@ window.AXIOMV_CHAPTERS=[
       "Enthalpy changes and Hess's law",
       "Calorimetry",
       "Entropy and spontaneity",
-      "Gibbs energy"
+      "Gibbs energy",
+      "Reaction enthalpies: formation, combustion, atomisation, bond dissociation, solution and dilution"
     ],
     "keywords": [
       "enthalpy",
       "Hess's law",
-      "Gibbs energy"
-    ]
+      "Gibbs energy",
+      "system",
+      "surroundings",
+      "and",
+      "state",
+      "functions",
+      "first",
+      "law",
+      "internal",
+      "energy",
+      "changes",
+      "hess",
+      "calorimetry",
+      "entropy",
+      "spontaneity",
+      "gibbs",
+      "reaction",
+      "enthalpies",
+      "formation",
+      "combustion",
+      "atomisation",
+      "bond",
+      "dissociation",
+      "solution",
+      "dilution"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-06",
@@ -407,13 +865,43 @@ window.AXIOMV_CHAPTERS=[
       "Le Chatelier's principle",
       "Acid-base concepts and ionisation",
       "pH and buffer basics",
-      "Solubility product"
+      "Solubility product",
+      "Hydrolysis of salts",
+      "Common-ion effect",
+      "Henderson equation and buffer solutions"
     ],
     "keywords": [
       "equilibrium constant",
       "Le Chatelier",
-      "pH"
-    ]
+      "pH",
+      "dynamic",
+      "nature",
+      "equilibrium",
+      "law",
+      "mass",
+      "action",
+      "and",
+      "constants",
+      "chatelier",
+      "principle",
+      "acid",
+      "base",
+      "concepts",
+      "ionisation",
+      "buffer",
+      "basics",
+      "solubility",
+      "product",
+      "hydrolysis",
+      "salts",
+      "common",
+      "ion",
+      "effect",
+      "henderson",
+      "equation",
+      "solutions"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-07",
@@ -432,8 +920,24 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "oxidation number",
       "oxidising agent",
-      "redox balancing"
-    ]
+      "redox balancing",
+      "oxidation",
+      "and",
+      "reduction",
+      "number",
+      "rules",
+      "identifying",
+      "oxidising",
+      "reducing",
+      "agents",
+      "balancing",
+      "redox",
+      "equations",
+      "reactions",
+      "everyday",
+      "life"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-08",
@@ -448,13 +952,39 @@ window.AXIOMV_CHAPTERS=[
       "Isomerism",
       "Inductive, resonance and hyperconjugation effects",
       "Reaction intermediates and types of reactions",
-      "Purification and qualitative analysis"
+      "Purification and qualitative analysis",
+      "Classification of organic compounds",
+      "Quantitative elemental analysis"
     ],
     "keywords": [
       "IUPAC nomenclature",
       "isomerism",
-      "electronic effects"
-    ]
+      "electronic effects",
+      "tetravalency",
+      "and",
+      "shapes",
+      "carbon",
+      "compounds",
+      "structural",
+      "representation",
+      "nomenclature",
+      "inductive",
+      "resonance",
+      "hyperconjugation",
+      "effects",
+      "reaction",
+      "intermediates",
+      "types",
+      "reactions",
+      "purification",
+      "qualitative",
+      "analysis",
+      "classification",
+      "organic",
+      "quantitative",
+      "elemental"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "chemistry-09",
@@ -473,8 +1003,18 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "alkanes",
       "alkenes",
-      "benzene"
-    ]
+      "benzene",
+      "classification",
+      "and",
+      "nomenclature",
+      "preparation",
+      "reactions",
+      "addition",
+      "alkynes",
+      "acidity",
+      "aromaticity"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-01",
@@ -488,13 +1028,32 @@ window.AXIOMV_CHAPTERS=[
       "Subsets and power sets",
       "Intervals of real numbers",
       "Union, intersection and complement",
-      "Venn diagrams and set identities"
+      "Venn diagrams and set identities",
+      "Difference of sets",
+      "Properties of the complement"
     ],
     "keywords": [
       "union",
       "intersection",
-      "complement"
-    ]
+      "complement",
+      "representation",
+      "and",
+      "types",
+      "sets",
+      "subsets",
+      "power",
+      "intervals",
+      "real",
+      "numbers",
+      "venn",
+      "diagrams",
+      "set",
+      "identities",
+      "difference",
+      "properties",
+      "the"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-02",
@@ -507,14 +1066,25 @@ window.AXIOMV_CHAPTERS=[
       "Ordered pairs and Cartesian products",
       "Relations and their representations",
       "Domain, codomain and range",
-      "Types of functions",
-      "Composition and basic properties"
+      "Types of functions"
     ],
     "keywords": [
       "domain",
       "range",
-      "function"
-    ]
+      "function",
+      "ordered",
+      "pairs",
+      "and",
+      "cartesian",
+      "products",
+      "relations",
+      "their",
+      "representations",
+      "codomain",
+      "types",
+      "functions"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-03",
@@ -529,13 +1099,34 @@ window.AXIOMV_CHAPTERS=[
       "Standard values and identities",
       "Graphs of sine, cosine and tangent",
       "Compound-angle identities",
-      "Trigonometric equations"
+      "Multiple- and submultiple-angle identities (including double and triple angles)"
     ],
     "keywords": [
       "radian",
       "identities",
-      "trigonometric graphs"
-    ]
+      "trigonometric graphs",
+      "degree",
+      "and",
+      "measure",
+      "trigonometric",
+      "functions",
+      "signs",
+      "standard",
+      "values",
+      "graphs",
+      "sine",
+      "cosine",
+      "tangent",
+      "compound",
+      "angle",
+      "multiple",
+      "submultiple",
+      "including",
+      "double",
+      "triple",
+      "angles"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-04",
@@ -549,13 +1140,32 @@ window.AXIOMV_CHAPTERS=[
       "Algebra of complex numbers",
       "Conjugate and modulus",
       "Argand plane",
-      "Quadratic equations and nature of roots"
+      "Quadratic equations and nature of roots",
+      "Polar form and argument of a complex number"
     ],
     "keywords": [
       "complex number",
       "conjugate",
-      "discriminant"
-    ]
+      "discriminant",
+      "imaginary",
+      "unit",
+      "and",
+      "complex",
+      "numbers",
+      "algebra",
+      "modulus",
+      "argand",
+      "plane",
+      "quadratic",
+      "equations",
+      "nature",
+      "roots",
+      "polar",
+      "form",
+      "argument",
+      "number"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-05",
@@ -567,15 +1177,21 @@ window.AXIOMV_CHAPTERS=[
     "lessons": [
       "Number-line representation",
       "Solving linear inequalities",
-      "Compound inequalities",
-      "Inequalities in two variables",
-      "Graphical solution regions"
+      "Compound inequalities"
     ],
     "keywords": [
       "inequality",
       "number line",
-      "solution region"
-    ]
+      "solution region",
+      "number",
+      "line",
+      "representation",
+      "solving",
+      "linear",
+      "inequalities",
+      "compound"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-06",
@@ -594,8 +1210,19 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "factorial",
       "permutation",
-      "combination"
-    ]
+      "combination",
+      "fundamental",
+      "principle",
+      "counting",
+      "notation",
+      "permutations",
+      "combinations",
+      "applications",
+      "and",
+      "selection",
+      "problems"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-07",
@@ -614,8 +1241,24 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "binomial expansion",
       "general term",
-      "binomial coefficient"
-    ]
+      "binomial coefficient",
+      "pascal",
+      "triangle",
+      "and",
+      "patterns",
+      "binomial",
+      "theorem",
+      "for",
+      "positive",
+      "integer",
+      "index",
+      "general",
+      "term",
+      "middle",
+      "coefficients",
+      "applications"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-08",
@@ -635,8 +1278,20 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "AP",
       "GP",
-      "sum of series"
-    ]
+      "sum of series",
+      "sequences",
+      "and",
+      "series",
+      "arithmetic",
+      "progression",
+      "nth",
+      "term",
+      "sum",
+      "geometric",
+      "infinite",
+      "applications"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-09",
@@ -649,14 +1304,26 @@ window.AXIOMV_CHAPTERS=[
       "Slope and inclination",
       "Forms of equation of a line",
       "Angle between two lines",
-      "Distance of a point from a line",
-      "Intersection and family of lines"
+      "Distance of a point from a line"
     ],
     "keywords": [
       "slope",
       "point-slope form",
-      "distance formula"
-    ]
+      "distance formula",
+      "and",
+      "inclination",
+      "forms",
+      "equation",
+      "line",
+      "angle",
+      "between",
+      "two",
+      "lines",
+      "distance",
+      "point",
+      "from"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-10",
@@ -675,8 +1342,21 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "circle",
       "parabola",
-      "ellipse"
-    ]
+      "ellipse",
+      "and",
+      "standard",
+      "equation",
+      "focus",
+      "directrix",
+      "property",
+      "its",
+      "elements",
+      "hyperbola",
+      "latus",
+      "rectum",
+      "forms"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-11",
@@ -689,14 +1369,26 @@ window.AXIOMV_CHAPTERS=[
       "Coordinate axes and planes",
       "Coordinates of a point in space",
       "Distance formula in three dimensions",
-      "Section formula",
       "Applications"
     ],
     "keywords": [
       "3D coordinates",
       "distance formula",
-      "section formula"
-    ]
+      "section formula",
+      "coordinate",
+      "axes",
+      "and",
+      "planes",
+      "coordinates",
+      "point",
+      "space",
+      "distance",
+      "formula",
+      "three",
+      "dimensions",
+      "applications"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-12",
@@ -709,15 +1401,38 @@ window.AXIOMV_CHAPTERS=[
       "Intuitive idea of a limit",
       "Limits of algebraic functions",
       "Standard limit patterns",
-      "Continuity intuition",
       "Derivative as rate of change",
-      "Derivative from first principles"
+      "Derivative from first principles",
+      "Limits of trigonometric, exponential and logarithmic functions",
+      "Product and quotient rules for derivatives"
     ],
     "keywords": [
       "limit",
       "derivative",
-      "rate of change"
-    ]
+      "rate of change",
+      "intuitive",
+      "idea",
+      "limits",
+      "algebraic",
+      "functions",
+      "standard",
+      "patterns",
+      "rate",
+      "change",
+      "from",
+      "first",
+      "principles",
+      "trigonometric",
+      "exponential",
+      "and",
+      "logarithmic",
+      "product",
+      "quotient",
+      "rules",
+      "for",
+      "derivatives"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-13",
@@ -736,8 +1451,19 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "variance",
       "standard deviation",
-      "mean deviation"
-    ]
+      "mean deviation",
+      "range",
+      "and",
+      "mean",
+      "deviation",
+      "standard",
+      "grouped",
+      "ungrouped",
+      "data",
+      "comparing",
+      "sets"
+    ],
+    "status": "roadmap"
   },
   {
     "id": "mathematics-14",
@@ -756,7 +1482,21 @@ window.AXIOMV_CHAPTERS=[
     "keywords": [
       "sample space",
       "event",
-      "probability"
-    ]
+      "probability",
+      "random",
+      "experiments",
+      "and",
+      "outcomes",
+      "sample",
+      "spaces",
+      "events",
+      "types",
+      "axiomatic",
+      "classical",
+      "complementary",
+      "basic",
+      "results"
+    ],
+    "status": "roadmap"
   }
 ];

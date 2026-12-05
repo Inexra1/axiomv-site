@@ -95,9 +95,9 @@
     "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
   ],
   [
-    "Estimate ΔH for a reaction that breaks one C—H bond and one Cl—Cl bond, then forms two H—Cl bonds. Use 413, 243, 431 kJ mol⁻¹ respectively.",
-    "ΔH ≈ bonds broken − bonds formed = (413 + 243) − 2(431) = -206 kJ mol⁻¹. This is an estimate based on average bond enthalpies.",
-    "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
+    "For CH₄ + Cl₂ → CH₃Cl + HCl, estimate ΔH using average bond enthalpies C—H = 413, Cl—Cl = 243, C—Cl = 338 and H—Cl = 431 kJ mol⁻¹.",
+    "Bonds broken: one C—H and one Cl—Cl = 413 + 243 = 656 kJ mol⁻¹. Bonds formed: one C—Cl and one H—Cl = 338 + 431 = 769 kJ mol⁻¹. ΔH ≈ 656 − 769 = −113 kJ mol⁻¹. The negative estimate indicates an exothermic reaction.",
+    "1 mark for identifying bonds broken; 1 mark for bonds formed; 1 mark for the signed enthalpy estimate."
   ],
   [
     "Compare single, double and triple carbon–carbon bonds by bond order and expected bond length.",
@@ -110,13 +110,13 @@
     "2 marks for valid contributors; 2 marks for delocalisation/hybrid; 1 mark for equal bonds."
   ],
   [
-    "Compare the VSEPR shapes of XeF₄ and XeF₄; include the role of lone pairs.",
-    "For XeF₄, the central atom has 6 domains and 2 lone-pair domains, giving a square planar shape. XeF₄ has its own electron-domain arrangement: six domains with two lone pairs, square planar. Lone pairs occupy space and change the positions of bonded atoms.",
+    "Compare the VSEPR shapes of BF₃ and XeF₄, including their electron-domain counts.",
+    "BF₃ has three bonding domains and no lone pair on boron, giving a trigonal-planar shape. XeF₄ has six electron domains, including two lone pairs; its electron-domain arrangement is octahedral and its molecular shape is square planar.",
     "2 marks for first species; 2 marks for second; 1 mark for lone-pair effect."
   ],
   [
-    "Explain the hybridisation model used for XeF₄ and identify the geometry it predicts.",
-    "In the traditional Class XI model, the central atom in XeF₄ is described by sp³d² electron-domain arrangement with an octahedral domain geometry and square-planar molecular shape. Hybrid orbitals are directed combinations of atomic orbitals used to explain bonding directions.",
+    "Explain the traditional hybridisation model for BF₃ and state the geometry it predicts.",
+    "Boron in BF₃ is described by sp² hybridisation in the traditional Class XI model. Three sp² hybrid orbitals point in a trigonal-planar arrangement with bond angles close to 120°.",
     "2 marks for hybridisation; 2 marks for geometry; 1 mark for model description."
   ],
   [
@@ -140,8 +140,8 @@
     "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
   ],
   [
-    "CASE STUDY 1 — Bonding and shape. A laboratory model contains XeF₄ and XeF₄. (a) State the central-atom electron-domain count for each. (b) Give the electron-domain arrangement for each. (c) State the molecular shape of each. (d) Identify the traditional hybridisation label for each. (e) Explain how lone pairs alter the shape. (f) State whether symmetry alone is sufficient to decide molecular polarity.",
-    "(a) XeF₄: 6 domains; XeF₄: 6 domains. (b) XeF₄: octahedral; XeF₄: octahedral. (c) XeF₄: square planar; XeF₄: square planar. (d) XeF₄: sp³d²; XeF₄: sp³d². (e) Lone pairs repel more strongly than bonding pairs and change the atom positions, so the molecular shape can differ from electron-domain geometry. (f) No. Polarity depends on both bond dipoles and their vector sum in the actual geometry.",
+    "CASE STUDY 1 — Shape and bonding. Compare BF₃ and XeF₄. (a) Count electron domains around each central atom. (b) Give the electron-domain arrangements. (c) State each molecular shape. (d) Give the traditional hybridisation labels. (e) Explain the role of lone pairs. (f) State whether the two molecules are expected to have the same molecular polarity.",
+    "(a) BF₃ has three domains; XeF₄ has six. (b) BF₃ is trigonal planar; XeF₄ has octahedral electron-domain arrangement. (c) BF₃ is trigonal planar; XeF₄ is square planar. (d) BF₃ is sp²; XeF₄ is traditionally labelled sp³d². (e) XeF₄ has two lone pairs opposite one another in the octahedral arrangement; BF₃ has none on boron. (f) Both are symmetrical and have cancelling bond dipoles in the ideal geometry, so both are non-polar.",
     "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
   ],
   [

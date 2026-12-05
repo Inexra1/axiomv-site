@@ -4,7 +4,7 @@ export default {
   const url = new URL(request.url);
   if (url.pathname !== "/api/daily-quote") return new Response("Not found", {status:404});
   if (request.method !== "GET") return new Response("Method not allowed", {status:405});
-  const today = new Date().toISOString().slice(0,10);
+  const today = new Intl.DateTimeFormat("en-CA", {timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
   const cached = await env.QUOTES.get("quote:"+today, "json");
   if (cached) return Response.json(cached, {headers:{"Cache-Control":"public, max-age=300"}});
   const fallback = {date:today, quote:"Build your understanding one idea at a time; a strong foundation makes every future challenge easier to face.", author:"AxiomV"};

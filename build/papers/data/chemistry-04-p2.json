@@ -5,12 +5,12 @@
     "1 mark for the correct electron count."
   ],
   [
-    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "State the Lewis-structure bookkeeping equation for formal charge and identify its terms.",
     "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
     "1 mark for the correct expression."
   ],
   [
-    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "Which direction of orbital overlap gives a sigma bond?",
     "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
     "1 mark for head-on overlap along the axis."
   ],
@@ -20,12 +20,12 @@
     "1 mark for the correct molecular shape."
   ],
   [
-    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "How many pi components are present in a C≡C linkage?",
     "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
     "1 mark for two pi bonds."
   ],
   [
-    "State the molecular-orbital expression for bond order.",
+    "How is MO bond order calculated from the occupancy of bonding and antibonding levels?",
     "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
     "1 mark for the expression."
   ],
@@ -45,7 +45,7 @@
     "1 mark for the appropriate hybridisation label."
   ],
   [
-    "Identify the two essential participants in a conventional hydrogen bond.",
+    "Name the donor group and the electron-pair acceptor in hydrogen bonding.",
     "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
     "1 mark for donor and acceptor."
   ],
@@ -60,7 +60,7 @@
     "1 mark for electron-domain count; 1 mark for correct shape reasoning."
   ],
   [
-    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "How does axial overlap differ from lateral overlap when covalent bonds form?",
     "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
     "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
   ],
@@ -70,7 +70,7 @@
     "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
   ],
   [
-    "Differentiate intermolecular and intramolecular hydrogen bonding, using HF as an example of a hydrogen-bonding substance.",
+    "Explain the distinction between a hydrogen bond within one molecule and one joining separate HF molecules.",
     "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. HF can form intermolecular hydrogen bonds between its molecules.",
     "1 mark for each distinction."
   ],
@@ -80,12 +80,12 @@
     "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
   ],
   [
-    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "In one Lewis contributor of ozone, determine the formal charge on its central oxygen (V = 6, L = 2, B = 6).",
     "BO = ½(10 − 4) = 3. The bond order is 3.",
     "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
   ],
   [
-    "Determine the electron-domain arrangement, molecular shape and traditional hybridisation of SO₂.",
+    "A diatomic species contains 8 electrons in bonding MOs and 4 in antibonding MOs. Calculate its bond order.",
     "There are 3 electron domains. Their arrangement is trigonal planar. With 1 lone pairs, the molecular shape is bent; the traditional label is sp².",
     "1 mark for domains/arrangement; 1 mark for shape; 1 mark for hybridisation."
   ],
@@ -95,12 +95,12 @@
     "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
   ],
   [
-    "Estimate ΔH for a reaction that breaks one H—H bond and one Cl—Cl bond, then forms two H—Cl bonds. Use 436, 243, 431 kJ mol⁻¹ respectively.",
+    "Use average bond enthalpies H—H = 436, Br—Br = 193 and H—Br = 366 kJ mol⁻¹ to estimate ΔH when one H—H and one Br—Br bond are replaced by two H—Br bonds.",
     "ΔH ≈ bonds broken − bonds formed = (436 + 243) − 2(431) = -183 kJ mol⁻¹. This is an estimate based on average bond enthalpies.",
     "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
   ],
   [
-    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "How do the bond multiplicities of C—C, C=C and C≡C compare, and what happens to their lengths?",
     "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
     "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
   ],

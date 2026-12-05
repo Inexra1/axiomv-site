@@ -21,7 +21,7 @@ for (const file of htmlFiles) {
     if (!value || /^(?:https?:|mailto:|tel:|data:|javascript:|#|\/\/)/i.test(value)) continue;
     const pathname = decodeURIComponent(value.split(/[?#]/)[0]);
     if (!pathname) continue;
-    const target = path.resolve(path.dirname(file), pathname);
+    const target = pathname.startsWith("/") ? path.resolve(root, pathname.slice(1)) : path.resolve(path.dirname(file), pathname);
     if (!target.startsWith(root + path.sep) && target !== root) {
       errors.push(`${path.relative(root,file)}: path escapes public/: ${value}`);
     } else if (!fs.existsSync(target)) {

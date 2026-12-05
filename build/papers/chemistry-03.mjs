@@ -49,7 +49,7 @@ export const papers = [
             "marks": 1,
             "q": "Between fluorine and chlorine, which has the more negative first electron-gain enthalpy?",
             "sol": "Chlorine has the more negative first electron-gain enthalpy because the compact 2p shell of fluorine creates greater repulsion for the incoming electron.",
-            "marking": "1 mark for chlorine and the comparison."
+            "marking": "1 mark for the correct element and comparison."
           },
           {
             "marks": 1,
@@ -272,7 +272,7 @@ export const papers = [
             "marks": 1,
             "q": "Between chlorine and bromine, which has the more negative first electron-gain enthalpy?",
             "sol": "Chlorine has the more negative first electron-gain enthalpy in this pair.",
-            "marking": "1 mark for chlorine and the comparison."
+            "marking": "1 mark for the correct element and comparison."
           },
           {
             "marks": 1,
@@ -366,7 +366,7 @@ export const papers = [
           },
           {
             "marks": 3,
-            "q": "An element has configuration [Ne] 3s²3p⁵. Identify its period, group, block and element.",
+            "q": "Chlorine has the ground-state configuration [Ne] 3s²3p⁵. State its period, group, block and chemical symbol.",
             "sol": "The highest n is 3 (Period 3); it has seven valence electrons, so Group 17; the last electron enters p, so p-block. The element is chlorine (Cl), Z = 17.",
             "marking": "1 mark each for period/group/block and identification."
           }
@@ -495,7 +495,7 @@ export const papers = [
             "marks": 1,
             "q": "Between bromine and iodine, which has the more negative first electron-gain enthalpy?",
             "sol": "Bromine has the more negative first electron-gain enthalpy in this pair.",
-            "marking": "1 mark for chlorine and the comparison."
+            "marking": "1 mark for the correct element and comparison."
           },
           {
             "marks": 1,
@@ -718,7 +718,7 @@ export const papers = [
             "marks": 1,
             "q": "Between oxygen and sulphur, which has the more negative first electron-gain enthalpy?",
             "sol": "Sulphur has the more negative first electron-gain enthalpy; oxygen's compact 2p shell causes greater repulsion for the incoming electron.",
-            "marking": "1 mark for chlorine and the comparison."
+            "marking": "1 mark for the correct element and comparison."
           },
           {
             "marks": 1,
@@ -941,7 +941,7 @@ export const papers = [
             "marks": 1,
             "q": "Between nitrogen and phosphorus, which has the more negative first electron-gain enthalpy?",
             "sol": "Phosphorus has the more negative first electron-gain enthalpy; nitrogen's half-filled 2p³ arrangement makes electron addition less favourable.",
-            "marking": "1 mark for chlorine and the comparison."
+            "marking": "1 mark for the correct element and comparison."
           },
           {
             "marks": 1,

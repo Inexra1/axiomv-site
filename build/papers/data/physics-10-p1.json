@@ -1,0 +1,152 @@
+[
+[
+"Distinguish heat from temperature.",
+"Heat is energy transferred due to a temperature difference (joules); temperature is the degree of hotness (kelvin), measuring average molecular kinetic energy.",
+"1 mark."
+],
+[
+"Write the relation between kelvin and celsius.",
+"T/K = t/°C + 273.15; absolute zero is 0 K = −273.15 °C.",
+"1 mark."
+],
+[
+"Write the linear expansion formula.",
+"ΔL = αL₀ΔT, where α is the coefficient of linear expansion.",
+"1 mark."
+],
+[
+"What is the unit of coefficient of linear expansion?",
+"K⁻¹ (per kelvin), since ΔL/L₀ is dimensionless.",
+"1 mark."
+],
+[
+"Water has maximum density at about what temperature?",
+"About 4 °C — water is anomalous, expanding below 4 °C.",
+"1 mark."
+],
+[
+"Write specific heat capacity equation.",
+"Q = mcΔT, with c in J kg⁻¹ K⁻¹.",
+"1 mark."
+],
+[
+"Write latent heat equation.",
+"Q = mL for change of state at constant temperature.",
+"1 mark."
+],
+[
+"Write the three modes of heat transfer.",
+"Conduction, convection and radiation.",
+"1 mark."
+],
+[
+"Write the rate of heat conduction.",
+"H = dQ/dt = kA(θ₁ − θ₂)/d, where k is thermal conductivity.",
+"1 mark."
+],
+[
+"Write Stefan's law.",
+"P = σT⁴ per unit area for a blackbody; σ ≈ 5.67 × 10⁻⁸ W m⁻² K⁻⁴.",
+"1 mark."
+],
+[
+"A steel rail 10 m long at 20 °C is heated to 45 °C. Take α = 1.2 × 10⁻⁵ K⁻¹. Find expansion.",
+"ΔT = 25 K; ΔL = αL₀ΔT = 1.2 × 10⁻⁵ × 10 × 25 = 3.0 × 10⁻³ m = 3.0 mm.",
+"1 mark for ΔT; 2 marks for ΔL."
+],
+[
+"A 0.3 kg iron block (c = 470 J kg⁻¹ K⁻¹) at 150 °C is dropped into 0.4 kg water (c = 4186) at 25 °C. Find final temperature (insulated).",
+"0.3 × 470 × (150 − T) = 0.4 × 4186 × (T − 25) → 141(150 − T) = 1674.4(T − 25) → T ≈ 34.7 °C.",
+"2 marks for equation; 2 marks for T."
+],
+[
+"Steam at 100 °C is condensed into 0.5 kg water at 20 °C until it reaches 40 °C. Find mass of steam. Take L_v = 2.26 × 10⁶ J kg⁻¹.",
+"Heat gained by water = 0.5 × 4186 × 20 = 41860 J. Heat released per kg steam = L_v + c(100 − 40) = 2.26 × 10⁶ + 4186 × 60 = 2.51 × 10⁶ J kg⁻¹. m = 41860/2.51 × 10⁶ ≈ 0.0167 kg.",
+"2 marks for heat gained; 2 marks for m."
+],
+[
+"A wall of area 20 m², thickness 0.2 m, k = 0.8 W m⁻¹ K⁻¹, faces at 25 °C and 5 °C. Find heat loss rate.",
+"H = kA(θ₁ − θ₂)/d = 0.8 × 20 × 20/0.2 = 1600 W.",
+"1 mark for formula; 2 marks for H."
+],
+[
+"A body cools from 70 °C to 50 °C in 10 min in surroundings at 20 °C. Estimate time to cool 50 °C to 30 °C.",
+"First interval: average excess 40 °C, drop 20 °C → k ≈ 20/(10×40) = 0.05 min⁻¹. Second: average excess 25 °C → t = 20/(0.05 × 25) = 16 min.",
+"2 marks for k; 2 marks for t."
+],
+[
+"Derive ΔL = αL₀ΔT for linear expansion.",
+"For small ΔT, fractional increase ∝ ΔT: ΔL/L₀ = αΔT → ΔL = αL₀ΔT.",
+"1 mark for proportionality; 2 marks for result."
+],
+[
+"Derive H = kA(θ₁ − θ₂)/d for steady conduction.",
+"Heat flow rate ∝ area and temperature difference, inversely ∝ thickness: H = kA(θ₁ − θ₂)/d.",
+"1 mark for proportionalities; 2 marks for result."
+],
+[
+"Derive Newton's law of cooling form dθ/dt = −k(θ − θ₀).",
+"Rate of cooling ∝ temperature difference (small difference): dθ/dt = −k(θ − θ₀).",
+"1 mark for proportionality; 2 marks for equation."
+],
+[
+"Sun's surface T ≈ 5800 K. Find λ_max. Take b = 2.9 × 10⁻³ m K.",
+"λ_max = b/T = 2.9 × 10⁻³/5800 ≈ 5.0 × 10⁻⁷ m = 500 nm.",
+"1 mark for formula; 2 marks for λ_max."
+],
+[
+"A blackbody at 1000 K — radiated power per unit area? Take σ = 5.67 × 10⁻⁸.",
+"P = σT⁴ = 5.67 × 10⁻⁸ × 10¹² = 5.67 × 10⁴ W m⁻².",
+"1 mark for formula; 2 marks for P."
+],
+[
+"Derive Mayer relation Cp - Cv = R for ideal gas.",
+"At constant pressure heat goes partly into internal energy and partly into expansion work; at constant volume all into internal energy; difference equals R.",
+"1 mark for reasoning; 2 marks for result."
+],
+[
+"A 0.2 kg copper block (c = 385) at 100 °C into 0.5 kg water (c = 4186) at 20 °C, insulated. Find final T.",
+"0.2 × 385 × (100 − T) = 0.5 × 4186 × (T − 20) → 77(100 − T) = 2093(T − 20) → 7700 − 77T = 2093T − 41860 → T = 49560/2170 ≈ 22.8 °C.",
+"3 marks for equation; 2 marks for T."
+],
+[
+"A 500 W heater melts 0.4 kg ice at 0 °C. Take L_f = 3.36 × 10⁵. Time required?",
+"Q = mL = 0.4 × 3.36 × 10⁵ = 1.344 × 10⁵ J. t = Q/P = 1.344 × 10⁵/500 = 268.8 s ≈ 4.5 min.",
+"2 marks for Q; 2 marks for t."
+],
+[
+"A blackened sphere radius 4 cm at 600 K, e = 0.8. Find radiated power. Take σ = 5.67 × 10⁻⁸.",
+"A = 4π(0.04)² = 2.01 × 10⁻² m². P = eσAT⁴ = 0.8 × 5.67 × 10⁻⁸ × 2.01 × 10⁻² × (600)⁴ ≈ 0.8 × 5.67 × 10⁻⁸ × 2.01 × 10⁻² × 1.296 × 10¹¹ ≈ 118 W.",
+"3 marks for substitutions; 2 marks for P."
+],
+[
+"Derive Stefan law P = sigma T^4 qualitative basis.",
+"Total radiated power per unit area grows as T^4; doubling T increases power 16 times. Experimentally established, justified by blackbody theory.",
+"1 mark for T^4 statement; 2 marks for consequence."
+],
+[
+"A 1 kg aluminium block (c = 900) is heated from 25 °C to 100 °C. Heat required?",
+"Q = mcΔT = 1 × 900 × 75 = 67500 J = 67.5 kJ.",
+"2 marks for substitutions; 1 mark for Q."
+],
+[
+"A 2 m² glass window (k = 1.0, d = 4 mm) with inside 25 °C, outside −5 °C. Heat loss rate?",
+"H = 1.0 × 2 × 30/0.004 = 15000 W = 15 kW.",
+"2 marks for substitutions; 1 mark for H."
+],
+[
+"Body cools 60 °C → 40 °C in 8 min, surroundings 20 °C. Estimate time for 40 °C → 25 °C.",
+"First: avg excess 35 °C, drop 20 °C → k = 20/(8×35) ≈ 0.0714 min⁻¹. Second: avg excess ((40−20)+(25−20))/2 = 22.5 °C → t = 20/(0.0714 × 22.5) ≈ 12.4 min.",
+"2 marks for k; 2 marks for t."
+],
+[
+"Read the situation and answer all parts. A steel bridge span of 50 m at 10 °C experiences 40 °C in summer. Take α = 1.2 × 10⁻⁵ K⁻¹. (a) Expansion. (b) If no expansion gap, compressive stress would develop — explain qualitatively. (c) Why are expansion gaps provided in rails and bridges?",
+"(a) ΔT = 30 K; ΔL = 1.2 × 10⁻⁵ × 50 × 30 = 1.8 × 10⁻² m = 1.8 cm. (b) The bridge is restrained from expanding, so compressive forces build up — thermal stress — which can buckle or damage the structure. (c) Gives the expanded length room so no thermal stress develops; prevents buckling in summer.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 1.5 kW electric kettle heats 1.2 kg water from 20 °C to 100 °C. Take c_water = 4186, assume no heat loss. (a) Heat required. (b) Time taken. (c) If instead the same energy boils water at 100 °C, how much steam is produced? Take L_v = 2.26 × 10⁶. (d) Name two assumptions made.",
+"(a) Q = mcΔT = 1.2 × 4186 × 80 = 401856 J ≈ 4.02 × 10⁵ J. (b) t = Q/P = 401856/1500 ≈ 268 s ≈ 4.5 min. (c) m = Q/L_v = 401856/2.26 × 10⁶ ≈ 0.178 kg ≈ 178 g. (d) No heat loss to surroundings/kettle; all heater energy goes into water; water temperature uniform.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

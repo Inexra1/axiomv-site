@@ -1,0 +1,152 @@
+[
+[
+"Write celsius to kelvin conversion.",
+"T/K = t/°C + 273.15.",
+"1 mark."
+],
+[
+"What does temperature measure microscopically?",
+"Average kinetic energy of molecules.",
+"1 mark."
+],
+[
+"Write coefficient of linear expansion formula.",
+"alpha = Delta L/(L0 Delta T).",
+"1 mark."
+],
+[
+"What is the anomalous behaviour of water?",
+"Maximum density at about 4 °C; expands below 4 °C.",
+"1 mark."
+],
+[
+"Write calorimetry principle.",
+"Heat lost = heat gained (insulated container).",
+"1 mark."
+],
+[
+"Write latent heat of vaporisation symbol and meaning.",
+"L_v: heat per unit mass for liquid to vapour at constant temperature.",
+"1 mark."
+],
+[
+"Write Newton's law of cooling.",
+"dtheta/dt = -k(theta - theta_0), small temperature difference.",
+"1 mark."
+],
+[
+"Write conduction rate equation.",
+"H = dQ/dt = kA(theta_1 - theta_2)/d.",
+"1 mark."
+],
+[
+"Write Wien's displacement law.",
+"lambda_max T = b, b ≈ 2.9 × 10⁻³ m K.",
+"1 mark."
+],
+[
+"What does emissivity e < 1 mean?",
+"Real body radiates less than a blackbody at same temperature.",
+"1 mark."
+],
+[
+"A copper rod (alpha = 1.7 × 10⁻⁵) 5 m long heated by 30 K — expansion?",
+"Delta L = 1.7 × 10⁻⁵ × 5 × 30 = 2.55 × 10⁻³ m = 2.55 mm.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"0.25 kg water (c = 4186) heated 20 °C to 80 °C — heat?",
+"Q = mcDelta T = 0.25 × 4186 × 60 = 62790 J ≈ 62.8 kJ.",
+"1 mark for substitutions; 1 mark for value."
+],
+[
+"0.3 kg ice at 0 °C melted — heat? Take L_f = 3.36 × 10⁵.",
+"Q = mL_f = 0.3 × 3.36 × 10⁵ = 1.008 × 10⁵ J.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A 1.5 m² window k = 1.0, d = 5 mm, inside 22 °C outside 2 °C — heat loss rate?",
+"H = 1.0 × 1.5 × 20/0.005 = 6000 W.",
+"1 mark for formula; 1 mark for value."
+],
+[
+"A body cools 80 °C to 60 °C in 12 min, surroundings 25 °C. Estimate cooling constant k.",
+"Avg excess = ((80−25)+(60−25))/2 = 45 °C; drop 20 °C → k = 20/(12 × 45) ≈ 0.037 min⁻¹.",
+"2 marks for avg; 2 marks for k."
+],
+[
+"Derive volume expansion Delta V/V0 = gamma Delta T for solids.",
+"gamma approx 3 alpha since each linear dimension expands by alpha Delta T.",
+"1 mark for gamma ≈ 3 alpha; 2 marks for reasoning."
+],
+[
+"Derive Mayer relation Cp - Cv = R.",
+"Constant pressure heat partly does expansion work; constant volume all internal energy; difference is R per mole.",
+"1 mark for reasoning; 2 marks for result."
+],
+[
+"Derive Stefan law consequence: doubling T raises power how much?",
+"P = sigma T^4, so P(2T)/P(T) = 16.",
+"1 mark for relation; 2 marks for factor 16."
+],
+[
+"Derive Newton cooling integrated form theta - theta_0 = (theta_i - theta_0)e^{-kt}.",
+"Integrate dtheta/(theta - theta_0) = -k dt from theta_i to theta.",
+"1 mark for separation; 2 marks for result."
+],
+[
+"A blackbody at 2000 K — lambda_max? Take b = 2.9 × 10⁻³.",
+"lambda_max = 2.9 × 10⁻³/2000 = 1.45 × 10⁻⁶ m = 1450 nm (infrared).",
+"1 mark for formula; 2 marks for value."
+],
+[
+"Stefan's law units of sigma.",
+"W m⁻² K⁻⁴ since P/T^4 = W m⁻² / K⁴.",
+"1 mark."
+],
+[
+"A 0.4 kg lead block (c = 130) at 200 °C into 0.6 kg water (c = 4186) at 30 °C, insulated. Final T?",
+"0.4 × 130 × (200 − T) = 0.6 × 4186 × (T − 30) → 52(200 − T) = 2511.6(T − 30) → 10400 − 52T = 2511.6T − 75348 → T = 85748/2563.6 ≈ 33.4 °C.",
+"3 marks equation; 2 marks T."
+],
+[
+"A 600 W heater boils 0.8 kg water at 100 °C to steam. Take L_v = 2.26 × 10⁶. Time?",
+"Q = 0.8 × 2.26 × 10⁶ = 1.808 × 10⁶ J; t = Q/P = 1.808 × 10⁶/600 ≈ 3013 s ≈ 50 min.",
+"2 marks Q; 2 marks t."
+],
+[
+"Compare radiated power per unit area at 300 K and 600 K (blackbody).",
+"Ratio = (600/300)^4 = 16 times at 600 K.",
+"2 marks ratio; 2 marks explanation."
+],
+[
+"A brass rod alpha = 1.9 × 10⁻⁵, length 2 m, cooled 25 °C to 5 °C — contraction?",
+"Delta T = −20 K; Delta L = 1.9 × 10⁻⁵ × 2 × (−20) = −7.6 × 10⁻⁴ m = −0.76 mm (contracts).",
+"2 marks substitutions; 1 mark interpretation."
+],
+[
+"A 10 cm × 10 cm copper plate (k = 400, d = 2 mm), faces 100 °C and 20 °C — heat flow?",
+"H = 400 × 0.01 × 80/0.002 = 160000 W = 160 kW.",
+"2 marks substitutions; 1 mark H."
+],
+[
+"Water cools 90 °C to 70 °C in 6 min, room 20 °C. Time 70 °C → 50 °C?",
+"First: avg excess 60 °C, drop 20 °C → k = 20/(6 × 60) ≈ 0.0556 min⁻¹. Second: avg excess 45 °C → t = 20/(0.0556 × 45) ≈ 8.0 min.",
+"2 marks k; 2 marks t."
+],
+[
+"Star surface T = 3000 K — lambda_max? Compare with Sun 5800 K.",
+"lambda_max = 2.9 × 10⁻³/3000 ≈ 967 nm (infrared, redder than Sun's 500 nm).",
+"1 mark formula; 2 marks value/comparison."
+],
+[
+"Read situation and answer all parts. A glass beaker (negligible heat capacity) contains 0.6 kg water at 15 °C. A 0.4 kg copper sphere (c = 385) at 200 °C is dropped in. Take c_water = 4186, insulated. (a) Final temperature. (b) Heat gained by water. (c) Heat lost by copper — check equality. (d) If beaker absorbed heat, would final T be higher or lower?",
+"(a) 0.4 × 385 × (200 − T) = 0.6 × 4186 × (T − 15) → 154(200 − T) = 2511.6(T − 15) → 30800 − 154T = 2511.6T − 37674 → T = 68474/2665.6 ≈ 25.7 °C. (b) Q = 0.6 × 4186 × (25.7 − 15) ≈ 26900 J. (c) Q = 0.4 × 385 × (200 − 25.7) ≈ 26900 J — equal (rounding). (d) Lower final temperature, since some heat warms the beaker instead of the water.",
+"3 marks each part."
+],
+[
+"Read situation and answer all parts. A window glass 1.8 m² area, 6 mm thick, k = 1.0 W m⁻¹ K⁻¹. Inside 24 °C, outside −6 °C in winter. (a) Heat loss rate. (b) Energy lost in 24 hours. (c) If double glazing: two 6 mm glass panes with 12 mm air gap (k_air = 0.024), same temperatures — compare total resistance qualitatively.",
+"(a) H = 1.0 × 1.8 × 30/0.006 = 9000 W. (b) E = 9000 × 86400 = 7.776 × 10⁸ J ≈ 778 MJ. (c) Air gap has high resistance (low k, nonzero d), so total resistance much larger and heat loss far smaller — double glazing insulates.",
+"3 marks (a); 3 marks (b); 3 marks (c)."
+]
+]

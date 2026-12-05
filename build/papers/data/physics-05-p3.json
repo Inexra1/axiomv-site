@@ -1,0 +1,152 @@
+[
+[
+"What is the work done by gravity on a body that returns to its starting height?",
+"Zero, because gravity is conservative and the net displacement in the direction of the force is zero over a closed path.",
+"1 mark."
+],
+[
+"Define the joule.",
+"The work done when a force of 1 N moves a body 1 m along the direction of the force.",
+"1 mark."
+],
+[
+"A body's kinetic energy is 50 J and its mass is 4 kg. Find its speed.",
+"½(4)v² = 50 gives v² = 25 and v = 5 m s⁻¹.",
+"1 mark."
+],
+[
+"State the relation between the force and the potential energy for a conservative force in one dimension.",
+"F = −dU/dx: the force points in the direction in which potential energy decreases.",
+"1 mark."
+],
+[
+"Why does friction have no potential energy?",
+"Because the work it does depends on the path length, so no single-valued potential energy function can be defined for it.",
+"1 mark."
+],
+[
+"What is the momentum of a 2 kg body with 16 J of kinetic energy?",
+"p = √(2mK) = √(64) = 8 kg m s⁻¹.",
+"1 mark."
+],
+[
+"State the defining property of a perfectly inelastic collision.",
+"The bodies stick together and move with a common velocity, so the relative velocity of separation is zero.",
+"1 mark."
+],
+[
+"A machine does 3000 J of work in 20 s. Find its power.",
+"P = 3000/20 = 150 W.",
+"1 mark."
+],
+[
+"Give one example of a force that does zero work despite acting on a moving body.",
+"The normal reaction on a block sliding along a horizontal floor, or the centripetal force on a body in circular motion.",
+"1 mark."
+],
+[
+"What is meant by the efficiency of a machine?",
+"The ratio of the useful output energy to the total input energy, always less than one in practice.",
+"1 mark."
+],
+[
+"Explain why the work done by gravity on a body that slides down a ramp and up another of the same height is zero overall.",
+"Gravity is conservative, so the work depends only on the change in height. The body ends at the same height it started from, so the total work is zero, whatever the shape of the path.",
+"1 mark for path independence; 1 mark for the equal heights."
+],
+[
+"A 0.2 kg arrow leaves a bow at 40 m s⁻¹. Find its kinetic energy and the work done by the bow.",
+"K = ½(0.2)(1600) = 160 J, and by the work–energy theorem the bow does 160 J.",
+"1 mark for the kinetic energy; 1 mark for the work."
+],
+[
+"Explain why a heavier body and a lighter one released from the same height reach the bottom of a frictionless ramp with the same speed.",
+"Energy conservation gives mgh = ½mv², and the mass cancels, so v = √(2gh) depends only on the height. The heavier body has more energy but also more mass to accelerate.",
+"1 mark for the cancellation; 1 mark for the interpretation."
+],
+[
+"A 1500 kg car moving at 20 m s⁻¹ is brought to rest in 25 m. Find the average braking force.",
+"ΔK = −½(1500)(400) = −3.0 × 10⁵ J, so F = 3.0 × 10⁵/25 = 1.2 × 10⁴ N.",
+"1 mark for the energy; 1 mark for the force."
+],
+[
+"State whether kinetic energy is a vector. Explain briefly.",
+"No. It is a scalar, since it is defined through v² and has no direction; two bodies moving in opposite directions can have the same kinetic energy.",
+"1 mark for the answer; 1 mark for the reason."
+],
+[
+"A 20 kg box is pushed 10 m across a floor by a 100 N horizontal force, with μk = 0.3. Find the net work and the final speed from rest. Take g = 9.8 m s⁻².",
+"Applied work = 1000 J, friction work = −0.3 × 20 × 9.8 × 10 = −588 J, so the net work is 412 J and v = √(2 × 412/20) = 6.42 m s⁻¹.",
+"1 mark for each work; 1 mark for the speed."
+],
+[
+"A 0.1 kg bullet at 300 m s⁻¹ embeds in a 1.9 kg block. Find the speed after impact and the fraction of kinetic energy lost.",
+"v = 30/2 = 15 m s⁻¹. Initial K = 4500 J, final K = 225 J, so 95% is lost, matching m₂/(m₁ + m₂) = 1.9/2.0.",
+"1 mark for the speed; 1 mark for the energy; 1 mark for the fraction."
+],
+[
+"A 2 kg ball at 6 m s⁻¹ strikes a 2 kg ball at rest elastically. Find both velocities and state the physical result.",
+"For equal masses v₁ = 0 and v₂ = 6 m s⁻¹, so the moving ball stops and the stationary one takes its speed — Newton's cradle.",
+"1 mark for each velocity; 1 mark for the interpretation."
+],
+[
+"Water flows over a 20 m high waterfall at 500 kg s⁻¹. Find the maximum power that could be extracted. Take g = 9.8 m s⁻².",
+"P = mgh/t = 500 × 9.8 × 20 = 9.8 × 10⁴ W, about 98 kW.",
+"1 mark for the expression; 1 mark for the substitution; 1 mark for the answer."
+],
+[
+"A 1 kg body is thrown upward at 14 m s⁻¹. Find its kinetic energy at 5 m height. Take g = 9.8 m s⁻².",
+"Initial K = 98 J and the potential energy at 5 m is 49 J, so 49 J of kinetic energy remains, giving v = 9.9 m s⁻¹.",
+"1 mark for the energies; 2 marks for the remaining kinetic energy."
+],
+[
+"A machine lifts a 500 kg load 20 m in 25 s. Find the output power and the input power if the efficiency is 80%. Take g = 9.8 m s⁻².",
+"Output = 500 × 9.8 × 20/25 = 3920 W. Input = 3920/0.8 = 4900 W.",
+"1 mark for the output; 2 marks for the input."
+],
+[
+"A 0.5 kg ball slides down a frictionless quarter-circle of radius 1.2 m and leaves horizontally, landing 2.0 m away. Find its speed at the bottom and the height from which it would have to be dropped to land the same distance. Take g = 9.8 m s⁻².",
+"At the bottom v = √(2 × 9.8 × 1.2) = 4.85 m s⁻¹. The same launch speed needs the same height, 1.2 m, because the landing distance depends only on the horizontal speed and the fall time.",
+"2 marks for the speed; 2 marks for the height; 1 mark for the reasoning."
+],
+[
+"A 4 kg block is released from rest on a rough incline 30° above the horizontal, 3 m along the plane from the bottom, with μ = 0.2. Find its speed at the bottom. Take g = 9.8 m s⁻².",
+"The height fallen is 3 sin 30° = 1.5 m, so the potential energy lost is 4 × 9.8 × 1.5 = 58.8 J. Friction work = 0.2 × 4 × 9.8 × cos 30° × 3 = 20.4 J. Remaining kinetic energy = 38.4 J, so v = 4.38 m s⁻¹.",
+"2 marks for the energy; 2 marks for the friction; 1 mark for the speed."
+],
+[
+"A 0.2 kg ball is thrown at 10 m s⁻¹ at 60° to the horizontal. Using energy, find its speed at the highest point and its maximum height. Take g = 9.8 m s⁻².",
+"At the highest point the vertical velocity is zero, so the speed is the horizontal component 10 cos 60° = 5.0 m s⁻¹. Initial vertical velocity is 8.66 m s⁻¹, giving a height of 8.66²/(2 × 9.8) = 3.83 m.",
+"2 marks for the speed; 2 marks for the height; 1 mark for the energy consistency."
+],
+[
+"Two bodies of masses 2 kg and 1 kg moving at 3 m s⁻¹ and 6 m s⁻¹ in the same direction collide elastically. Find their velocities afterwards.",
+"Momentum: 6 + 6 = 2v₁ + v₂, so 2v₁ + v₂ = 12. Relative speed: 6 − 3 = v₂ − v₁, so v₂ = v₁ + 3. Substituting: 2v₁ + v₁ + 3 = 12, so v₁ = 3 m s⁻¹ and v₂ = 6 m s⁻¹ — the heavy body caught up with the light one and they simply exchanged roles.",
+"2 marks for each equation; 3 marks for the solution."
+],
+[
+"(a) State the work–energy theorem for a variable force. (b) Explain how the work done by a variable force is read from a force–displacement graph. (c) A force varies linearly from 0 to 50 N as a body moves from 0 to 4 m. Find the work done.",
+"(a) The work done by the net force equals the change in kinetic energy, W = ∫F dx = ΔK. (b) The work is the area between the force curve and the displacement axis, counted negative below the axis. (c) The graph is a triangle of base 4 m and height 50 N, so W = ½(4)(50) = 100 J.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain what is meant by the coefficient of restitution. (b) A ball dropped from 1.8 m rebounds to 1.0 m. Find e. (c) Explain what happens to the energy lost and where the series of bounce heights ends.",
+"(a) e is the ratio of the relative speed of separation to the relative speed of approach, equal to 1 for perfectly elastic and 0 for perfectly inelastic collisions. (b) e = √(1.0/1.8) = 0.745. (c) The lost energy becomes internal energy in the ball and the floor and some sound; the rebound heights form a geometric sequence and approach zero, so the ball eventually comes to rest.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"(a) Explain why energy is a more convenient quantity than force for the motion of a body on a curved track. (b) A roller coaster starts at rest at 40 m and descends to 10 m. Find its speed at that point on a frictionless track. (c) State how friction changes the answer.",
+"(a) On a curved track the direction of the normal force changes continuously and is not easily resolved, whereas gravity is conservative and its work depends only on the height, so energy conservation avoids the geometry entirely. (b) ½v² = g(30) gives v = √588 = 24.2 m s⁻¹. (c) With friction some energy is dissipated, so the speed is lower, and the amount lost depends on the path length along the track.",
+"2 marks for (a); 2 marks for (b); 2 marks for (c)."
+],
+[
+"Read the situation and answer all parts. A 60 kg runner accelerates from rest to 8 m s⁻¹ in 4 s on a level track. (a) Find the kinetic energy gained. (b) Find the average useful power. (c) Explain why the metabolic power is several times larger. (d) State what fraction of the work is done against air resistance at that speed, given that drag is negligible at rest but roughly 20 N at 8 m s⁻¹.",
+"(a) K = ½(60)(64) = 1920 J. (b) P = 1920/4 = 480 W. (c) The human body is about 20–25% efficient, so the metabolic power is 2–2.4 kW; the rest becomes heat. (d) The work against drag over the 16 m covered is about 20 × 16 = 320 J, that is roughly 17% of the kinetic energy gained — significant, and increasing as the cube of the speed.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+],
+[
+"Read the situation and answer all parts. A 50 g bullet at 400 m s⁻¹ is fired into a 4.95 kg wooden block hanging from a long string and embeds itself. Take g = 9.8 m s⁻². (a) Find the speed of the block and bullet just after impact. (b) Find the height the block rises. (c) Find the kinetic energy lost in the collision. (d) Explain why the collision and the rise must be analysed with different principles.",
+"(a) Momentum: 0.05 × 400 = 20 kg m s⁻¹ over 5.0 kg, so v = 4.0 m s⁻¹. (b) Energy after the collision gives h = v²/2g = 16/19.6 = 0.816 m. (c) Initial K = 4000 J, final K = 40 J, so 3960 J is lost. (d) The collision is inelastic and happens in a time too short for the block to move appreciably, so momentum is conserved but energy is not. The rise afterwards involves no dissipative force, so energy is conserved and momentum is not, because the string's tension and gravity act externally. Using energy across the collision would wrongly predict a height of 81 m.",
+"3 marks for (a); 3 marks for (b); 3 marks for (c); 3 marks for (d)."
+]
+]

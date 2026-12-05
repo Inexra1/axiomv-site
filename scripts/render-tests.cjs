@@ -106,7 +106,7 @@ const ok = (n, c, extra = "") => results.push((c ? "PASS " : "FAIL ") + n + (ext
   ok("marks verification present", /Total = 100 marks/.test(d.getElementById("paper-root").textContent));
 
   /* 4. unpublished chapter honesty */
-  ({ w, d } = await open("lesson.html?id=physics-05", { wait: 900 }));
+  ({ w, d } = await open("lesson.html?id=physics-14", { wait: 900 }));
   const t2 = d.getElementById("title").textContent;
   ok("unpublished lesson says so", /not available/i.test(t2), t2);
   ok("offers roadmap instead", !!d.querySelector('#pager a[href*="chapter.html"]'));

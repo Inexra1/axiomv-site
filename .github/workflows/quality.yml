@@ -47,12 +47,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # jsdom is the only test dependency. Capture npm's output: runner job
+      # logs are not always retrievable, but check annotations are.
       - name: Install jsdom
         run: |
-          npm install --no-save jsdom@31
-          # npm install --no-save prunes everything else, and this time it is
-          # not installing jsdom at all, so prove it is importable.
-          node -e "require('jsdom'); console.log('jsdom', require('jsdom/package.json').version)" 
+          set +e
+          for attempt in 1 2 3; do
+            npm install --no-save --no-audit --no-fund --loglevel=error jsdom@31 > npm.log 2>&1
+            STATUS=$?
+            echo "npm install attempt $attempt exit=$STATUS"
+            if [ "$STATUS" -eq 0 ]; then break; fi
+            sleep 5
+          done
+          set -e
+          cat npm.log
+          if ! node -e "require('jsdom')" 2> import.log; then
+            echo "::error::jsdom is not importable after npm install"
+            cat import.log
+            grep -v '^$' npm.log | head -10 | while IFS= read -r line; do echo "::error::$line"; done
+            exit 1
+          fi
+          node -e "console.log('jsdom', require('jsdom/package.json').version)"
       # The server must start in the same step as the tests: a background
       # process is killed when its step ends, so a separate start step would
       # leave nothing listening.

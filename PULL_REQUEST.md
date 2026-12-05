@@ -2,31 +2,31 @@
 
 ## What this branch does
 
-It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, twelve fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
+It converts AxiomV from a *chapter directory with one lesson* into a **content platform** with a real lesson engine, a real practice-paper engine, fourteen fully written chapters (lesson + five papers each), working search over topics, working progress tracking, and a test suite that runs on every push.
 
 It also removes the false claims the audit found: the "ISC track" that had no ISC content, the "V-Series with answer keys" that had no papers, and a progress counter that could show 148%.
 
 ## The honest bottom line
 
-> **12 of 37 chapters are fully written. 25 remain roadmaps.**
+> **14 of 37 chapters are fully written. 23 remain roadmaps.**
 
 Everywhere in the site this is stated plainly, generated from `public/data/chapters.js` rather than typed by hand. A chapter is never labelled *Lesson published* until the lesson exists, and the *5 papers* chip never appears until all five papers and their answer keys have been written and machine-checked.
 
 | | Physics | Chemistry | Mathematics | Total |
 |---|---|---|---|---|
 | Chapters mapped | 14 | 9 | 14 | **37** |
-| Full lessons | 8 | 2 | 2 | **12** |
-| Five-paper sets | 8 | 2 | 2 | **12** |
-| Lessons still to write | 6 | 7 | 12 | **25** |
-| Papers still to write | 30 | 35 | 60 | **125** |
+| Full lessons | 9 | 3 | 2 | **14** |
+| Five-paper sets | 9 | 3 | 2 | **14** |
+| Lessons still to write | 5 | 6 | 12 | **23** |
+| Papers still to write | 25 | 30 | 60 | **115** |
 
 ---
 
 ## Published chapters
 
-Each of these has a complete lesson (5,000–7,200 words) and five distinct 100-mark papers.
+Each of these has a complete lesson (approximately 4,000–7,200 words) and five distinct 100-mark papers.
 
-Eleven chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power, System of Particles and Rotational Motion, Gravitation, Mechanical Properties of Solids. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom. In Mathematics: Sets, Relations and Functions.
+Fourteen chapters are written. In Physics: Units and Measurements, Motion in a Straight Line, Motion in a Plane, Laws of Motion, Work Energy and Power, System of Particles and Rotational Motion, Gravitation, Mechanical Properties of Solids, Mechanical Properties of Fluids. In Chemistry: Some Basic Concepts of Chemistry, Structure of Atom, Classification of Elements and Periodicity in Properties. In Mathematics: Sets, Relations and Functions.
 
 ### Physics 1 — Units and Measurements
 8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, **4 original diagrams**, **2 derivations**, 5 self-assessment questions with worked explanations.
@@ -53,6 +53,16 @@ Covers: Kepler's three laws of planetary motion, Newton's universal law of gravi
 Covers: elasticity and elastic behaviour, stress and strain (tensile, compressive, shear), Hooke's law and the stress–strain curve regions, Young's modulus, bulk modulus and compressibility, shear modulus (qualitative), Poisson's ratio, elastic energy and energy density, applications of elastic behaviour.
 **Syllabus judgement recorded in the lesson:** all nine CBSE 2026–27 topics are covered in syllabus order; Hooke's law, Young's modulus, bulk modulus and elastic energy are treated quantitatively, while shear modulus and applications are treated qualitatively as the syllabus requires.
 
+### Physics 9 — Mechanical Properties of Fluids
+9 sections, 8 worked examples, 4 tables, 13 formula blocks, **3 original diagrams**, **4 derivations** (pressure with depth; Bernoulli's equation; terminal velocity/Stokes; capillary rise), 5 self-assessment questions.
+Covers: pressure due to a fluid column and Pascal's law (hydraulic lift and brakes), Archimedes' principle and buoyancy, viscosity and Stokes' law, terminal velocity, streamline vs turbulent flow and critical velocity, equation of continuity, Bernoulli's theorem and applications (dynamic lift, Torricelli's law), surface energy and surface tension, angle of contact, excess pressure across a curved surface, drops and bubbles, capillary rise.
+**Syllabus judgement recorded in the lesson:** all twelve CBSE 2026–27 topics are covered; Bernoulli's equation, terminal velocity and capillary rise are derived step by step with their range of validity stated (streamline, incompressible, non-viscous flow; small sphere at low speed).
+
+### Chemistry 3 — Classification of Elements and Periodicity in Properties
+9 teaching sections, 7 worked examples, **2 original diagrams**, **1 explanatory derivation**, 8 formula/revision entries, 10 common mistakes, and 5 self-assessment questions.
+Covers: Dobereiner's triads, Newlands' octaves, Mendeleev's table and its limitations, modern periodic law and the 7-period/18-group table, systematic temporary IUPAC nomenclature for atomic numbers above 100, position from electronic configuration, s-/p-/d-/f-blocks, atomic and ionic radii, ionisation enthalpy and its exceptions, electron-gain enthalpy, electronegativity and valency.
+**Syllabus judgement recorded in the lesson:** follows the official CBSE 2026–27 Unit 3 scope. Temporary systematic names are distinguished from permanent names now approved by IUPAC; broad periodic trends are taught with the Be/B, N/O and Cl/F exceptions clearly explained.
+
 ### Mathematics 1 — Sets
 8 sections, 8 worked examples, 5 tables, 11 formulas, **4 original Venn diagrams**, **2 proofs** (De Morgan by double containment; why a set has 2ⁿ subsets).
 Covers: representation, the types of sets, subsets and 2ⁿ, intervals (all nine standard forms), universal sets and Venn diagrams, union/intersection/difference with their algebraic properties, complements, De Morgan's laws proved by double containment, and two- and three-set counting with the inclusion–exclusion reasoning explained rather than asserted.
@@ -65,7 +75,7 @@ Power set is included but **labelled as an extension**, since the current syllab
 `papers.html` renders five complete papers per published chapter.
 
 * **Pattern:** A 10×1, B 5×2, C 6×3, D 4×5, E 3×6, F 2×12 = **100 marks, 30 questions**. Verified arithmetically on every build, not asserted.
-* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 1,800 questions.
+* **Distinct papers:** Foundation → Easy-to-moderate → Moderate → Moderate-to-challenging → Mixed examination-level. Questions are genuinely different, not reshuffled; a duplicate-detection check runs over all 2,100 questions.
 * **Answer key on a separate tab** — the question view contains zero solutions, so a paper can actually be attempted.
 * **Marking scheme** on every question: how the marks are allocated, not just the answer.
 * **Worked solutions** show given → formula → substitution → calculation → unit → answer, with a reasonableness check where one is meaningful.
@@ -99,8 +109,8 @@ Lessons are authored in a small markup (`##`, `-`, `=`, `>`, `|`, ```` ```ex ```
 ### Checks that now run (all passing)
 ```
 node scripts/check-site.mjs
-  pages 12 · chapters 37 (P 14 / C 9 / M 14) · published 12 lessons
-  papers 60 · 1800 questions · 1800 solutions · lesson words 66,427
+  pages 13 · chapters 37 (P 14 / C 9 / M 14) · published 14 lessons
+  papers 70 · 2100 questions · 2100 solutions · lesson words 75,432 · diagrams 42
 ```
 1. every local `href`/`src` resolves
 2. no duplicate `id` (which silently breaks anchors and labels)
@@ -153,10 +163,10 @@ node scripts/check-site.mjs
 
 Stated plainly, because the alternative is the thing this branch was built to fix.
 
-* **34 chapters** have no lesson. They have accurate, syllabus-mapped topic lists (`chapter.html`) and nothing more.
-* **170 papers** do not exist.
-* **Zero Chemistry chapters** are written. Chemistry's s-/p-block and gaseous-state units are formative-only in CBSE 2026–27; the directory notes this, but no lesson covers them.
-* **Diagrams cover only the three published chapters** — 11 original SVGs in total. The 34 unwritten chapters have none, obviously, and within the published chapters the coverage is one diagram per major topic, not a full figure set.
+* **23 chapters** have no full lesson; their mapped syllabus topics remain roadmaps. They have accurate, syllabus-mapped topic lists (`chapter.html`) and nothing more.
+* **115 papers** do not exist.
+* **Six Chemistry chapters** still need full lessons and paper sets: Chemical Bonding and Molecular Structure, Chemical Thermodynamics, Equilibrium, Redox Reactions, Organic Chemistry: Some Basic Principles and Techniques, and Hydrocarbons.
+* **The 14 published lessons contain 42 original SVG diagrams.** The 23 unwritten chapters still need their own lesson illustrations.
 * **Diagrams were checked visually, not by an accessible-technology audit.** Each has a `viewBox`, a `<title>`, a `<desc>` and a caption, and the checker enforces the first two, but no screen reader was run against them.
 * **No screen-reader testing** on real assistive technology; no Safari/iOS test (Chromium 92 was the only build installable in this environment).
 * **`main` is still unrelated in history** to this branch. Deployment requires a deliberate reconciliation decision by a maintainer; nothing here deploys or force-pushes.

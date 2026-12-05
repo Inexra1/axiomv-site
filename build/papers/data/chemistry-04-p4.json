@@ -1,0 +1,152 @@
+[
+  [
+    "Calculate the total number of valence electrons represented in NH₄⁺.",
+    "Add the valence electrons of every atom and adjust for the charge. The total for NH₄⁺ is 8.",
+    "1 mark for the correct electron count."
+  ],
+  [
+    "Write the expression used to calculate formal charge on an atom in a Lewis structure.",
+    "Formal charge = V − L − ½B, where V is the free atom's valence-electron count, L the non-bonding electrons assigned to it and B the bonding electrons around it.",
+    "1 mark for the correct expression."
+  ],
+  [
+    "In a sigma bond, how are the two bonding orbitals oriented relative to the internuclear axis?",
+    "They overlap head-on along the internuclear axis, producing a σ bond with electron density concentrated around that axis.",
+    "1 mark for head-on overlap along the axis."
+  ],
+  [
+    "Name the molecular shape of ClF₃.",
+    "The molecular shape of ClF₃ is T-shaped.",
+    "1 mark for the correct molecular shape."
+  ],
+  [
+    "How many pi bonds accompany the sigma bond in a carbon–carbon triple bond?",
+    "A triple bond contains one σ bond and two π bonds; therefore, it contains two π bonds.",
+    "1 mark for two pi bonds."
+  ],
+  [
+    "State the molecular-orbital expression for bond order.",
+    "Bond order = ½(N_b − N_a), where N_b and N_a are the numbers of electrons in bonding and antibonding molecular orbitals respectively.",
+    "1 mark for the expression."
+  ],
+  [
+    "Is ground-state O₂⁺ paramagnetic or diamagnetic in the elementary MO description?",
+    "It is paramagnetic in the standard Class XI MO description.",
+    "1 mark for the correct magnetic behaviour."
+  ],
+  [
+    "What is meant by a resonance hybrid in the description of NO₃⁻?",
+    "It is the actual delocalised electronic structure represented by the contributing Lewis structures; the molecule or ion does not switch between separate contributors.",
+    "1 mark for the resonance-hybrid idea."
+  ],
+  [
+    "Which traditional hybridisation label is used for the central atom in ClF₃?",
+    "The traditional Class XI hybridisation label is sp³d.",
+    "1 mark for the appropriate hybridisation label."
+  ],
+  [
+    "Identify the two essential participants in a conventional hydrogen bond.",
+    "A polar X—H group, commonly with X = N, O or F, acts as the donor; a suitable lone pair on an electronegative atom acts as the acceptor.",
+    "1 mark for donor and acceptor."
+  ],
+  [
+    "Explain the electron transfer and charge balance in KBr.",
+    " Potassium loses one electron to form K⁺ and bromine gains one electron to form Br⁻; the charges balance in a 1:1 ratio. The resulting oppositely charged ions attract electrostatically in the ionic lattice.",
+    "1 mark for the ions formed; 1 mark for charge balance or attraction."
+  ],
+  [
+    "Use VSEPR theory to explain why ClF₃ has a T-shaped molecular shape.",
+    "The central atom has 5 electron domains, including 2 lone-pair domain(s). The domains arrange to reduce repulsion; when lone pairs are omitted from the atom-position drawing, the molecular shape is T-shaped.",
+    "1 mark for electron-domain count; 1 mark for correct shape reasoning."
+  ],
+  [
+    "Distinguish the orbital overlap that produces a sigma bond from that producing a pi bond.",
+    "A σ bond forms by head-on overlap along the internuclear axis. A π bond forms by sideways overlap of parallel orbitals, with electron density above and below the axis.",
+    "1 mark for head-on sigma overlap; 1 mark for sideways pi overlap."
+  ],
+  [
+    "Explain why NH₃ has a net molecular dipole, whereas CO₂ has cancelling bond dipoles.",
+    "In NH₃, the molecular geometry does not make the individual bond dipoles cancel, so the vector sum is non-zero. In symmetrical CO₂, equal bond dipoles cancel by symmetry, giving zero net dipole.",
+    "1 mark for geometry/dipole sum in the polar molecule; 1 mark for cancellation in the symmetrical molecule."
+  ],
+  [
+    "Differentiate intermolecular and intramolecular hydrogen bonding, using HF as an example of a hydrogen-bonding substance.",
+    "Intermolecular hydrogen bonding occurs between different molecules; intramolecular hydrogen bonding occurs within one molecule when donor and acceptor groups are suitably placed. HF can form intermolecular hydrogen bonds between its molecules.",
+    "1 mark for each distinction."
+  ],
+  [
+    "For the Lewis structure of NH₄⁺, calculate the formal charge on N using V = 5, L = 0 and B = 8.",
+    "Formal charge = V − L − ½B = 5 − 0 − ½(8) = +1.",
+    "1 mark for substitution; 1 mark for arithmetic; 1 mark for signed result."
+  ],
+  [
+    "A hypothetical diatomic species has 10 electrons in bonding MOs and 4 in antibonding MOs. Calculate its MO bond order.",
+    "BO = ½(10 − 4) = 3. The bond order is 3.",
+    "1 mark for the relation; 1 mark for subtraction; 1 mark for final value."
+  ],
+  [
+    "Determine the electron-domain arrangement, molecular shape and traditional hybridisation of ClF₃.",
+    "There are 5 electron domains. Their arrangement is trigonal bipyramidal. With 2 lone pairs, the molecular shape is T-shaped; the traditional label is sp³d.",
+    "1 mark for domains/arrangement; 1 mark for shape; 1 mark for hybridisation."
+  ],
+  [
+    "Count the sigma and pi bonds in C₂H₂ using its usual Lewis structure.",
+    "The usual structure contains 3 σ bond(s) and 2 π bond(s). A double bond contributes one σ and one π; a triple bond contributes one σ and two π.",
+    "1 mark for sigma count; 1 mark for pi count; 1 mark for correct bond accounting."
+  ],
+  [
+    "Estimate ΔH for a reaction that breaks one C—H bond and one Cl—Cl bond, then forms two H—Cl bonds. Use 413, 243, 431 kJ mol⁻¹ respectively.",
+    "ΔH ≈ bonds broken − bonds formed = (413 + 243) − 2(431) = -206 kJ mol⁻¹. This is an estimate based on average bond enthalpies.",
+    "1 mark for broken-bond sum; 1 mark for formed-bond sum; 1 mark for signed estimate."
+  ],
+  [
+    "Arrange C—C, C=C and C≡C in increasing bond order and state the usual bond-length trend.",
+    "Increasing bond order: C—C < C=C < C≡C. For the same pair of atoms, the higher bond order is generally associated with a shorter bond, so bond length decreases in that order.",
+    "1 mark for correct order; 1 mark for inverse length trend; 1 mark for the comparison condition."
+  ],
+  [
+    "Draw or describe the resonance contributors for NO₃⁻ and explain why its equivalent bonds are equal.",
+    "The contributing Lewis structures keep the same atomic skeleton but place the multiple bond or formal charge at different equivalent positions. The actual structure is a resonance hybrid with electron density delocalised over the equivalent bonds, so those bonds have equal intermediate character.",
+    "2 marks for valid contributors; 2 marks for delocalisation/hybrid; 1 mark for equal bonds."
+  ],
+  [
+    "Compare the VSEPR shapes of ClF₃ and PCl₅; include the role of lone pairs.",
+    "For ClF₃, the central atom has 5 domains and 2 lone-pair domains, giving a T-shaped shape. PCl₅ has its own electron-domain arrangement: five bonding domains, trigonal bipyramidal. Lone pairs occupy space and change the positions of bonded atoms.",
+    "2 marks for first species; 2 marks for second; 1 mark for lone-pair effect."
+  ],
+  [
+    "Explain the hybridisation model used for PCl₅ and identify the geometry it predicts.",
+    "In the traditional Class XI model, the central atom in PCl₅ is described by sp³d hybridisation with trigonal-bipyramidal directions. Hybrid orbitals are directed combinations of atomic orbitals used to explain bonding directions.",
+    "2 marks for hybridisation; 2 marks for geometry; 1 mark for model description."
+  ],
+  [
+    "Using MO theory, explain the bond order and magnetic behaviour of O₂⁺.",
+    "The standard MO filling gives O₂⁺ 2.5 bond order and paramagnetic behaviour. The bond order is obtained from ½(N_b − N_a); magnetic behaviour follows from whether any occupied molecular orbital contains unpaired electrons.",
+    "2 marks for correct MO filling/conclusion; 1 mark for bond order; 1 mark for magnetic result; 1 mark for reasoning."
+  ],
+  [
+    "A student compares KBr with NH₄⁺. Explain the main bonding difference and predict one consequence for electrical conductivity.",
+    " KBr is an ionic solid with oppositely charged ions in a lattice; NH₄⁺ is represented as a covalent species with shared electron pairs. The ionic solid does not conduct as a solid because ions are fixed, but can conduct when molten or in aqueous solution if ions are mobile. A molecular covalent substance generally lacks mobile ions and does not conduct in the same way.",
+    "2 marks for bonding distinction; 2 marks for solid/molten conductivity; 2 marks for appropriate comparison."
+  ],
+  [
+    "Compare the MO bond order and magnetic behaviour of O₂⁺ with H₂.",
+    "For O₂⁺, the standard bond order is 2.5 and it is paramagnetic. H₂ has two electrons in the bonding σ1s orbital and none in σ*1s, so its bond order is 1 and it is diamagnetic. The difference follows from the different occupation of bonding and antibonding orbitals.",
+    "2 marks for ${v.di}; 2 marks for H₂; 2 marks for comparison."
+  ],
+  [
+    "Explain how hydrogen bonding between HF molecules affects a physical property, and distinguish it from covalent bonding within each molecule.",
+    "Hydrogen bonding is an intermolecular attraction between a polar X—H donor and a lone-pair acceptor. It can increase boiling point and viscosity because extra energy is needed to separate molecules. It does not involve breaking the covalent X—H bonds within each molecule.",
+    "2 marks for the hydrogen-bond arrangement; 2 marks for property; 2 marks for distinction from covalent bond."
+  ],
+  [
+    "CASE STUDY 1 — Bonding and shape. A laboratory model contains PCl₅ and ClF₃. (a) State the central-atom electron-domain count for each. (b) Give the electron-domain arrangement for each. (c) State the molecular shape of each. (d) Identify the traditional hybridisation label for each. (e) Explain how lone pairs alter the shape. (f) State whether symmetry alone is sufficient to decide molecular polarity.",
+    "(a) PCl₅: 5 domains; ClF₃: 5 domains. (b) PCl₅: trigonal bipyramidal; ClF₃: trigonal bipyramidal. (c) PCl₅: trigonal bipyramidal; ClF₃: T-shaped. (d) PCl₅: sp³d; ClF₃: sp³d. (e) Lone pairs repel more strongly than bonding pairs and change the atom positions, so the molecular shape can differ from electron-domain geometry. (f) No. Polarity depends on both bond dipoles and their vector sum in the actual geometry.",
+    "Award 2 marks for (a), 2 for (b), 2 for (c), 2 for (d), 2 for (e), and 2 for (f)."
+  ],
+  [
+    "CASE STUDY 2 — Molecular orbitals. A student studies O₂⁺ and H₂. (a) State the MO bond-order formula. (b) Give the bond order of O₂⁺. (c) State its magnetic behaviour. (d) Give the bond order of H₂. (e) State the magnetic behaviour of H₂. (f) Explain what a zero MO bond order predicts in the simple model.",
+    "(a) BO = ½(N_b − N_a). (b) O₂⁺ has bond order 2.5. (c) It is paramagnetic. (d) H₂ has bond order 1. (e) H₂ is diamagnetic because both electrons are paired in σ1s. (f) Zero bond order means bonding and antibonding contributions cancel in the simple MO model, so no stable ordinary bond is predicted by that model.",
+    "Award 2 marks for each part (a)–(f), with credit for formula, both bond orders, both magnetic conclusions and the meaning of zero bond order."
+  ]
+]

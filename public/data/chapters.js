@@ -53,7 +53,7 @@ window.AXIOMV_CHAPTERS=[
   ],
   "status": "notes",
   "syllabus": "CBSE 2026-27",
-  "words": 4965,
+  "words": 5725,
   "hasPapers": true
  },
  {
@@ -108,7 +108,7 @@ window.AXIOMV_CHAPTERS=[
   ],
   "status": "notes",
   "syllabus": "CBSE 2026-27",
-  "words": 4731,
+  "words": 5365,
   "hasPapers": true
  },
  {
@@ -1350,7 +1350,7 @@ window.AXIOMV_CHAPTERS=[
   ],
   "status": "notes",
   "syllabus": "CBSE 2026-27",
-  "words": 5181,
+  "words": 5923,
   "hasPapers": true
  },
  {

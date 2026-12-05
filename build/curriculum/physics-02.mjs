@@ -35,6 +35,7 @@ export const chapter = {
       topic: "Frame of reference, position and displacement",
       title: "Frame of reference, position and displacement",
       body: `
+{{figure:distance-vs-displacement}}
 Motion is not a property of an object on its own. A passenger sitting still in a moving train is at rest relative to the train and moving at 60 km h⁻¹ relative to the platform. Both statements are true. To talk about motion at all, you must first choose what you are measuring against.
 
 ## Frame of reference
@@ -145,6 +146,7 @@ The word **retardation** or **deceleration** specifically means acceleration opp
       topic: "Position–time and velocity–time graphs",
       title: "Reading position–time and velocity–time graphs",
       body: `
+{{figure:graph-meanings}}
 A graph is not decoration. It is a compressed description of motion, and the whole skill is knowing which feature of the curve answers which question.
 
 ## Position–time (x–t) graphs
@@ -188,6 +190,7 @@ Never draw a graph of motion you have not thought through. Sketching the x–t a
       topic: "Equations of uniformly accelerated motion",
       title: "Equations of uniformly accelerated motion",
       body: `
+{{figure:vt-derivation}}
 For constant acceleration a, with u the initial velocity at t = 0 and v the velocity at time t, three relations hold. Each omits a different one of the five quantities (u, v, a, t, s), which is why you choose between them by asking what is missing.
 
 = v = u + at          (no s)
@@ -199,29 +202,13 @@ and for the distance covered in the nth second:
 = s_n = u + a(n − ½)
 
 ## Derivation by calculus
-Acceleration is constant, so
+The three equations are not three separate facts; each follows from one integration. Read the reason for each line, not just the result.
 
-= a = dv/dt  ⟹  dv = a dt
+{{deriv:v-u-at}}
 
-Integrating from 0 to t, with velocity u at t = 0:
+{{deriv:s-ut-half-at2}}
 
-= v − u = at  ⟹  v = u + at
-
-Now v = dx/dt, so
-
-= dx = (u + at) dt
-
-Integrating from 0 to t with x = 0 at t = 0:
-
-= s = ut + ½at²
-
-For the third, rearrange the first for t and substitute into the second — or eliminate t by writing a = dv/dt = dv/dx · dx/dt = v dv/dx:
-
-= a dx = v dv
-
-Integrating from x = 0 to s and v = u to v:
-
-= as = ½(v² − u²)  ⟹  v² = u² + 2as
+{{deriv:v2-u2-2as}}
 
 ## Derivation graphically
 On a v–t graph the motion is a straight line from (0, u) to (t, v).

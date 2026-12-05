@@ -167,13 +167,15 @@ On a number line, a **filled** circle means the endpoint is included and an **op
 
 ## Comparing intervals with inequalities
 The interval notation is just a compact way of writing an inequality, and converting between them is a skill you will need in Linear Inequalities (Chapter 5). If you are ever unsure which bracket to use, write the inequality first and read the brackets off it.
-`
+
+{{deriv:subset-count}}`
     },
     {
       id: "universal-venn",
       topic: "Universal set and Venn diagrams",
       title: "Universal set and Venn diagrams",
       body: `
+{{figure:venn-basic}}
 ## Universal set
 The **universal set** U is the set of all objects under discussion in a particular problem. It is not "everything in the universe" — it is the context you have chosen, and it changes from problem to problem.
 
@@ -213,6 +215,7 @@ A Venn diagram is a proof technique only when it is used to exhibit a specific c
       topic: "Union, intersection and difference",
       title: "Union, intersection and difference of sets",
       body: `
+{{figure:union-intersection}}
 ## Union
 The **union** of A and B is the set of elements in A, or in B, or in both.
 
@@ -278,6 +281,8 @@ The final plus sign is not a mistake: elements in all three were added three tim
       topic: "Complement of a set",
       title: "Complement of a set and its properties",
       body: `
+{{figure:complement}}
+{{figure:de-morgan}}
 The **complement** of A, written A′ or Aᶜ, is the set of elements of U that are not in A.
 
 = A′ = {x ∈ U : x ∉ A}
@@ -310,7 +315,8 @@ Since each set is contained in the other, they are equal.
 
 ## A common error
 (A ∪ B)′ is not A′ ∪ B′. With A = {1}, B = {2}, U = {1, 2, 3}: (A ∪ B)′ = {3}, while A′ ∪ B′ = {2, 3} ∪ {1, 3} = {1, 2, 3}. The complement of a union is the *intersection* of complements — the operation swaps, which is exactly what De Morgan's laws say.
-`
+
+{{deriv:de-morgan-proof}}`
     },
     {
       id: "counting",

@@ -27,17 +27,17 @@ Everywhere in the site this is stated plainly, generated from `public/data/chapt
 Each of these has a complete lesson (4,700–5,200 words) and five distinct 100-mark papers.
 
 ### Physics 1 — Units and Measurements
-8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, 5 self-assessment questions with worked explanations.
+8 teaching sections, 8 worked examples, 5 tables, 23 formula blocks, **4 original diagrams**, **2 derivations**, 5 self-assessment questions with worked explanations.
 Covers: need for measurement and systems of units, SI base and derived units with the 2019 constant-based definitions, significant figures, uncertainty combination, dimensions and dimensional formulae, dimensional analysis with four applications and five stated limits.
 **Syllabus judgement recorded in the lesson:** the current NCERT edition has removed the detailed instrument/error treatment, but CBSE 2026–27 still lists *determining the uncertainty in a result*. The lesson teaches uncertainty fully and labels vernier calipers / screw gauge / least count as clearly marked **supplementary** material.
 
 ### Physics 2 — Motion in a Straight Line
-9 sections, 8 worked examples, 5 tables, 14 formulas.
+9 sections, 8 worked examples, 5 tables, 14 formulas, **3 original diagrams**, **3 derivations** (each of the three equations of motion derived step by step by calculus, with the reason for every line).
 Covers: frame of reference, distance vs displacement, average and instantaneous velocity, the sign of acceleration (the "negative acceleration ≠ slowing down" trap), uniform and non-uniform acceleration, reading x–t and v–t graphs, all three equations derived **both graphically and by calculus**, free fall with a full upward-throw analysis, and differentiation/integration for motion.
 Relative velocity is included but **labelled supplementary**, because CBSE 2026–27 does not list it as a separate item.
 
 ### Mathematics 1 — Sets
-8 sections, 8 worked examples, 5 tables, 11 formulas, including seven full element-wise proofs.
+8 sections, 8 worked examples, 5 tables, 11 formulas, **4 original Venn diagrams**, **2 proofs** (De Morgan by double containment; why a set has 2ⁿ subsets).
 Covers: representation, the types of sets, subsets and 2ⁿ, intervals (all nine standard forms), universal sets and Venn diagrams, union/intersection/difference with their algebraic properties, complements, De Morgan's laws proved by double containment, and two- and three-set counting with the inclusion–exclusion reasoning explained rather than asserted.
 Power set is included but **labelled as an extension**, since the current syllabus does not name it.
 
@@ -71,6 +71,8 @@ Power set is included but **labelled as an extension**, since the current syllab
 | `public/data/papers/<id>.js` | Generated paper data |
 | `build/curriculum/<id>.mjs` | **Lesson source** — compact markup, readable in review |
 | `build/papers/<id>.mjs` | **Paper source** — questions, solutions, marking schemes |
+| `build/figures/<id>.mjs` | **Original SVG diagrams**, one registry per chapter |
+| `build/derivations/<id>.mjs` | **Derivations**, as reasoned step lists |
 | `build/lesson-builder.mjs` | Parser + generator; validates marks totals and solution presence before emitting |
 | `scripts/check-site.mjs` | Test suite (see below) |
 | `scripts/serve.mjs` | Dependency-free dev server |
@@ -89,10 +91,11 @@ node scripts/check-site.mjs
 4. **inline scripts are syntax-checked** — this caught a real stray-quote bug that would have broken the lesson page in a browser
 5. chapter directory shape: 37 entries, 14/9/14
 6. every lesson has introduction, objectives, ≥5 sections, worked examples, ≥3 quiz items with valid answer indices and explanations
-7. every paper set has exactly 5 papers, 6 sections, the exact question-count and marks pattern per section, **100 marks total**
-8. every question has a non-trivial solution; every 1-mark answer is allowed to be a single value
-9. duplicate-question scan across all papers
-10. `status: "notes"` implies an existing lesson file; `hasPapers` implies an existing paper file, and vice versa
+7. every lesson carries at least one original diagram and at least one derivation; every SVG has a `viewBox`, a `<title>`, a caption and no external resource
+8. every paper set has exactly 5 papers, 6 sections, the exact question-count and marks pattern per section, **100 marks total**
+9. every question has a non-trivial solution; every 1-mark answer is allowed to be a single value
+10. duplicate-question scan across all papers
+11. `status: "notes"` implies an existing lesson file; `hasPapers` implies an existing paper file, and vice versa
 
 ### Browser verification
 32 interaction assertions in jsdom, and Puppeteer screenshots at 1280px and 390px:
@@ -107,8 +110,9 @@ node scripts/check-site.mjs
 * unpublished chapter says so and offers the roadmap
 * unknown `?id=` handled without a crash
 * no-JS fallback text present
-* **zero horizontal overflow** at 320/360/390/414/768/1024 px across 8 pages
-* **zero console/page errors**
+* **zero horizontal overflow** on 12 pages at 320/360/390/414/768/1024/1280 px — 84 checks
+* **zero console/page errors** across all of them
+* print emulation produces a clean 7-page A4 PDF of a paper and its key, with header, tabs, buttons and TOC removed
 
 ### Bugs found and fixed during this work
 1. **`papers.html` crashed on load** — `renderTabs()` read `data.papers` before the data was fetched, so the page showed nothing. Caught by the jsdom test.
@@ -117,6 +121,8 @@ node scripts/check-site.mjs
 4. **Mobile TOC overflowed 553px on a 375px screen** — grid item used implicit `min-content`; fixed with `minmax(0,1fr)` and `min-width:0`.
 5. **`chapter.html` header links overflowed** at 320–360px — replaced inline links with a wrapping nav.
 6. **Stray space in the wordmark** ("Axiom V") and a plural-agreement slip in the homepage status line.
+7. **Maths corrupted by CSS uppercasing** — derivation titles are formulas, and `text-transform:uppercase` rendered `s = ut + ½at²` as "S = UT + ½AT²". Different symbols, different physics. Caught by reading a screenshot rather than by a test, which is why the figure and derivation screenshots are now part of the review routine.
+8. **Lesson text ghosted through the sticky header** at 97% opacity on mobile, making the nav unreadable while scrolling; the header is now opaque and the mobile nav is a single swipeable row instead of three wrapped ones.
 
 ### Design decisions worth flagging for review
 * **No dark mode, no framework, no build step for the site itself.** `public/` is still plain static files; the build script only generates data.
@@ -133,8 +139,8 @@ Stated plainly, because the alternative is the thing this branch was built to fi
 * **34 chapters** have no lesson. They have accurate, syllabus-mapped topic lists (`chapter.html`) and nothing more.
 * **170 papers** do not exist.
 * **Zero Chemistry chapters** are written. Chemistry's s-/p-block and gaseous-state units are formative-only in CBSE 2026–27; the directory notes this, but no lesson covers them.
-* **No diagrams/SVG figures** are embedded yet — the renderer supports `figure` blocks (original SVG, responsive), but no chapter uses one so far.
-* **No derivations in the structured `derivation` block** — Physics 1 and 2 do derive relations, but they do so inside prose and `formula` blocks. Converting them to the dedicated block is a formatting improvement, not a content gap.
+* **Diagrams cover only the three published chapters** — 11 original SVGs in total. The 34 unwritten chapters have none, obviously, and within the published chapters the coverage is one diagram per major topic, not a full figure set.
+* **Diagrams were checked visually, not by an accessible-technology audit.** Each has a `viewBox`, a `<title>`, a `<desc>` and a caption, and the checker enforces the first two, but no screen reader was run against them.
 * **No screen-reader testing** on real assistive technology; no Safari/iOS test (Chromium 92 was the only build installable in this environment).
 * **`main` is still unrelated in history** to this branch. Deployment requires a deliberate reconciliation decision by a maintainer; nothing here deploys or force-pushes.
 * **Not deployed.** No Cloudflare credentials, no `wrangler deploy`, no DNS change.

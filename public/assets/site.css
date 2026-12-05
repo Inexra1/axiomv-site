@@ -25,12 +25,29 @@ code,kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em
 .skip:focus{left:12px;top:12px;z-index:60;background:#fff;padding:10px 14px;border:2px solid var(--blue);border-radius:8px}
 
 /* Header */
-header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
-.nav{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:8px}
+/* Fully opaque: at 0.97 the lesson text ghosted through the sticky header
+   on mobile and made the nav unreadable while scrolling. */
+header.site{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);backdrop-filter:none}
+.nav{min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding-block:8px}
 .brand{font-size:22px;font-weight:850;text-decoration:none;color:var(--navy);letter-spacing:-.02em}
 .brand span{color:var(--blue)}
 .nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
 .nav .links a{font-size:14px;font-weight:650;color:#34465d;text-decoration:none}
+
+/* On a phone the five nav links wrapped onto a third row and pushed the
+   lesson down. Keep the brand and one scrollable row instead, with the row
+   bleeding to the screen edge so it is obviously swipeable. */
+@media (max-width:560px){
+  .nav{min-height:0;padding-block:10px 6px;gap:2px}
+  .brand{font-size:20px;line-height:1.2}
+  .nav .links{
+    flex:1 0 100%;flex-wrap:nowrap;gap:16px;overflow-x:auto;
+    margin:6px -16px 0;padding:2px 16px 6px;
+    scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  }
+  .nav .links::-webkit-scrollbar{display:none}
+  .nav .links a{flex:0 0 auto;font-size:13.5px;padding:4px 0}
+}
 .nav .links a:hover,.nav .links a[aria-current=page]{color:var(--blue-ink)}
 .crumbs{font-size:12.5px;color:var(--muted);padding:10px 0 0}
 .crumbs a{color:#4a627c;text-decoration:none}
@@ -81,7 +98,9 @@ header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);bo
 .callout p:first-child{margin-top:0}.callout p:last-child{margin-bottom:0}
 .formula{background:#f6f9fd;border:1px solid #e3ecf7;border-radius:9px;padding:10px 13px;margin:10px 0;font-family:Sora,Georgia,serif;font-size:16.5px;overflow-x:auto}
 .derivation{background:#fbfdff;border:1px dashed #cfdded;border-radius:10px;padding:14px 16px;margin:14px 0}
-.derivation h4{margin-top:0;font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--blue-ink)}
+/* Derived titles are mathematical statements, so they must not be
+   upper-cased: v and V, or a and A, are different quantities. */
+.derivation h4{margin-top:0;font-size:14.5px;text-transform:none;letter-spacing:0;color:var(--blue-ink);font-weight:750}
 .step{counter-increment:step;position:relative;padding-left:30px;margin:9px 0}
 .steps{counter-reset:step;list-style:none;padding-left:0;margin:12px 0}
 ol.steps>li::before{content:counter(step);position:absolute;left:0;top:1px;width:21px;height:21px;display:grid;place-items:center;background:#e8f1fc;color:#174e83;border-radius:6px;font-size:11.5px;font-weight:800}
@@ -94,7 +113,9 @@ tbody tr:nth-child(even){background:#fbfdff}
 .figure svg{max-width:100%;height:auto}
 .figure figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
 .example{background:#fbfdff;border:1px solid #dbe7f4;border-left:4px solid #7fb4e6;border-radius:0 10px 10px 0;padding:14px 16px;margin:16px 0}
-.example .tag{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1b5c95}
+/* Example labels can name formulas (Example 3: v = u + at), so they keep
+   their case for the same reason derivation titles do. */
+.example .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.02em;text-transform:none;color:#1b5c95}
 .example .answer{display:block;margin-top:10px;padding-top:9px;border-top:1px solid #e2ecf7;font-weight:700;color:#123c60}
 .pill{display:inline-block;padding:3px 9px;background:#eaf2fb;color:#1c5183;border-radius:999px;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
 .answer-box{background:#f3fbf7;border:1px solid #c9e9d8;border-radius:10px;padding:12px 14px;margin:10px 0}

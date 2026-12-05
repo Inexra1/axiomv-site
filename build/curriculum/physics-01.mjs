@@ -41,6 +41,7 @@ export const chapter = {
       topic: "Need for measurement and systems of units",
       title: "Need for measurement and systems of units",
       body: `
+{{figure:unit-idea}}
 A **physical quantity** is anything that can be measured and given a numerical value with a unit: length, mass, time, current, temperature, luminous intensity, amount of substance, and everything built from them.
 
 ## The two parts of every measurement
@@ -81,6 +82,7 @@ Nothing is measured "in itself". A measurement is a comparison: this rod against
       topic: "SI base units and derived units",
       title: "SI units: base units, derived units and prefixes",
       body: `
+{{figure:si-system}}
 The SI rests on seven base units. Learn them as a block, including the symbols — case matters, and examiners notice.
 
 ## The seven SI base quantities
@@ -232,6 +234,7 @@ Converting units does not create information. 4.5 km has two significant figures
       topic: "Determining the uncertainty in a result",
       title: "Determining the uncertainty in a result",
       body: `
+{{figure:uncertainty}}
 A measurement is never exact. Honest physics states the value **and** how far it might be from the truth.
 
 = result = (value ± uncertainty) unit
@@ -276,6 +279,8 @@ For z = x − y with x = 50.0 ± 0.1 and y = 49.0 ± 0.1, z = 1.0 ± 0.2. The ab
 
 ## Uncertainty in a power
 For z = x³ with x = 2.0 ± 0.1, the fractional uncertainty in z is 3 × 0.05 = 0.15, so z = 8.0 ± 1.2. Cubing triples the relative uncertainty, so a quantity raised to a high power must be measured very precisely.
+
+{{deriv:error-combination}}
 `
     },
     {
@@ -283,6 +288,7 @@ For z = x³ with x = 2.0 ± 0.1, the fractional uncertainty in z is 3 × 0.05 = 
       topic: "Dimensions of physical quantities",
       title: "Dimensions of physical quantities",
       body: `
+{{figure:dimensions}}
 The **dimensions** of a quantity say how it is built from the base quantities. Dimensions are written as powers of the base symbols.
 
 = [quantity] = [Mᵃ Lᵇ Tᶜ Aᵈ Kᵉ molᶠ cdᵍ]
@@ -374,6 +380,8 @@ If a proposed equation is ½mv² = mgh + mv, the last term has dimension [M L T�
 
 ## A final warning about "deriving" by dimensions
 Dimensional analysis assumes the quantity depends on the listed variables only, in a product of powers with no additional dimensionless factor depending on them. If the dependence is not of that form — if the quantity depends on a dimensionless combination such as an angle or a ratio — the derived powers can be misleading. Treat a dimensional derivation as a strong hint and a check, never as proof.
+
+{{deriv:pendulum-dimensions}}
 `
     },
     {

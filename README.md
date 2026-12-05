@@ -38,9 +38,10 @@ A free, independent Class 11 learning website for Physics, Chemistry and Mathema
 
 1. Copy `build/curriculum/physics-01.mjs` and replace the content.
 2. Copy `build/papers/physics-01.mjs` and write five genuinely different papers.
-3. Run `node build/lesson-builder.mjs` — it refuses to emit a paper that does not total 100 marks or that has a question without a solution.
-4. Run `node scripts/check-site.mjs`.
-5. Preview with `node scripts/serve.mjs`.
+3. Add original diagrams to `build/figures/<chapter-id>.mjs` and derivations to `build/derivations/<chapter-id>.mjs`; reference them with `{{figure:key}}` and `{{deriv:key}}`.
+4. Run `node build/lesson-builder.mjs` — it refuses to emit a paper that does not total 100 marks or that has a question without a solution.
+5. Run `node scripts/check-site.mjs`.
+6. Preview with `node scripts/serve.mjs`.
 
 The builder patches `public/data/chapters.js` (topics, status, path, keywords) from the authored source, so the directory cannot claim a lesson that does not exist.
 
@@ -54,10 +55,23 @@ The builder patches `public/data/chapters.js` (topics, status, path, keywords) f
 > callout / >> warn / >>> success
 | a | b |             -> table (first row = header)
 ```ex                 -> worked example (Q:/S:/A:/C: lines)
-```deriv              -> derivation (S:/A: lines)
-```html               -> raw HTML, for original SVG figures
+```html               -> raw HTML escape hatch
 **bold** *italic* `code` [text](url)
 ```
+
+Two block types live in their own files so that diagrams and derivations stay
+reviewable and are not buried inside prose:
+
+- `build/figures/<chapter-id>.mjs` exports `figures = { key: { caption, svg } }`.
+  A lesson body references one with a bare `{{figure:key}}` line. The builder
+  rejects a figure with no `viewBox`, no `<title>`, a short caption, or any
+  external resource, because all four break mobile, screen readers, print or
+  offline reading.
+- `build/derivations/<chapter-id>.mjs` exports `derivations = { key: { title, steps, after } }`,
+  referenced with `{{deriv:key}}`. Steps render as a numbered, reasoned list.
+
+Every published lesson must carry at least one original diagram and at least one
+derivation; `check-site.mjs` fails the build otherwise.
 
 ## Local quality check
 Requires Node.js 20 or newer:
@@ -67,7 +81,7 @@ node scripts/check-site.mjs
 node scripts/serve.mjs     # http://localhost:8080
 ```
 
-The checks verify: local links, duplicate ids, inline-script syntax, chapter counts, lesson completeness, five papers per set, **exactly 100 marks per paper**, a solution for every question, no duplicate questions, and consistency between directory status and files on disk.
+The checks verify: local links, duplicate ids, inline-script syntax, chapter counts, lesson completeness (objectives, worked examples, **at least one original diagram and one derivation**), figure safety (`viewBox`, `<title>`, caption, no external resources), five papers per set, **exactly 100 marks per paper**, a solution for every question, no duplicate questions, and consistency between directory status and files on disk.
 
 ## Development and deployment
 Work happens on `arena/ebd63e34-axiomv-site`. The existing `main` branch has unrelated history and is not modified by this work. Before deployment a maintainer must decide how to reconcile the production branch with this development tree. Do not force-push or deploy without a reviewed deployment plan.

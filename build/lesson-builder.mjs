@@ -18,7 +18,8 @@
  *   | a | b |             table row (first row is the header)
  *   ```ex                 worked example
  *   ```deriv              derivation
- *   ```html               raw HTML (SVG figures)
+ *   ```figure             first line = caption, then inline SVG
+ *   ```html               raw HTML (escape hatch; prefer ```figure)
  *   **bold** *italic* `code`
  */
 import fs from "node:fs";
@@ -45,6 +46,18 @@ function inline(text) {
 function parseFence(kind, raw) {
   const lines = raw.split("\n").map((l) => l.trim()).filter(Boolean);
   if (kind === "html") return { html: raw.trim() };
+
+  /* ```figure  — first line is the caption, the rest is the SVG.
+   * Figures stay structured rather than raw HTML so the renderer controls
+   * the wrapper, the caption and the print rules. */
+  if (kind === "figure") {
+    const nl = raw.indexOf("\n");
+    const caption = inline((nl === -1 ? "" : raw.slice(0, nl)).trim());
+    const svg = (nl === -1 ? "" : raw.slice(nl + 1)).trim();
+    if (!svg.startsWith("<svg")) throw new Error("figure fence needs an <svg> body");
+    if (!caption) throw new Error("figure fence needs a caption on its first line");
+    return { figure: { caption, svg } };
+  }
 
   if (kind === "ex") {
     const label = lines[0] || "Worked example";
@@ -79,6 +92,43 @@ function parseFence(kind, raw) {
     return { table: { head: rows[0] || [], rows: rows.slice(1) } };
   }
   return null;
+}
+
+/* Figures live in build/figures/<chapter-id>.mjs, keyed by name, so diagrams
+ * are original source files rather than blobs inside lesson prose. A body can
+ * reference one with a bare {{figure:key}} line. */
+function figureRegistry(id) {
+  const file = path.join(ROOT, "build", "figures", id + ".mjs");
+  if (!fs.existsSync(file)) return {};
+  return null; // resolved lazily in main(), which is async
+}
+
+/* Derivations live in build/derivations/<chapter-id>.mjs as {title, steps, after}.
+ * They are referenced with a bare {{deriv:key}} line. Keeping them out of the
+ * lesson body avoids the markup tripping over itself: a derivation is one
+ * ordered argument, and the steps are rendered as a numbered list. */
+export function expandDerivMarkers(body, registry, chapterId) {
+  return body.replace(/^[\t ]*\{\{deriv:([a-z0-9-]+)\}\}[\t ]*$/gm, (_, key) => {
+    const d = registry[key];
+    if (!d) throw new Error(`${chapterId}: derivation "${key}" is not defined in build/derivations/${chapterId}.mjs`);
+    if (!d.steps || d.steps.length < 3) throw new Error(`${chapterId}: derivation "${key}" needs at least 3 steps`);
+    if (!d.after) throw new Error(`${chapterId}: derivation "${key}" needs a closing "after" line`);
+    const lines = ["```deriv", d.title, ...d.steps.map((x) => "S: " + x), "A: " + d.after, "```"];
+    return lines.join("\n");
+  });
+}
+
+export function expandFigureMarkers(body, registry, chapterId) {
+  return body.replace(/^[\t ]*\{\{figure:([a-z0-9-]+)\}\}[\t ]*$/gm, (_, key) => {
+    const f = registry[key];
+    if (!f) throw new Error(`${chapterId}: figure "${key}" is not defined in build/figures/${chapterId}.mjs`);
+    if (!f.svg || !f.svg.trim().startsWith("<svg")) {
+      throw new Error(`${chapterId}: figure "${key}" has no <svg> body`);
+    }
+    if (!f.caption) throw new Error(`${chapterId}: figure "${key}" has no caption`);
+    /* Indent-free fence so parseFence receives the caption then the SVG. */
+    return "```figure\n" + f.caption.trim() + "\n" + f.svg.trim() + "\n```";
+  });
 }
 
 /* Parse one section body into the block format lesson.html understands. */
@@ -181,6 +231,21 @@ async function main() {
     const ch = mod.chapter || mod.default;
     if (!ch || !ch.id) throw new Error(`${file}: no chapter export`);
     if (!ch.sections || !ch.sections.length) throw new Error(`${ch.id}: no sections`);
+
+    const figFile = path.join(ROOT, "build", "figures", ch.id + ".mjs");
+    const registry = fs.existsSync(figFile)
+      ? (await import(pathToFileURL(figFile).href)).figures || {}
+      : {};
+    const dFile = path.join(ROOT, "build", "derivations", ch.id + ".mjs");
+    const derivs = fs.existsSync(dFile)
+      ? (await import(pathToFileURL(dFile).href)).derivations || {}
+      : {};
+    for (const sec of ch.sections) {
+      if (typeof sec.body === "string") {
+        sec.body = expandFigureMarkers(sec.body, registry, ch.id);
+        sec.body = expandDerivMarkers(sec.body, derivs, ch.id);
+      }
+    }
 
     const lesson = {
       id: ch.id,

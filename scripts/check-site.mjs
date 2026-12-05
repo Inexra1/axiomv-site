@@ -143,6 +143,9 @@ for (const f of lessonFiles) {
   }
   const count = (k) => flat.filter((x) => x === k).length;
   if (!count("example")) errors.push(`${id}: no worked examples`);
+  /* A Class 11 lesson must show where its formulas come from. One derivation is
+   * the floor; the chapters that have them carry two or three. */
+  if (!count("derivation")) errors.push(`${id}: no derivation — lessons must show where at least one result comes from`);
   if (!L.quiz || L.quiz.length < 3) errors.push(`${id}: fewer than 3 self-assessment questions`);
   (L.quiz || []).forEach((q, i) => {
     if (typeof q.correct !== "number" || q.correct < 0 || q.correct >= q.options.length) {
@@ -150,6 +153,22 @@ for (const f of lessonFiles) {
     }
     if (!q.why) errors.push(`${id}: quiz ${i + 1} has no explanation`);
   });
+  /* Figures: the lesson must carry original diagrams, and every SVG must be
+   * self-contained — a viewBox for scaling, a title for screen readers, no
+   * external references (which would break offline and in print). */
+  const figures = [];
+  for (const s of L.sections || []) for (const b of s.blocks || []) if (b.figure) figures.push({ s: s.id, f: b.figure });
+  if (!figures.length) errors.push(`${id}: no diagrams — every lesson needs original SVG figures`);
+  for (const { s, f } of figures) {
+    const svg = String(f.svg || "");
+    if (!/^\s*<svg[\s>]/.test(svg)) errors.push(`${id}/${s}: figure is not an <svg>`);
+    if (!/viewBox=/.test(svg)) errors.push(`${id}/${s}: figure has no viewBox, so it will not scale on mobile`);
+    if (!/<title[\s>]/.test(svg)) errors.push(`${id}/${s}: figure has no <title> for screen readers`);
+    if (!f.caption || String(f.caption).trim().length < 20) errors.push(`${id}/${s}: figure caption is missing or too short`);
+    if (/<image|xlink:href|url\(\s*["']?https?:/.test(svg)) errors.push(`${id}/${s}: figure loads an external resource`);
+    if (/@import|<script/.test(svg)) errors.push(`${id}/${s}: figure contains script or a stylesheet import`);
+  }
+
   if (!L.formulas || !L.formulas.length) warnings.push(`${id}: no formula sheet`);
   if (!L.summary || L.summary.length < 4) warnings.push(`${id}: thin chapter summary`);
   if (!L.mistakes || !L.mistakes.length) warnings.push(`${id}: no common-mistakes list`);
@@ -158,7 +177,7 @@ for (const f of lessonFiles) {
   totalWords += words;
   if (words < 1200) warnings.push(`${id}: lesson is only ${words} words`);
   notes.push(`  ${id}: ${words} words, ${L.sections.length} sections, ${count("example")} worked examples, ` +
-    `${count("derivation")} derivations, ${L.quiz.length} quiz items`);
+    `${count("derivation")} derivations, ${figures.length} diagrams, ${L.quiz.length} quiz items`);
 }
 
 for (const f of paperFiles) {
@@ -231,7 +250,11 @@ console.log(`  pages            ${htmlFiles.length}`);
 console.log(`  chapters         ${chapters.length} (P ${counts.physics} / C ${counts.chemistry} / M ${counts.mathematics})`);
 console.log(`  published        ${chapters.filter((c) => c.status === "notes").length} lessons`);
 console.log(`  papers           ${totalPapers} · ${totalQuestions} questions · ${totalSolutions} solutions`);
-console.log(`  lesson words     ${totalWords.toLocaleString("en-IN")}`);
+let totalFigures = 0;
+for (const id of Object.keys(lessons)) {
+  for (const s of lessons[id].sections || []) for (const b of s.blocks || []) if (b.figure) totalFigures++;
+}
+console.log(`  lesson words     ${totalWords.toLocaleString("en-IN")} · diagrams ${totalFigures}`);
 if (notes.length) { console.log("  lessons:"); notes.forEach((n) => console.log(n)); }
 if (warnings.length) {
   console.log(`\n${warnings.length} warning(s):`);

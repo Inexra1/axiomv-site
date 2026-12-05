@@ -10,7 +10,7 @@ let JSDOM, VirtualConsole;
 try {
   ({ JSDOM, VirtualConsole } = require("jsdom"));
 } catch (e) {
-  console.error("jsdom is required: npm install --no-save jsdom@31");
+  console.error("jsdom is required: npm install --no-save jsdom@31 (" + e.code + ": " + e.message + ")");
   process.exit(1);
 }
 const fs = require("fs"), path = require("path");

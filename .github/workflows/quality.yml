@@ -48,7 +48,11 @@ jobs:
         with:
           node-version: 20
       - name: Install jsdom
-        run: npm install --no-save jsdom@31
+        run: |
+          npm install --no-save jsdom@31
+          # npm install --no-save prunes everything else, and this time it is
+          # not installing jsdom at all, so prove it is importable.
+          node -e "require('jsdom'); console.log('jsdom', require('jsdom/package.json').version)" 
       # The server must start in the same step as the tests: a background
       # process is killed when its step ends, so a separate start step would
       # leave nothing listening.
